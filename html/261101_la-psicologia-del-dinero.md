@@ -388,6 +388,82 @@ Las conexiones sinápticas son los puentes entre las neuronas; el cerebro del ni
 Así creció la economía estadounidense en 170 años (guerras, recesiones y más de cien caídas de bolsa) mientras el nivel de vida se multiplicaba por veinte. La paranoia de corto plazo mantiene a uno vivo para cobrar el optimismo de largo plazo. Livermore confundió la buena fortuna con la invencibilidad. El capítulo que sigue muestra otra forma en que cuesta entender el progreso en la adversidad.
 ---
 
+## Capítulo 6: Cruz, tú ganas
+
+[![Una selva densa al estilo naíf: cientos de arbolitos diminutos y marchitos cubren el suelo, y entre ellos se alza un solo árbol colosal cargado de frutos dorados, con un sembrador de espaldas al pie del tronco. Al estilo de Henri Rousseau.](../img/261101_la-psicologia-del-dinero_cruz-tu-ganas.jpg)](../img/261101_la-psicologia-del-dinero_cruz-tu-ganas.jpg)
+
+Abre el capítulo Heinz Berggruen, un marchante de arte que huyó de la Alemania nazi en 1936 y en 2000 vendió al gobierno alemán una colección que valía más de mil millones de dólares. Compraba cuanto podía, como un fondo indexado, que adquiere el mercado entero sin elegir, y esperaba a que unos pocos aciertos pagaran el resto. Eso es una cola: un extremo raro que decide el resultado.
+
+> Steamboat Willie hizo de Walt Disney un animador conocido. El éxito en los negocios fue otra historia. El primer estudio de Disney quebró. Sus películas eran monstruosamente caras de producir y se financiaban en condiciones abusivas.
+> [Párrafo 16](#original-psicologia-cap6-p16)
+
+Walt Disney fundó los estudios de dibujos animados que llevan su nombre. Steamboat Willie, estrenado en 1928, fue el primer dibujo animado de Mickey Mouse y el primero con sonido sincronizado. Su fama llegó antes que su dinero.
+
+A mediados de los años treinta llevaba más de 400 cortos: gustaban, y casi todos perdían dinero. Entonces llegó Blancanieves.
+
+> Los 8 millones de dólares que ganó en los primeros seis meses de 1938 superaban en un orden de magnitud todo lo que la compañía había ganado antes. Transformó los estudios Disney. Se pagaron todas las deudas de la compañía. Los empleados clave recibieron bonos para que se quedaran. La compañía compró un estudio de última generación en Burbank, donde sigue hoy. Un Óscar convirtió a Walt de famoso en una celebridad hecha y derecha. En 1938 había producido varios cientos de horas de película. Pero en términos de negocio, los 83 minutos de Blancanieves eran lo único que importaba.
+> [Párrafo 19](#original-psicologia-cap6-p19)
+
+*Blancanieves y los siete enanitos*, estrenada en diciembre de 1937, fue el primer largometraje animado de Disney. Un orden de magnitud es una cifra diez veces mayor. Los 83 minutos de una película pagaron cientos de cortos: una sola cola cambió las cuentas de toda la empresa.
+
+Lo enorme, famoso o influyente es una cola, y a eso miramos; por eso subestimamos lo raras que son. Una industria lo muestra.
+
+> Algunas industrias movidas por las colas son obvias. Tomemos el capital de riesgo. Si un fondo de capital de riesgo hace 50 inversiones, probablemente espera que la mitad fracase, que 10 vayan bastante bien y que una o dos sean bonanzas que generen el 100 % de los rendimientos del fondo.
+> [Párrafo 22](#original-psicologia-cap6-p22)
+
+El capital de riesgo es el dinero que se invierte en empresas jóvenes a cambio de una parte de ellas; quien lo reúne lo administra en un fondo. Una bonanza es un éxito enorme. En esa cuenta, una o dos inversiones sostienen todo el fondo.
+
+Correlation Ventures, una firma de inversión, revisó más de 21.000 financiaciones de 2004 a 2014: el 65 % perdió dinero y el 0,5 %, unas cien empresas, ganó 50 veces lo invertido o más. En el Russell 3000, un índice de unas 3.000 empresas estadounidenses, el 40 % perdió desde 1980 al menos el 70 % de su valor, y casi todo el rendimiento vino del 7 % que rindió mejor.
+
+> Esta paliza a la mayoría de las empresas públicas no perdona a ninguna industria. Más de la mitad de las empresas públicas de tecnología y telecomunicaciones pierden la mayor parte de su valor y nunca se recuperan. Incluso entre las empresas públicas de servicios, la tasa de fracaso supera 1 de cada 10:
+> [Párrafo 38](#original-psicologia-cap6-p38)
+
+El libro llama pérdida catastrófica a perder la mayor parte del valor sin volver a recuperarlo. Su gráfica va del 57 % de las empresas de tecnología al 13 % de las de servicios públicos, que son las de agua, electricidad y gas. Ninguna industria queda a salvo.
+
+Son empresas establecidas, con vidas de años y no de generaciones. Carolco hizo las tres primeras *Rambo*, *Terminator 2* e *Instinto básico*; salió a bolsa en 1987 y en 1991 facturó 500 millones de dólares. Y fracasó.
+
+> Los éxitos de taquilla cesaron, unos cuantos proyectos de gran presupuesto fracasaron y a mediados de los noventa Carolco era historia. Quebró en 1996. Las acciones se van a cero, que tengan un buen día. Una pérdida catastrófica. Y una que 4 de cada 10 empresas públicas sufren con el tiempo. La historia de Carolco no vale la pena contarse porque sea única, sino porque es común.
+> [Párrafo 45](#original-psicologia-cap6-p45)
+
+Carolco fue un estudio de cine estadounidense. Quebrar es no poder pagar lo que se debe. Las acciones son las partes de una empresa que se compran y venden en bolsa, y que caigan a cero quiere decir que no valen nada. El libro cuenta Carolco por parecerse a cuatro de cada diez empresas.
+
+El índice, sin embargo, ha subido más de 73 veces desde 1980.
+
+> El 40 % de las empresas del índice fueron, en la práctica, fracasos. Pero el 7 % de los componentes que rindieron extremadamente bien bastó de sobra para compensar a los fracasos. Igual que Heinz Berggruen, pero con Microsoft y Walmart en lugar de Picasso y Matisse.
+> [Párrafo 47](#original-psicologia-cap6-p47)
+
+Microsoft, que hace programas de computadora, y Walmart, que vende de todo en tiendas por Estados Unidos, ocupan aquí el lugar de Picasso y Matisse, los pintores de Berggruen. Pocos ganadores pagan todos los fracasos.
+
+En 2018 Amazon aportó el 6 % del rendimiento del S&P 500, un índice de 500 grandes empresas estadounidenses, y Apple casi el 7 %. Sue puso un dólar al mes de 1900 a 2019 sin parar y reunió 435.551; Jim, que salía en cada recesión, 257.386; Tom, que salía y volvía seis meses tarde, 234.476.
+
+> Existe aquella vieja broma de los pilotos, según la cual su trabajo consiste en «horas y horas de aburrimiento interrumpidas por momentos de terror absoluto». Con la inversión pasa lo mismo. Tu éxito como inversor lo determinará cómo respondas a los momentos de terror puntuales, no los años pasados con el piloto automático.
+> [Párrafo 68](#original-psicologia-cap6-p68)
+
+La broma compara al piloto con el inversionista: casi todo el tiempo no pasa nada y el resultado se decide en unos pocos momentos. El piloto automático es el sistema que lleva el avión sin que el piloto intervenga.
+
+Como mandan las colas, es normal que mucho falle: Peter Lynch, gran inversionista, acierta seis de cada diez veces.
+
+> Tomemos Amazon. No es intuitivo pensar que el lanzamiento fallido de un producto en una gran empresa sea normal y esté bien. Intuitivamente, uno pensaría que el director ejecutivo debería disculparse ante los accionistas. Pero Jeff Bezos, director ejecutivo de Amazon, dijo poco después del desastroso lanzamiento del Fire Phone de la compañía:
+> [Párrafo 81](#original-psicologia-cap6-p81)
+
+Jeff Bezos fundó Amazon, la tienda en línea. El Fire Phone fue su teléfono móvil: se anunció en junio de 2014 y se dejó de vender en septiembre de 2015, quince meses después, según la BBC.
+
+Bezos dijo que venían fracasos mayores, que Amazon Web Services compensaría. Reed Hastings, de Netflix, pidió cancelar más. Chris Rock probó su material en 40 o 50 funciones en un club pequeño.
+
+> Un periódico hizo un perfil de estas sesiones en clubes pequeños. Describía a Rock hojeando páginas de notas y tropezando con el material. «Voy a tener que cortar algunos de estos chistes», dice a mitad de un número. Los buenos chistes que veo en Netflix son las colas que sobresalieron de un universo de cientos de intentos.
+> [Párrafo 92](#original-psicologia-cap6-p92)
+
+Chris Rock es un cómico estadounidense. Lo que el público ve en pantalla es la cola: lo que sobrevivió a cientos de intentos.
+
+> Algo parecido ocurre en la inversión. Es fácil encontrar el patrimonio neto de Warren Buffett, o sus rendimientos anuales promedio. O incluso sus mejores y más notables inversiones. Están a la vista de todos, y son de lo que la gente habla.
+> [Párrafo 93](#original-psicologia-cap6-p93)
+
+Warren Buffett es el inversionista estadounidense que dirigió Berkshire Hathaway, una empresa que posee acciones y negocios de todo tipo, de 1965 a 2026. Sus errores casi no se cuentan, y son la otra cara de sus colas.
+
+Buffett tuvo de 400 a 500 acciones y ganó casi todo con diez. Quien admira a un maestro olvida que puede equivocarse tanto como uno. Que leas este libro es la cola más larga imaginable: la vida inteligente conocida es una en cien mil millones de planetas. El capítulo siguiente mira cómo el dinero hace más feliz.
+
+---
+
 ## Los Originales
 
 Esta sección reúne, en el idioma del libro y por orden de aparición, los párrafos que arriba van en castellano. El número de cada uno lleva de vuelta a su lugar.
@@ -548,6 +624,38 @@ Esta sección reúne, en el idioma del libro y por orden de aparición, los pár
 
 > [Párrafo 78](#lugar-psicologia-cap5-p78)
 > The idea that something can gain over the long run while being a basketcase in the short run is not intuitive, but it’s how a lot of things work in life. By age 20 the average person can lose roughly half the synaptic connections they had in their brain at age two, as inefficient and redundant neural pathways are cleared out. But the average 20-year-old is much smarter than the average two-year-old. Destruction in the face of progress is not only possible, but an efficient way to get rid of excess.
+### Capítulo 6: Cruz, tú ganas
+
+> [Párrafo 16](#lugar-psicologia-cap6-p16)
+> Steamboat Willie put Walt Disney on the map as an animator. Business success was another story. Disney’s first studio went bankrupt. His films were monstrously expensive to produce, and financed at outrageous terms.
+
+> [Párrafo 19](#lugar-psicologia-cap6-p19)
+> The $8 million it earned in the first six months of 1938 was an order of magnitude higher than anything the company earned previously. It transformed Disney Studios. All company debts were paid off. Key employees got retention bonuses. The company purchased a new state-of-the-art studio in Burbank, where it remains today. An Oscar turned Walt from famous to full-blown celebrity. By 1938 he had produced several hundred hours of film. But in business terms, the 83 minutes of Snow White were all that mattered.
+
+> [Párrafo 22](#lugar-psicologia-cap6-p22)
+> Some tail-driven industries are obvious. Take venture capital. If a VC makes 50 investments they likely expect half of them to fail, 10 to do pretty well, and one or two to be bonanzas that drive 100% of the fund’s returns.
+
+> [Párrafo 38](#lugar-psicologia-cap6-p38)
+> This thumping of most public companies spares no industry. More than half of all public technology and telecom companies lose most of their value and never recover. Even among public utilities the failure rate is more than 1 in 10:
+
+> [Párrafo 45](#lugar-psicologia-cap6-p45)
+> The blockbusters stopped, a few big-budget projects flopped, and by the mid-1990s Carolco was history. It went bankrupt in 1996. Stock goes to zero, have a nice day. A catastrophic loss. And one that 4 in 10 public companies experience over time. Carolco’s story is not worth telling because it’s unique, but because it’s common.
+
+> [Párrafo 47](#lugar-psicologia-cap6-p47)
+> Forty percent of the companies in the index were effectively failures. But the 7% of components that performed extremely well were more than enough to offset the duds. Just like Heinz Berggruen, but with Microsoft and Walmart instead of Picasso and Matisse.
+
+> [Párrafo 68](#lugar-psicologia-cap6-p68)
+> There is the old pilot quip that their jobs are “hours and hours of boredom punctuated by moments of sheer terror.” It’s the same in investing. Your success as an investor will be determined by how you respond to punctuated moments of terror, not the years spent on cruise control.
+
+> [Párrafo 81](#lugar-psicologia-cap6-p81)
+> Take Amazon. It’s not intuitive to think a failed product launch at a major company would be normal and fine. Intuitively, you’d think the CEO should apologize to shareholders. But CEO Jeff Bezos said shortly after the disastrous launch of the company’s Fire Phone:
+
+> [Párrafo 92](#lugar-psicologia-cap6-p92)
+> One newspaper profiled these small-club sessions. It described Rock thumbing through pages of notes and fumbling with material. “I’m going to have to cut some of these jokes,” he says mid-skit. The good jokes I see on Netflix are the tails that stuck out of a universe of hundreds of attempts.
+
+> [Párrafo 93](#lugar-psicologia-cap6-p93)
+> A similar thing happens in investing. It’s easy to find Warren Buffett’s net worth, or his average annual returns. Or even his best, most notable investments. They’re right there in the open, and they’re what people talk about.
+
 © 2026 Osmancito
 
 [Volver](../destileria.html)
