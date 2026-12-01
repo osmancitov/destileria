@@ -464,6 +464,56 @@ Buffett tuvo de 400 a 500 acciones y ganó casi todo con diez. Quien admira a un
 
 ---
 
+## Capítulo 7: Libertad
+
+[![Un joven de espaldas, junto a una ventana abierta de par en par, mira un valle con un río al amanecer; en la mesa hay un reloj despertador y un calendario en blanco. Al estilo de Alfred Sisley.](../img/261101_la-psicologia-del-dinero_libertad.jpg)](../img/261101_la-psicologia-del-dinero_libertad.jpg)
+
+El capítulo abre con la riqueza más alta: despertarse y poder decir «hoy puedo hacer lo que quiera». Se busca riqueza para ser feliz, y lo común a los felices es mandar sobre su vida. Ese control es el dividendo más alto del dinero, lo mejor que devuelve.
+
+> Angus Campbell fue un psicólogo de la Universidad de Míchigan. Nacido en 1910, su investigación se desarrolló en una época en que la psicología se centraba abrumadoramente en los trastornos que hundían a las personas: cosas como la depresión, la ansiedad, la esquizofrenia.
+> [Párrafo 5](#original-psicologia-cap7-p5)
+
+Angus Campbell dirigió el Centro de Investigación por Encuestas de la Universidad de Míchigan, en Estados Unidos, de 1948 a 1970, y murió en 1980. La esquizofrenia es una enfermedad mental grave que altera el pensamiento y la percepción de la realidad.
+
+> Campbell quería saber qué hacía felices a las personas. Su libro de 1981, *The Sense of Wellbeing in America*, empieza señalando que la gente es, en general, más feliz de lo que muchos psicólogos suponían. Pero algunos estaban claramente mejor que otros. Y no se los podía agrupar necesariamente por ingresos, por geografía ni por educación, porque en cada una de esas categorías muchísimos terminan siendo infelices de forma crónica.
+> [Párrafo 6](#original-psicologia-cap7-p6)
+
+El libro de Campbell reúne los resultados de encuestas nacionales hechas entre 1957 y 1978. Crónico quiere decir que dura mucho tiempo. Ni el dinero, ni el lugar, ni los estudios separaban a los felices de los infelices.
+
+Lo que más unía a los felices era sentir el control de su vida, más que el sueldo, la casa o el prestigio. El dinero compra tiempo: faltar enfermo, esperar un buen empleo, jubilarse cuando se quiere y no cuando se debe. El autor quiso ser banquero de inversión solo por plata.
+
+> El primer día entendí por qué los banqueros de inversión ganan tanto dinero: trabajan más horas, y más controladas, de lo que yo creía que un ser humano podía aguantar. En realidad, la mayoría no puede. Volver a casa antes de medianoche se consideraba un lujo, y en la oficina había un dicho: «Si no vienes a trabajar el sábado, no te molestes en volver el domingo». El trabajo era estimulante intelectualmente, pagaba bien y me hacía sentir importante. Pero cada segundo de mi tiempo despierto se volvió esclavo de las exigencias de mi jefe, y eso bastó para convertirlo en una de las experiencias más miserables de mi vida. Era una pasantía de cuatro meses. Aguanté uno.
+> [Párrafo 20](#original-psicologia-cap7-p20)
+
+Un banquero de inversión ayuda a empresas e inversionistas a reunir y mover grandes sumas de dinero, y una pasantía es un empleo temporal de estudiante para aprender el oficio. Housel, el autor, la consiguió en Los Ángeles en su tercer año de universidad.
+
+Le gustaba el trabajo, pero hacer lo que amas con un horario ajeno se siente como hacer lo que odias; los psicólogos lo llaman reactancia, el «no» de quien siente que otro decide por él. El músico Derek Sivers ahorró 12.000 dólares en dos años y a los 22 dejó su empleo. Vender su empresa, dijo, cambió poco.
+
+> Estados Unidos es la nación más rica de la historia del mundo. Pero hay poca evidencia de que sus ciudadanos sean, en promedio, más felices hoy que en la década de 1950, cuando la riqueza y los ingresos eran mucho menores, incluso en el nivel de la mediana y ajustados por inflación. Una encuesta de Gallup de 2019 a 150.000 personas de 140 países encontró que cerca del 45 % de los estadounidenses dijo haber sentido «mucha preocupación» el día anterior. El promedio mundial fue del 39 %. El 55 % de los estadounidenses dijo haber sentido «mucho estrés» el día anterior. En el resto del mundo, lo dijo el 35 %.
+> [Párrafo 31](#original-psicologia-cap7-p31)
+
+Gallup es una empresa estadounidense que hace encuestas de opinión. La mediana es el valor que deja a la mitad por debajo y a la mitad por encima: aquí, la familia justo en el medio de todas. Se vive mejor que en 1950, pero no hay pruebas de que se esté más contento.
+
+Compramos más cosas y perdimos control del tiempo. El ingreso mediano de una familia pasó de 29.000 dólares en 1955 a más de 62.000 en 2019. El magnate Rockefeller, en cambio, callaba en las reuniones: su trabajo era pensar y decidir.
+
+> Esto era único en su época. Casi todos los trabajos en tiempos de Rockefeller exigían hacer cosas con las manos. En 1870, el 46 % de los empleos estaban en la agricultura y el 35 %, en los oficios o la manufactura, según el economista Robert Gordon. Pocas profesiones dependían del cerebro del trabajador. No se pensaba; se trabajaba sin interrupción, y el trabajo era visible y tangible.
+> [Párrafo 46](#original-psicologia-cap7-p46)
+
+John D. Rockefeller fundó la Standard Oil, la mayor petrolera de Estados Unidos en el siglo XIX. Robert Gordon es un economista estadounidense, profesor de la Universidad Northwestern. Hace siglo y medio casi todo trabajo era de manos, y se veía.
+
+Hoy el 38 % de los empleos son de directivos y profesionales, y otro 41 % son servicios que también piden pensar. Quien crea una campaña lleva su herramienta en la cabeza, y le parece que trabaja las 24 horas.
+
+> Derek Thompson, de *The Atlantic*, lo describió así una vez: si el equipo de trabajo del siglo XXI es un dispositivo portátil, la fábrica moderna no es un lugar en absoluto. Es el día mismo. La era de la computación ha liberado las herramientas de la productividad de la oficina. La mayoría de los trabajadores del conocimiento, cuyas laptops y teléfonos inteligentes son máquinas portátiles de uso general para producir contenidos, pueden, en teoría, ser tan productivos a las 2 p. m. en la oficina central como a las 2 a. m. en un WeWork de Tokio o a medianoche en el sofá.
+> [Párrafo 52](#original-psicologia-cap7-p52)
+
+Derek Thompson es un periodista estadounidense que publicó esto en 2019 en *The Atlantic*, una revista de su país. Un trabajador del conocimiento es quien vive de pensar, escribir o decidir. WeWork es una empresa que alquila oficinas compartidas.
+
+Controlamos menos el tiempo, y por eso ser más ricos no nos hizo más felices. Karl Pillemer, gerontólogo, entrevistó a mil ancianos estadounidenses: ninguno dijo que hubiera que trabajar al máximo por dinero, ser tan rico como los demás o elegir el oficio por su paga. Valoraban las amistades y el tiempo libre con sus hijos. Sigue un capítulo breve sobre uno de los dividendos más bajos.
+
+Un gerontólogo estudia la vejez; Pillemer enseña en la Universidad Cornell y reunió sus entrevistas en *30 Lessons for Living*, de 2011.
+
+---
+
 ## Los Originales
 
 Esta sección reúne, en el idioma del libro y por orden de aparición, los párrafos que arriba van en castellano. El número de cada uno lleva de vuelta a su lugar.
@@ -655,6 +705,26 @@ Esta sección reúne, en el idioma del libro y por orden de aparición, los pár
 
 > [Párrafo 93](#lugar-psicologia-cap6-p93)
 > A similar thing happens in investing. It’s easy to find Warren Buffett’s net worth, or his average annual returns. Or even his best, most notable investments. They’re right there in the open, and they’re what people talk about.
+
+### Capítulo 7: Libertad
+
+> [Párrafo 5](#lugar-psicologia-cap7-p5)
+> Angus Campbell was a psychologist at the University of Michigan. Born in 1910, his research took place during an age when psychology was overwhelmingly focused on disorders that brought people down—things like depression, anxiety, schizophrenia.
+
+> [Párrafo 6](#lugar-psicologia-cap7-p6)
+> Campbell wanted to know what made people happy. His 1981 book, The Sense of Wellbeing in America, starts by pointing out that people are generally happier than many psychologists assumed. But some were clearly doing better than others. And you couldn’t necessarily group them by income, or geography, or education, because so many in each of those categories end up chronically unhappy.
+
+> [Párrafo 20](#lugar-psicologia-cap7-p20)
+> On my first day I realized why investment bankers make a lot of money: They work longer and more controlled hours than I knew humans could handle. Actually, most can’t handle it. Going home before midnight was considered a luxury, and there was a saying in the office: “If you don’t come to work on Saturday, don’t bother coming back on Sunday.” The job was intellectually stimulating, paid well, and made me feel important. But every waking second of my time became a slave to my boss’s demands, which was enough to turn it into one of the most miserable experiences of my life. It was a four-month internship. I lasted a month.
+
+> [Párrafo 31](#lugar-psicologia-cap7-p31)
+> The United States is the richest nation in the history of the world. But there is little evidence that its citizens are, on average, happier today than they were in the 1950s, when wealth and income were much lower—even at the median level and adjusted for inflation. A 2019 Gallup poll of 150,000 people in 140 countries found that about 45% of Americans said they felt “a lot of worry” the previous day. The global average was 39%. Fifty-five percent of Americans said they felt “a lot of stress” the previous day. For the rest of the world, 35% said the same.
+
+> [Párrafo 46](#lugar-psicologia-cap7-p46)
+> This was unique in his day. Almost all jobs during Rockefeller’s time required doing things with your hands. In 1870, 46% of jobs were in agriculture, and 35% were in crafts or manufacturing, according to economist Robert Gordon. Few professions relied on a worker’s brain. You didn’t think; you labored, without interruption, and your work was visible and tangible.
+
+> [Párrafo 52](#lugar-psicologia-cap7-p52)
+> Derek Thompson of The Atlantic once described it like this: If the operating equipment of the 21st century is a portable device, this means the modern factory is not a place at all. It is the day itself. The computer age has liberated the tools of productivity from the office. Most knowledge workers, whose laptops and smartphones are portable all-purpose media-making machines, can theoretically be as productive at 2 p.m. in the main office as at 2 a.m. in a Tokyo WeWork or at midnight on the couch.
 
 © 2026 Osmancito
 
