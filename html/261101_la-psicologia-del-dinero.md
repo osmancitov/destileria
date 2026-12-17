@@ -563,6 +563,61 @@ Ejercitarse es como ser rico: uno siente que hizo el trabajo y merece un premio,
 
 ---
 
+## Capítulo 10: Ahorrar
+
+[![Un hombre en mangas de camisa, de espaldas, trabaja inclinado sobre el motor de un coche viejo en un taller modesto, con una lata de monedas sobre el banco y la luz de la mañana entrando por la puerta. Al estilo de David Teniers el Joven.](../img/261101_la-psicologia-del-dinero_lo-que-sobra.jpg)](../img/261101_la-psicologia-del-dinero_lo-que-sobra.jpg)
+
+La idea del capítulo es simple: construir riqueza tiene poco que ver con el ingreso y con lo que rinden las inversiones, y mucho con la tasa de ahorro. Pasado cierto nivel de ingreso, la gente se divide en tres: los que ahorran, los que creen que no pueden y los que creen que no hace falta; el capítulo es para los dos últimos. Para explicarlo, Housel cuenta lo que pasó con el petróleo: en los años setenta el mundo parecía quedarse sin él, porque la economía crecía y lo que se podía sacar de la tierra no alcanzaba. No se acabó, y no fue solo porque se encontrara más.
+
+> La razón principal por la que superamos la crisis del petróleo es que empezamos a construir coches, fábricas y casas más eficientes en energía que las de antes. Estados Unidos usa hoy un 60 % menos de energía por cada dólar del producto interno bruto que en 1950. El rendimiento medio de todos los vehículos que circulan se ha duplicado desde 1975. Un Ford Taurus de 1989 (una berlina) promediaba 18,0 millas por galón. Un Chevrolet Suburban de 2019 (un todoterreno absurdamente grande) promedia 18,1 millas por galón.
+> [Párrafo 12](#original-psicologia-cap10-p12)
+
+Las millas por galón miden cuánto avanza un coche con un galón de combustible, unos 3,8 litros: más millas, menos gasto. El producto interno bruto es el valor de todo lo que produce un país en un año. La gracia del dato es que un sedán de Ford de 1989 y un todoterreno grande de Chevrolet de 2019 gastan lo mismo.
+
+El mundo creció su riqueza energética no consiguiendo más energía, sino necesitando menos. Encontrarla depende de la geología, el clima y la política, cosas que a nadie pertenecen; gastarla mejor depende de uno. Con el dinero pasa lo mismo: el rendimiento de una estrategia siempre está en duda, y el ahorro y la frugalidad son la parte de la ecuación que uno maneja.
+
+> Si uno ve la construcción de riqueza como algo que exigirá más dinero o grandes rendimientos de inversión, puede volverse tan pesimista como los agoreros de la energía en los años setenta. El camino por delante se ve duro y fuera del control de uno.
+> [Párrafo 19](#original-psicologia-cap10-p19)
+
+Los agoreros de la energía eran los que anunciaban que el petróleo se iba a acabar y que con él se acababa el mundo.
+
+De ahí sale la cuenta del capítulo. La riqueza es lo que sobra después de gastar lo que entra, y como se puede hacer riqueza sin un ingreso alto, pero no sin una tasa de ahorro alta, queda claro qué pesa más. Además, el valor de la riqueza es relativo a lo que uno necesita: alguien que gana un 8 % al año y necesita la mitad para ser feliz está mejor que otro que gana un 12 % y gasta todo lo que entra.
+
+> Piénsese en cuánto tiempo y esfuerzo se dedica a conseguir una décima de punto de rendimiento anual por encima del mercado (millones de horas de investigación, decenas de miles de millones de dólares de trabajo de profesionales) y es fácil ver qué puede ser más importante o más digno de perseguirse.
+> [Párrafo 30](#original-psicologia-cap10-p30)
+
+El rendimiento por encima del mercado es lo que un inversionista gana más que el promedio; una décima de punto es 0,1 %, y mover esa cifra de un año a otro ocupa a miles de profesionales.
+
+> Hay inversionistas profesionales que trabajan ochenta horas a la semana para sumar una décima de punto a sus rendimientos cuando en sus finanzas hay dos o tres puntos enteros de grasa en el estilo de vida que se pueden recortar con menos esfuerzo.
+> [Párrafo 31](#original-psicologia-cap10-p31)
+
+La grasa en el estilo de vida son los gastos que se van sumando sin que uno los note: la casa más grande, el coche mejor, la suscripción que nadie usa.
+
+Una tasa de ahorro alta es tener gastos más bajos de los que uno podría tener, y eso hace que el ahorro llegue más lejos. Lo que uno necesita, pasado cierto nivel de ingreso, es lo que queda por debajo del ego; gastar más allá de un nivel bajo de materialismo es sobre todo una manera de mostrar que uno tiene o tuvo dinero.
+
+> Cuando uno define el ahorro como la distancia entre su ego y su ingreso, entiende por qué mucha gente con un ingreso decente ahorra tan poco. Es una lucha diaria contra el instinto de desplegar las plumas de pavo real hasta el límite y de no quedarse atrás frente a los que hacen lo mismo.
+> [Párrafo 37](#original-psicologia-cap10-p37)
+
+El pavo real abre la cola para exhibirse; el libro toma esa imagen para el gasto que busca que los demás lo vean a uno.
+
+La gente que sostiene buenas finanzas en el tiempo, sin necesidad de ingresos altos, suele tener poca disposición a que le importe lo que los demás piensan de ella. Ahorrar se puede: se gasta menos si se desea menos, y se desea menos si importa menos la opinión ajena. Y no hace falta un motivo: hay quien ahorra para la cuota inicial de una casa, un coche o la jubilación, y está bien, pero ahorrar no exige una meta.
+
+> Ahorrar solo para una meta concreta tiene sentido en un mundo previsible. El nuestro no lo es. Ahorrar es una cobertura contra la capacidad inevitable que tiene la vida de sorprenderlo a uno de la peor manera en el peor momento.
+> [Párrafo 49](#original-psicologia-cap10-p49)
+
+En finanzas, una cobertura es una operación que protege de una pérdida; aquí, el ahorro protege de lo que la vida trae sin avisar.
+
+Hay otro beneficio del ahorro sin meta, que es el del capítulo 7: mandar sobre el tiempo propio. Sin una compra en el horizonte, el ahorro da opciones, flexibilidad, la posibilidad de esperar y de saltar cuando aparece la ocasión. Cada peso ahorrado es un punto del futuro que le devuelve a uno algo que iba a ser de otro, y ese rendimiento no se puede medir: por eso se pasa por alto. Un ahorro que no paga intereses puede rendir mucho si da la libertad de aceptar un trabajo con menos sueldo y más sentido, o de esperar la oportunidad que otros, sin margen, tienen que tomar a la desesperada.
+
+> Un mundo hiperconectado quiere decir que el grupo de talento con el que uno compite pasó de cientos o miles en su pueblo a millones o miles de millones en todo el planeta. Esto vale sobre todo para los trabajos que dependen de la cabeza y no de los músculos: la enseñanza, el mercadeo, el análisis, la consultoría, la contabilidad, la programación, el periodismo y hasta la medicina compiten cada vez más en grupos globales. Más campos caerán en esa categoría a medida que la digitalización borre las fronteras, a medida que «el software se coma el mundo», como dice el inversionista de riesgo Marc Andreesen.
+> [Párrafo 63](#original-psicologia-cap10-p63)
+
+El grupo de talento es el conjunto de personas con las que uno compite por un trabajo. Marc Andreessen es un inversionista de riesgo estadounidense, y «el software se come el mundo» es su manera de decir que el programa reemplaza a los negocios que no lo usan.
+
+Ese margen es cada vez más valioso. Hace un siglo el mundo era hiperlocal: el historiador Robert Gordon cuenta que el 75 % de los estadounidenses no tenía teléfono ni correo regular, y la competencia era la del pueblo. Hoy el grupo contra el que uno compite es el planeta. Cuando el grupo se agranda, la pregunta es cómo destacar, y «soy inteligente» es cada vez peor respuesta: casi 600 personas sacan la nota máxima en las pruebas de acceso a la universidad cada año. La inteligencia dejó de ser una ventaja segura; la flexibilidad sí, porque permite esperar, aprender y elegir. Mandar sobre el tiempo propio es una de las monedas más valiosas que hay, y por eso más gente puede, y debería, ahorrar. El capítulo siguiente pide dejar de intentar ser tan racional.
+
+---
+
 ## Los Originales
 
 Esta sección reúne, en el idioma del libro y por orden de aparición, los párrafos que arriba van en castellano. El número de cada uno lleva de vuelta a su lugar.
@@ -793,6 +848,29 @@ Esta sección reúne, en el idioma del libro y por orden de aparición, los pár
 
 > [Párrafo 24](#lugar-psicologia-cap9-p24)
 > One study in America found that people overestimate the number of calories they burned in a workout by a factor of four. They also then consumed, on average, about twice as many calories as they had just burned off … the fact is, you can quickly undo a lot of exercise by eating a lot of food, and most of us do.
+
+### Capítulo 10: Ahorrar
+
+> [Párrafo 12](#lugar-psicologia-cap10-p12)
+> The biggest reason we overcame the oil crisis is because we started building cars, factories, and homes that are more energy efficient than they used to be. The United States uses 60% less energy per dollar of GDP today than it did in 1950. The average miles per gallon of all vehicles on the road has doubled since 1975. A 1989 Ford Taurus (sedan) averaged 18.0 MPG. A 2019 Chevy Suburban (absurdly large SUV) averages 18.1 MPG.
+
+> [Párrafo 19](#lugar-psicologia-cap10-p19)
+> If you view building wealth as something that will require more money or big investment returns, you may become as pessimistic as the energy doomers were in the 1970s. The path forward looks hard and out of your control.
+
+> [Párrafo 30](#lugar-psicologia-cap10-p30)
+> Think about this in the context of how much time and effort goes into achieving 0.1% of annual investment outperformance—millions of hours of research, tens of billions of dollars of effort from professionals—and it’s easy to see what’s potentially more important or worth chasing.
+
+> [Párrafo 31](#lugar-psicologia-cap10-p31)
+> There are professional investors who grind 80 hours a week to add a tenth of a percentage point to their returns when there are two or three full percentage points of lifestyle bloat in their finances that can be exploited with less effort.
+
+> [Párrafo 37](#lugar-psicologia-cap10-p37)
+> When you define savings as the gap between your ego and your income you realize why many people with decent incomes save so little. It’s a daily struggle against instincts to extend your peacock feathers to their outermost limits and keep up with others doing the same.
+
+> [Párrafo 49](#lugar-psicologia-cap10-p49)
+> Only saving for a specific goal makes sense in a predictable world. But ours isn’t. Saving is a hedge against life’s inevitable ability to surprise the hell out of you at the worst possible moment.
+
+> [Párrafo 63](#lugar-psicologia-cap10-p63)
+> A hyper-connected world means the talent pool you compete in has gone from hundreds or thousands spanning your town to millions or billions spanning the globe. This is especially true for jobs that rely on working with your head versus your muscles: teaching, marketing, analysis, consulting, accounting, programming, journalism, and even medicine increasingly compete in global talent pools. More fields will fall into this category as digitization erases global boundaries—as “software eats the world,” as venture capitalist Marc Andreesen puts it.
 
 © 2026 Osmancito
 
