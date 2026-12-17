@@ -618,6 +618,42 @@ Ese margen es cada vez más valioso. Hace un siglo el mundo era hiperlocal: el h
 
 ---
 
+## Capítulo 11: Razonable es mejor que racional
+
+[![Un hombre de espaldas, sentado a la mesa de una cocina de noche, mira dos montones iguales de monedas junto a un cuaderno de cuentas, con la lámpara encendida y la ciudad por la ventana. Al estilo de Edgar Degas.](../img/261101_la-psicologia-del-dinero_mitad-y-mitad.jpg)](../img/261101_la-psicologia-del-dinero_mitad-y-mitad.jpg)
+
+El capítulo empieza por el principio: uno no es una hoja de cálculo, es una persona, y una persona emocional y estropeada. De ahí sale la regla que lo gobierna: al decidir con el dinero no hay que apuntar a la racionalidad fría. Para mostrarlo, Housel cuenta la historia de un hombre que quiso curar la sífilis con malaria. Julius Wagner-Jauregg fue un psiquiatra del siglo XIX con dos talentos: reconocía patrones y veía coraje donde otros veían locura. Su especialidad eran los enfermos de neurosífilis, que entonces era una sentencia de muerte. Sospechaba que la fiebre tenía que ver con las mejorías que veía, y a comienzos del siglo XX empezó a inyectarles fiebres: tifoidea, malaria. La malaria servía porque se podía cortar con quinina a los pocos días. Tras ensayos trágicos el experimento funcionó: seis de cada diez enfermos mejoraban, contra tres de cada diez dejados en paz. Ganó el Nobel de medicina en 1927, y la penicilina volvió obsoleto el método.
+
+> Pero Wagner-Jauregg había dado con algo. Las fiebres no son molestias accidentales: cumplen un papel en el camino del cuerpo hacia la recuperación. Hoy hay pruebas mejores y más científicas de que la fiebre sirve para combatir una infección. Se ha visto que un grado más de temperatura corporal frena la velocidad de replicación de algunos virus en un factor de 200. «Muchos investigadores han encontrado mejores desenlaces en los pacientes que presentaron fiebre», escribe un artículo de los Institutos Nacionales de Salud de Estados Unidos. El Hospital Infantil de Seattle tiene una sección en su sitio web para educar a los padres que entran en pánico con la menor subida de temperatura de un hijo: «Las fiebres activan el sistema inmunitario. Ayudan al cuerpo a combatir la infección. Las fiebres normales de entre 100 y 104 grados Fahrenheit son buenas para los niños enfermos». Pero ahí termina la ciencia y empieza la realidad.
+> [Párrafo 12](#original-psicologia-cap11-p12)
+
+Los Institutos Nacionales de Salud son la agencia de investigación médica del gobierno de Estados Unidos. Un grado Fahrenheit es un poco más de medio grado Celsius, y en esa escala la fiebre normal de un niño va de 37,8 a 40 grados.
+
+La fiebre siempre se temió y siempre fue un misterio; los romanos adoraban a Febris, la diosa que la traía. Hoy se combate con pastillas apenas sube, aunque la ciencia diga que ayuda, porque la fiebre duele y la gente no quiere dolor. El médico no busca solo curar: busca curar dentro de lo que es razonable. Puede ser racional querer fiebre con una infección, pero no es razonable, y esa distinción vale para el dinero. Las finanzas académicas buscan la estrategia matemáticamente óptima; el capítulo se pregunta por la que uno puede sostener. Harry Markowitz, que ganó el Nobel por estudiar el intercambio entre riesgo y rendimiento, repartía su propio dinero mitad y mitad.
+
+> Una es que «minimizar el arrepentimiento futuro» es difícil de justificar en el papel y fácil de justificar en la vida real. Un inversionista racional toma decisiones con datos numéricos. Uno razonable las toma en una sala de reuniones rodeado de colegas de quienes quiere buena opinión, con un cónyuge a quien no quiere defraudar, o medido contra los competidores tontos pero reales que son su cuñado, su vecino y sus propias dudas. La inversión tiene un componente social que se ignora cuando se la mira con una lente estrictamente financiera.
+> [Párrafo 23](#original-psicologia-cap11-p23)
+
+El arrepentimiento futuro es lo que uno sentiría después por una decisión de hoy; minimizarlo es elegir la opción que duela menos si las cosas salen mal. La lente financiera es mirar solo los números, sin la vida alrededor.
+
+Markowitz cambió después su estrategia y diversificó, y de ahí salen dos cosas. Una: minimizar el arrepentimiento futuro es difícil de justificar en el papel. La otra: está bien. Markowitz no es racional ni irracional: es razonable. Y en finanzas se olvida que algo puede ser técnicamente cierto y, en su contexto, un disparate.
+
+> En 2008 dos investigadores de Yale publicaron un estudio que sostenía que los ahorradores jóvenes debían potenciar sus cuentas de jubilación con un margen de dos a uno (dos dólares de deuda por cada dólar propio) al comprar acciones. Propone que los inversionistas reduzcan ese apalancamiento con la edad, de modo que un ahorrador asuma más riesgo cuando es joven y puede aguantar una montaña rusa ampliada del mercado, y menos cuando es mayor.
+> [Párrafo 26](#original-psicologia-cap11-p26)
+
+Un margen de dos a uno es comprar con el doble del dinero que uno tiene: por cada dólar propio, dos prestados. El apalancamiento es eso, usar deuda para invertir más, y multiplica la ganancia y también la pérdida.
+
+El estudio de Yale es el ejemplo de la diferencia. Con ese margen la cuenta sale en el papel: es una estrategia racional. Pero es casi absurdamente irrazonable, porque nadie normal ve evaporarse el 100 % de su jubilación y sigue como si nada. A veces hay una razón racional para preferir lo que parece irracional: querer las inversiones propias. Sin emoción no hay compromiso, y el compromiso con la estrategia en los años flacos es de lo que más pesa en el resultado. Lo mismo pasa con el sesgo local, con el gusto de comprar una acción suelta en pequeñas dosis o con hacer pronósticos que casi siempre fallan.
+
+> Jack Bogle, el difunto fundador de Vanguard, pasó su carrera en una cruzada por promover la inversión indexada de bajo costo. A muchos les pareció curioso que su hijo se hiciera gestor de un fondo de cobertura y de un fondo mutuo activos y caros. Bogle, el hombre que decía que los fondos caros violan «las humildes reglas de la aritmética», puso parte de su propio dinero en los fondos de su hijo.
+> [Párrafo 43](#original-psicologia-cap11-p43)
+
+Vanguard es la gestora de fondos de inversión que Bogle fundó y la casa de los fondos indexados, que compran el mercado entero con comisiones bajas. Un fondo de cobertura busca ganar con estrategias libres y cobra comisiones altas.
+
+El hombre que predicaba los fondos baratos tenía dinero en los fondos caros de su hijo. La explicación la da él mismo: hay cosas que se hacen por razones de familia, y la vida no siempre es coherente. De hecho, rara vez lo es.
+
+---
+
 ## Los Originales
 
 Esta sección reúne, en el idioma del libro y por orden de aparición, los párrafos que arriba van en castellano. El número de cada uno lleva de vuelta a su lugar.
@@ -871,6 +907,20 @@ Esta sección reúne, en el idioma del libro y por orden de aparición, los pár
 
 > [Párrafo 63](#lugar-psicologia-cap10-p63)
 > A hyper-connected world means the talent pool you compete in has gone from hundreds or thousands spanning your town to millions or billions spanning the globe. This is especially true for jobs that rely on working with your head versus your muscles: teaching, marketing, analysis, consulting, accounting, programming, journalism, and even medicine increasingly compete in global talent pools. More fields will fall into this category as digitization erases global boundaries—as “software eats the world,” as venture capitalist Marc Andreesen puts it.
+
+### Capítulo 11: Razonable es mejor que racional
+
+> [Párrafo 12](#lugar-psicologia-cap11-p12)
+> But Wagner-Jauregg was onto something. Fevers are not accidental nuisances. They do play a role in the body’s road to recovery. We now have better, more scientific evidence of fever’s usefulness in fighting infection. A one-degree increase in body temperature has been shown to slow the replication rate of some viruses by a factor of 200. “Numerous investigators have identified a better outcome among patients who displayed fever,” one NIH paper writes. The Seattle Children’s Hospital includes a section on its website to educate parents who may panic at the slightest rise in their child’s temperature: “Fevers turn on the body’s immune system. They help the body fight infection. Normal fevers between 100° and 104° f are good for sick children.” But that’s where the science ends and reality takes over.
+
+> [Párrafo 23](#lugar-psicologia-cap11-p23)
+> One is that “minimizing future regret” is hard to rationalize on paper but easy to justify in real life. A rational investor makes decisions based on numeric facts. A reasonable investor makes them in a conference room surrounded by co-workers you want to think highly of you, with a spouse you don’t want to let down, or judged against the silly but realistic competitors that are your brother-in-law, your neighbor, and your own personal doubts. Investing has a social component that’s often ignored when viewed through a strictly financial lens.
+
+> [Párrafo 26](#lugar-psicologia-cap11-p26)
+> In 2008 a pair of researchers from Yale published a study arguing young savers should supercharge their retirement accounts using two-to-one margin (two dollars of debt for every dollar of their own money) when buying stocks. It suggests investors taper that leverage as they age, which lets a saver take more risk when they’re young and can handle a magnified market rollercoaster, and less when they’re older.
+
+> [Párrafo 43](#lugar-psicologia-cap11-p43)
+> Jack Bogle, the late founder of Vanguard, spent his career on a crusade to promote low-cost passive index investing. Many thought it interesting that his son found a career as an active, high-fee hedge fund and mutual fund manager. Bogle—the man who said high-fee funds violate “the humble rules of arithmetic”—invested some of his own money in his son’s funds.
 
 © 2026 Osmancito
 
