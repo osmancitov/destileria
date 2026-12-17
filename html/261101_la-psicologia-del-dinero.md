@@ -534,6 +534,35 @@ Los Ferrari vuelven en el capítulo siguiente, con otra historia sobre la misma 
 
 ---
 
+## Capítulo 9: La riqueza es lo que no se ve
+
+[![Un hombre de espaldas, con abrigo gastado, camina desde un coche viejo hacia una casa modesta de madera con la ventana iluminada; al fondo, entre la niebla, brillan las luces de la ciudad al atardecer. Al estilo de George Inness.](../img/261101_la-psicologia-del-dinero_lo-que-no-se-ve.jpg)](../img/261101_la-psicologia-del-dinero_lo-que-no-se-ve.jpg)
+
+El capítulo abre con una de las ironías del dinero: la riqueza es lo que no se ve. Housel vuelve a su temporada de aparcacoches en Los Ángeles, a mediados de los años dos mil. Un Ferrari invita a suponer que su dueño es rico, y al tratar a esos clientes descubrió que no siempre: muchos eran éxitos medianos que se gastaban en el coche una parte enorme del sueldo. Roger, un muchacho del que nadie sabía a qué se dedicaba, llegaba en un Porsche, y eso bastaba para suponer.
+
+> «¿Qué pasó con tu Porsche?», le pregunté. Se lo habían quitado por dejar de pagar el préstamo del coche, dijo. No había en él ni una pizca de vergüenza. Contestó como quien anuncia la próxima jugada del partido. Todas las suposiciones que uno hubiera hecho sobre él estaban equivocadas. Los Ángeles está lleno de Roger.
+> [Párrafo 7](#original-psicologia-cap9-p7)
+
+Un coche comprado a crédito se lo lleva el banco cuando el dueño deja de pagar la cuota; eso es lo que quiere decir que se lo quitaran por impago. Housel cambia el nombre del muchacho para contarlo, y de la escena saca la lección del capítulo: lo que uno supone del que va al volante suele estar equivocado.
+
+Un coche de cien mil dólares puede ser de alguien rico, pero lo único que dice de su dueño es que tiene cien mil dólares menos que antes de comprarlo, o cien mil más de deuda. Juzgamos por lo que se ve porque es lo único que tenemos delante: las cuentas del banco no se ven, y hay una industria entera dedicada a ayudar a aparentar. La riqueza es el coche que no se compró, el diamante que no se compró, el reloj que no se lleva; no se piensa así porque lo que no se ve no se puede poner en contexto. Quien dice que quiere ser millonario muchas veces quiere decir que le gustaría gastarse un millón de dólares.
+
+> Rico es un ingreso del momento. Quien conduce un coche de cien mil dólares es casi seguro rico, porque, incluso si lo compró a crédito, hace falta cierto nivel de ingreso para pagar la cuota todos los meses. Lo mismo con quien vive en una casa grande. No es difícil detectar a los ricos: suelen esforzarse por hacerse notar.
+> [Párrafo 21](#original-psicologia-cap9-p21)
+
+El inglés separa dos palabras que el castellano suele mezclar: *rich*, el que tiene ingresos altos, y *wealthy*, el que tiene patrimonio. Rico es un ingreso del momento; adinerado es lo que se guardó. Confundirlas lleva a decisiones de dinero malas, y el capítulo usa la diferencia para todo lo que sigue.
+
+La riqueza es un ingreso que no se gastó, una opción que todavía no se ejerció, y vale por las opciones que abre. Para mostrarlo, Housel recurre al ejercicio, y Bill Bryson explica en *The Body* por qué adelgazar cuesta tanto.
+
+> Un estudio hecho en Estados Unidos encontró que la gente sobreestima en un factor de cuatro la cantidad de calorías que quemó en una sesión de ejercicio. Y después consume, en promedio, cerca del doble de las calorías que acaba de quemar… el hecho es que se puede deshacer en poco tiempo mucho ejercicio comiendo mucho, y la mayoría de nosotros lo hace.
+> [Párrafo 24](#original-psicologia-cap9-p24)
+
+Bill Bryson es un escritor estadounidense; *The Body*, de 2019, recorre el cuerpo humano. Una caloría es la unidad con que se mide la energía de los alimentos y del ejercicio. El estudio dice que la gente se cree quemando cuatro veces más de lo que quema, y que después come el doble de lo que gastó.
+
+Ejercitarse es como ser rico: uno siente que hizo el trabajo y merece un premio, y la riqueza es rechazar el premio y quemar calorías netas. Los modelos de rico abundan y los de adinerado no, porque su éxito está escondido: de quien gasta mucho se ve el coche y la casa, no el ahorro. Casi todos queremos en el fondo ser adinerados, por la libertad que dan los activos sin gastar, pero tenemos tan metido que tener dinero es gastarlo que no vemos la contención que hace falta. La gente aprende imitando, y una riqueza escondida no se puede imitar: Ronald Read, el conserje de Vermont que abrió esta página, fue modelo de muchos después de morir y de nadie en vida. El mundo está lleno de gente que parece modesta y es rica, y de gente que parece rica y vive al filo de la insolvencia. El capítulo siguiente responde para qué sirve ahorrar.
+
+---
+
 ## Los Originales
 
 Esta sección reúne, en el idioma del libro y por orden de aparición, los párrafos que arriba van en castellano. El número de cada uno lleva de vuelta a su lugar.
@@ -753,6 +782,17 @@ Esta sección reúne, en el idioma del libro y por orden de aparición, los pár
 
 > [Párrafo 14](#lugar-psicologia-cap8-p14)
 > It’s a subtle recognition that people generally aspire to be respected and admired by others, and using money to buy fancy things may bring less of it than you imagine. If respect and admiration are your goal, be careful how you seek it. Humility, kindness, and empathy will bring you more respect than horsepower ever will.
+
+### Capítulo 9: La riqueza es lo que no se ve
+
+> [Párrafo 7](#lugar-psicologia-cap9-p7)
+> “What happened to your Porsche?” I asked. It was repossessed after defaulting on his car loan, he said. There was not a morsel of shame. He responded like he was telling the next play in the game. Every assumption you might have had about him was wrong. Los Angeles is full of Rogers.
+
+> [Párrafo 21](#lugar-psicologia-cap9-p21)
+> Rich is a current income. Someone driving a $100,000 car is almost certainly rich, because even if they purchased the car with debt you need a certain level of income to afford the monthly payment. Same with those who live in big homes. It’s not hard to spot rich people. They often go out of their way to make themselves known.
+
+> [Párrafo 24](#lugar-psicologia-cap9-p24)
+> One study in America found that people overestimate the number of calories they burned in a workout by a factor of four. They also then consumed, on average, about twice as many calories as they had just burned off … the fact is, you can quickly undo a lot of exercise by eating a lot of food, and most of us do.
 
 © 2026 Osmancito
 
