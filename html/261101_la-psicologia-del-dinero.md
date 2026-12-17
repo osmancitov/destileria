@@ -514,6 +514,26 @@ Un gerontólogo estudia la vejez; Pillemer enseña en la Universidad Cornell y r
 
 ---
 
+## Capítulo 8: La paradoja del hombre en el coche
+
+[![Un aparcacoches de espaldas abre la portezuela de un deportivo rojo en la puerta de un hotel de noche, bajo la luz cálida de la marquesina. Al estilo de Toulouse-Lautrec.](../img/261101_la-psicologia-del-dinero_la-flota-aristocratica.jpg)](../img/261101_la-psicologia-del-dinero_la-flota-aristocratica.jpg)
+
+> La mejor parte de ser aparcacoches es poder conducir algunos de los coches más espectaculares que han tocado el asfalto. Los huéspedes llegaban al volante de un Ferrari, un Lamborghini o un Rolls-Royce: toda la flota aristocrática.
+> [Párrafo 1](#original-psicologia-cap8-p1)
+
+Un aparcacoches de hotel recibe el coche en la puerta y lo guarda en el garaje; en inglés el oficio se llama *valet*, y el libro lo nombra así. Housel lo fue en Los Ángeles a mediados de los años dos mil, en un hotel por cuya puerta pasaban las tres marcas de lujo que cualquiera reconoce: Ferrari, Lamborghini y Rolls-Royce. «La flota aristocrática» es su manera de decir que aquello parecía el desfile de una corte.
+
+De joven quería uno de esos coches: le parecían la señal de que uno había llegado. La ironía es que él, que los recibía, casi nunca miraba a los conductores. Quien ve pasar un coche así no piensa que el de dentro sea interesante; piensa que, si lo tuviera, los demás lo verían así. De ahí la paradoja: queremos que la riqueza avise de que merecemos admiración, y los demás no admiran, sino que toman la riqueza ajena como medida de lo que ellos también desean. Cuando nació su hijo, Housel le escribió una carta sobre esto: lo que uno busca no es el coche, el reloj ni la casa, sino el respeto y la admiración de los demás, y las cosas caras casi nunca los traen. Los que llegaban en un Ferrari, ¿sabían que él no miraba al conductor sino al coche, imaginándose al volante? ¿Lo compraron creyendo que les daría una admiración que él no les dio ni por un momento? Lo mismo vale para las casas grandes, las joyas y la ropa. No se trata de renunciar a la riqueza ni a los coches: a él le gustan los dos.
+
+> Es reconocer, con sutileza, que la gente aspira por lo general a que los demás la respeten y la admiren, y que usar el dinero para comprar cosas lujosas puede traerle menos de eso de lo que uno imagina. Si el respeto y la admiración son la meta, conviene cuidar cómo se buscan. La humildad, la amabilidad y la empatía traerán más respeto que la potencia de cualquier motor.
+> [Párrafo 14](#original-psicologia-cap8-p14)
+
+La potencia de un motor se mide en caballos de fuerza, la unidad que compara el trabajo de una máquina con el de un caballo. El cierre pone la cuenta al revés: lo que se compra con dinero pesa menos que lo que se gana en el trato.
+
+Los Ferrari vuelven en el capítulo siguiente, con otra historia sobre la misma paradoja.
+
+---
+
 ## Los Originales
 
 Esta sección reúne, en el idioma del libro y por orden de aparición, los párrafos que arriba van en castellano. El número de cada uno lleva de vuelta a su lugar.
@@ -725,6 +745,14 @@ Esta sección reúne, en el idioma del libro y por orden de aparición, los pár
 
 > [Párrafo 52](#lugar-psicologia-cap7-p52)
 > Derek Thompson of The Atlantic once described it like this: If the operating equipment of the 21st century is a portable device, this means the modern factory is not a place at all. It is the day itself. The computer age has liberated the tools of productivity from the office. Most knowledge workers, whose laptops and smartphones are portable all-purpose media-making machines, can theoretically be as productive at 2 p.m. in the main office as at 2 a.m. in a Tokyo WeWork or at midnight on the couch.
+
+### Capítulo 8: La paradoja del hombre en el coche
+
+> [Párrafo 1](#lugar-psicologia-cap8-p1)
+> The best part of being a valet is getting to drive some of the coolest cars to ever touch pavement. Guests came in driving Ferraris, Lamborghinis, Rolls-Royces—the whole aristocratic fleet.
+
+> [Párrafo 14](#lugar-psicologia-cap8-p14)
+> It’s a subtle recognition that people generally aspire to be respected and admired by others, and using money to buy fancy things may bring less of it than you imagine. If respect and admiration are your goal, be careful how you seek it. Humility, kindness, and empathy will bring you more respect than horsepower ever will.
 
 © 2026 Osmancito
 
