@@ -718,6 +718,63 @@ Las cosas cambiaron, y ahí está la rareza: cuanto más atrás se mira, más pr
 
 ---
 
+## Capítulo 13: Margen de error
+
+[![De madrugada, en un casino, un jugador solitario ante una mesa de blackjack: delante una pila pequeña de fichas y el resto del dinero guardado en el bolsillo, sin apostar; el crupier baraja a media luz. Al estilo de George Wesley Bellows.](../img/261101_la-psicologia-del-dinero_fichas-sin-apostar.jpg)](../img/261101_la-psicologia-del-dinero_fichas-sin-apostar.jpg)
+
+El capítulo empieza en un casino de Las Vegas, entre un grupo diminuto de jugadores de blackjack, el juego en que cada uno compite con el crupier por acercarse a veintiuno sin pasarse. Cuentan cartas: llevan la cuenta de las que ya salieron para saber cuáles quedan en el mazo. Juegan con probabilidades, no con certezas.
+
+> Kevin Lewis, un contador de cartas exitoso retratado en el libro *Bringing Down the House*, escribió más sobre esta filosofía: «Aunque contar cartas está estadísticamente probado que funciona, no garantiza que ganes cada mano, y mucho menos cada viaje que hagas al casino. Tenemos que asegurarnos de tener suficiente dinero para resistir cualquier racha de mala suerte».
+> [Párrafo 11](#original-psicologia-cap13-p11)
+
+*Bringing Down the House* es el libro que Ben Mezrich publicó en 2002 sobre los estudiantes del Instituto Tecnológico de Massachusetts que se hicieron ricos contando cartas en Las Vegas; Kevin Lewis es el nombre con que aparece uno de ellos. La frase dice lo que el casino enseña: una ventaja probada no gana cada mano, y la mala racha llega aunque las cuentas estén bien hechas. El margen no es una reserva para el pesimista: es lo que permite seguir sentado cuando la racha va en contra.
+
+La aritmética lo aclara: con dos por ciento de ventaja, el casino todavía gana el cuarenta y nueve por ciento de las manos, y de ahí la regla de las cien unidades. La historia está llena de buenas ideas llevadas tan lejos que se vuelven indistinguibles de las malas. Tener margen para el error es aceptar que el azar no se va y agrandar la distancia entre lo que uno cree que pasará y lo que puede pasar.
+
+> Pero la gente subestima la necesidad de margen para el error en casi todo lo que hace con dinero. Los analistas de acciones les dan a sus clientes precios objetivo, no rangos de precios. Los pronosticadores económicos predicen con cifras precisas; rara vez con probabilidades amplias. El comentarista que habla con certezas inquebrantables tendrá más seguidores que el que dice «no podemos saberlo con seguridad» y habla en probabilidades.
+> [Párrafo 20](#original-psicologia-cap13-p20)
+
+Un precio objetivo es el valor al que un analista de bolsa cree que llegará una acción en los próximos doce meses: un punto, no un intervalo. Un rango obliga a decir «depende», y el que dice «depende» pierde audiencia frente al que asegura. Benjamin Graham, el inversionista y profesor que fue mentor de Warren Buffett, llamó margen de seguridad a la distancia que separa el cálculo de la ruina, y lo resumió en una frase: sirve para volver innecesario el pronóstico. Con margen, el pronóstico puede fallar y el plan sigue en pie. Pronosticar con precisión es difícil para el contador de cartas, porque nadie sabe dónde está una carta en un mazo barajado, y para quien se pregunta cuánto rendirá la bolsa en diez años o cuándo podrá jubilarse: es el mismo problema. Lo honesto es pensar en probabilidades y moverse en la zona gris, donde varios desenlaces son aceptables.
+
+La gente hace lo contrario con su propio dinero. Max Bazerman, psicólogo de la Universidad de Harvard, mostró que casi todos calculan que la reforma de la casa ajena se pasará entre veinticinco y cincuenta por ciento del presupuesto, y que la propia se terminará a tiempo y sin sobrecostos. Admitir que nadie sabe lo que viene incomoda, y el margen pasa por cobarde.
+
+> Bill Gates lo entendió bien. Cuando Microsoft era una empresa joven, dijo que «se me ocurrió este enfoque increíblemente conservador: quería tener en el banco suficiente dinero para pagar un año de nómina incluso si no nos entraba ningún pago». Warren Buffett expresó una idea parecida cuando les dijo a los accionistas de Berkshire Hathaway en 2008: «Me he comprometido, con ustedes, con las calificadoras y conmigo mismo, a manejar siempre Berkshire con más que suficiente efectivo... Cuando tenga que elegir, no cambiaré ni una noche de sueño por la posibilidad de ganancias extra».
+> [Párrafo 25](#original-psicologia-cap13-p25)
+
+Bill Gates fundó Microsoft, la empresa de programas de computadora, y Warren Buffett preside Berkshire Hathaway, la sociedad con la que compra empresas enteras y las deja trabajar. La carta de 2008 es la que Buffett escribe cada año a los dueños de esas empresas. Los dos dicen lo mismo con palabras distintas: el dinero guardado no está dormido, compra el derecho a no tener que acertar. Y el margen no es cobardía: es lo que permite aguantar un rango de desenlaces y seguir en el juego hasta que un golpe poco probable caiga del lado de uno.
+
+El margen tiene lugares concretos. Uno es la volatilidad: una caída del treinta por ciento se aguanta en la hoja de cálculo y no siempre en la cabeza. Otro es la jubilación, que se planea con el 6,8 por ciento anual que rindió la bolsa estadounidense por encima de la inflación desde 1870. Pero el futuro puede rendir menos, o el retiro puede caer en un mercado brutal, o una enfermedad puede obligar a vaciar la cuenta.
+
+> La solución es simple: usar margen para el error al estimar los rendimientos futuros. Esto es más arte que ciencia. Para mis propias inversiones, que describiré mejor en el capítulo 20, supongo que los rendimientos que obtendré en mi vida serán un tercio más bajos que el promedio histórico. Así ahorro más de lo que ahorraría si supusiera que el futuro se parecerá al pasado. Es mi margen de seguridad. Puede que el futuro sea peor que un tercio por debajo del pasado, pero ningún margen de seguridad ofrece una garantía del 100 %. Un colchón de un tercio me basta para dormir bien de noche. Y si el futuro se parece al pasado, me llevaré una sorpresa agradable. «La mejor manera de alcanzar la felicidad es apuntar bajo», dice Charlie Munger. Maravilloso.
+> [Párrafo 34](#original-psicologia-cap13-p34)
+
+Charlie Munger fue el socio de Buffett en Berkshire Hathaway y el hombre de las frases cortas; apuntar bajo es su manera de decir que un plan que se cumple con holgura deja contento, y uno que se cumple al límite deja angustiado. El tercio menos es el margen de Housel: no garantiza nada, y por eso es margen. De aquí sale la regla práctica del capítulo, que vale para cualquier cálculo de dinero: estimar de menos y ahorrar de más.
+
+Hay un sesgo primo hermano: apegarse a probabilidades favorables cuando el lado malo es inaceptable, la ruleta rusa que «sale bien» en las estadísticas. Nassim Taleb, el operador de bolsa que escribe sobre el azar, lo dice en una línea: se puede amar el riesgo y ser enemigo de la ruina. Si algo tiene noventa y cinco por ciento de salir bien, el cinco restante llega alguna vez, y si el costo es la ruina, la ganancia no compensa. El apalancamiento, pedir prestado para que el dinero rinda más, convierte riesgos de rutina en ruinas: Lehman Brothers, el banco que quebró en 2008, no pudo comprar deuda barata en 2009. Housel reparte su dinero como una barra de pesas, una parte con riesgo y otra con terror. Stalingrado, la mayor batalla de la historia: a finales de 1942 una unidad de tanques alemana esperaba en la reserva y, cuando los tanques hicieron falta en el frente, casi ninguno funcionó.
+
+> De los 104 tanques de la unidad, menos de 20 estaban operativos. Los ingenieros encontraron pronto el problema. El historiador William Craig escribe: «Durante las semanas de inactividad detrás de las líneas del frente, los ratones de campo anidaron dentro de los vehículos y se comieron el aislamiento que cubría los sistemas eléctricos».
+> [Párrafo 47](#original-psicologia-cap13-p47)
+
+William Craig fue un historiador estadounidense y escribió *Enemy at the Gates*, el libro de 1973 sobre la batalla. El episodio es pequeño y perfecto: el ejército con el equipo más sofisticado del mundo quedó parado por unos ratones, y nadie había pensado en ellos porque pensar en ellos era absurdo. El riesgo que de verdad detiene a alguien es el que nadie escribió en la lista.
+
+A ningún diseñador de tanques se le ocurre protegerlos de los ratones. Se puede planear cada riesgo menos los que son demasiado absurdos para pasar por la cabeza, y esos hacen más daño. Buffett buscó a su reemplazo en 2006 y pidió a alguien programado para reconocer y evitar riesgos serios, incluidos los que nunca ha enfrentado. En las empresas jóvenes que financió la firma de Housel pasó lo mismo: caños rotos, tres asaltos, una planta perdida, una tienda cerrada por un perro, un correo falsificado, un fundador en crisis.
+
+> Varios de esos hechos fueron existenciales para el futuro de la empresa. Pero ninguno era previsible, porque ninguno le había pasado antes a los directores que los enfrentaron, ni a nadie que ellos conocieran. Era territorio sin cartas.
+> [Párrafo 60](#original-psicologia-cap13-p60)
+
+La lista no es un catálogo de desgracias: es la prueba de que el riesgo real no se parece a la lista de riesgos que uno escribe. Cada uno de esos hechos pudo terminar la empresa, y ninguno estaba en el guion de nadie.
+
+No se puede preparar lo que no se puede imaginar. La defensa es evitar los puntos únicos de falla: cuando muchas cosas dependen de que una funcione, y esa se rompe, la catástrofe tiene fecha.
+
+> Hay gente notablemente buena para evitar puntos únicos de falla. La mayoría de los sistemas críticos de los aviones tienen respaldos, y los respaldos suelen tener respaldos. Los aviones modernos tienen cuatro sistemas eléctricos redundantes. Se puede volar con un motor y, técnicamente, aterrizar sin ninguno, porque todo avión debe poder detenerse en una pista solo con los frenos, sin la reversa de los motores. Los puentes colgantes también pueden perder muchos de sus cables sin caerse.
+> [Párrafo 65](#original-psicologia-cap13-p65)
+
+La aviación es la escuela del principio: los sistemas críticos van con respaldo, y el respaldo con respaldo. La redundancia es el margen hecho ingeniería, y por eso se ve donde el error se paga con vidas.
+
+Con el dinero, el punto único de falla más grande es el sueldo, sin ahorro que haga de colchón entre lo que uno cree que gasta y lo que puede gastar. El truco del capítulo 10 sigue en pie: no hace falta una razón concreta para ahorrar, y se ahorra también para lo que no se puede predecir, el equivalente financiero de los ratones de campo. La parte más importante de todo plan es planear que el plan no salga como estaba planeado. El capítulo que sigue lo lleva a la vida entera.
+
+---
+
 ## Los Originales
 
 Esta sección reúne, en el idioma del libro y por orden de aparición, los párrafos que arriba van en castellano. El número de cada uno lleva de vuelta a su lugar.
@@ -1011,6 +1068,29 @@ Esta sección reúne, en el idioma del libro y por orden de aparición, los pár
 
 > [Párrafo 86](#lugar-psicologia-cap12-p86)
 > In general, no. I am no longer an advocate of elaborate techniques of security analysis in order to find superior value opportunities. This was a rewarding activity, say, 40 years ago, when our textbook was first published. But the situation has changed a great deal since then. What changed was: Competition grew as opportunities became well known; technology made information more accessible; and industries changed as the economy shifted from industrial to technology sectors, which have different business cycles and capital uses.
+
+### Capítulo 13: Margen de error
+
+> [Párrafo 11](#lugar-psicologia-cap13-p11)
+> Kevin Lewis, a successful card counter portrayed in the book Bringing Down the House, wrote more about this philosophy: Although card counting is statistically proven to work, it does not guarantee you will win every hand—let alone every trip you make to the casino. We must make sure that we have enough money to withstand any swings of bad luck.
+
+> [Párrafo 20](#lugar-psicologia-cap13-p20)
+> But people underestimate the need for room for error in almost everything they do that involves money. Stock analysts give their clients price targets, not price ranges. Economic forecasters predict things with precise figures; rarely broad probabilities. The pundit who speaks in unshakable certainties will gain a larger following than the one who says “We can’t know for sure,” and speaks in probabilities.⁴²
+
+> [Párrafo 25](#lugar-psicologia-cap13-p25)
+> Bill Gates understood this well. When Microsoft was a young company, he said he “came up with this incredibly conservative approach that I wanted to have enough money in the bank to pay a year’s worth of payroll even if we didn’t get any payments coming in.” Warren Buffett expressed a similar idea when he told Berkshire Hathaway shareholders in 2008: “I have pledged—to you, the rating agencies and myself—to always run Berkshire with more than ample cash ... When forced to choose, I will not trade even a night’s sleep for the chance of extra profits.”⁴⁴
+
+> [Párrafo 34](#lugar-psicologia-cap13-p34)
+> The solution is simple: Use room for error when estimating your future returns. This is more art than science. For my own investments, which I’ll describe more in chapter 20, I assume the future returns I’ll earn in my lifetime will be ⅓ lower than the historic average. So I save more than I would if I assumed the future will resemble the past. It’s my margin of safety. The future may be worse than ⅓ lower than the past, but no margin of safety offers a 100% guarantee. A one-third buffer is enough to allow me to sleep well at night. And if the future does resemble the past, I’ll be pleasantly surprised. “The best way to achieve felicity is to aim low,” says Charlie Munger. Wonderful.
+
+> [Párrafo 47](#lugar-psicologia-cap13-p47)
+> Out of 104 tanks in the unit, fewer than 20 were operable. Engineers quickly found the issue. Historian William Craig writes: “During the weeks of inactivity behind the front lines, field mice had nested inside the vehicles and eaten away insulation covering the electrical systems.”
+
+> [Párrafo 60](#lugar-psicologia-cap13-p60)
+> Several of these events were existential to the company’s future. But none were foreseeable, because none had previously happened to the CEOs dealing with these problems—or anyone else they knew, for that matter. It was unchartered territory.
+
+> [Párrafo 65](#lugar-psicologia-cap13-p65)
+> Some people are remarkably good at avoiding single points of failure. Most critical systems on airplanes have backups, and the backups often have backups. Modern jets have four redundant electrical systems. You can fly with one engine and technically land with none, as every jet must be capable of stopping on a runway with its brakes alone, without thrust reverse from its engines. Suspension bridges can similarly lose many of their cables without falling.
 
 © 2026 Osmancito
 
