@@ -895,6 +895,91 @@ La conclusión es entender el propio horizonte y no dejarse persuadir por quien 
 
 ---
 
+## Capítulo 17: La seducción del pesimismo
+
+[![Un anciano de barba, sentado solo en una sala en penumbra ante una mesa con papeles, levanta la vista hacia una ventana por donde entra la luz del día. Al estilo de Hans Holbein el Joven.](../img/261101_la-psicologia-del-dinero_el-sabio-que-desespera.jpg)](../img/261101_la-psicologia-del-dinero_el-sabio-que-desespera.jpg)
+
+El capítulo abre con una frase de la historiadora Deirdre McCloskey: por razones que nunca entendió, a la gente le gusta oír que el mundo va camino del infierno. El optimismo es la apuesta más razonable para casi todos, porque el mundo tiende a mejorar para casi todos casi todo el tiempo. Pero el pesimismo ocupa un lugar especial: no solo es más común, también suena más inteligente, atrapa y recibe más atención que el optimismo, al que se mira como si ignorara el riesgo.
+
+> Antes de seguir conviene definir qué es el optimismo. Los optimistas de verdad no creen que todo vaya a estar bien: eso es complacencia. El optimismo es la creencia de que las probabilidades de un buen resultado están a tu favor con el tiempo, aun cuando haya tropiezos en el camino. La idea simple de que la mayoría de la gente se levanta por la mañana tratando de hacer las cosas un poco mejores y más productivas, en vez de levantarse a causar problemas, es el fundamento del optimismo. No es complicado. Tampoco está garantizado. Es solo la apuesta más razonable para la mayoría de la gente, la mayor parte del tiempo. El difunto estadístico Hans Rosling lo decía de otra manera: «No soy optimista. Soy un posibilista muy serio».
+> [Párrafo 5](#original-psicologia-cap17-p5)
+
+Hans Rosling fue un médico y estadístico sueco que se hizo famoso explicando con datos cómo había mejorado la vida en el mundo; murió en 2017. Su frase separa dos cosas que se confunden: el optimista espera que salga bien, el posibilista mira lo que es posible con lo que hay. Housel se queda con la segunda, porque no promete nada.
+
+El 29 de diciembre de 2008 cerraba el peor año de la economía moderna: las bolsas del mundo se habían hundido, el sistema financiero vivía con respiración asistida y el desempleo subía. Cuando parecía que no podía ir peor, el diario Wall Street Journal publicó en primera plana el pronóstico de un profesor ruso, Igor Panarin: hacia junio o julio de 2010, Estados Unidos se partiría en seis pedazos, Alaska volvería a Rusia, California sería el núcleo de una república bajo influencia china, Texas encabezaría otra que caería bajo México, y Nueva York formaría parte de una «América atlántica» que quizá se uniría a la Unión Europea. No era el desvarío de un blog de sótano: estaba en la primera plana del diario financiero más prestigioso del mundo.
+
+> El 29 de diciembre de 2008 el peor año de la economía en la historia moderna estaba por terminar. Las bolsas del mundo se habían derrumbado. El sistema financiero global vivía con soporte vital día a día. El desempleo se disparaba.
+> [Párrafo 9](#original-psicologia-cap17-p9)
+
+El párrafo es la fecha y el clima, y sirve de contraste con lo que sigue: en el peor momento, el diario más serio del mundo daba espacio a un pronóstico de desintegración. Ser pesimista con la economía es legítimo, y hasta apocalíptico: la historia tiene países que no solo entraron en recesión, sino que se deshicieron.
+
+Lo interesante de las historias como la de Panarin es que su opuesto exacto, un pronóstico de optimismo desaforado, casi nunca se toma en serio. Piense en el Japón de finales de los años cuarenta: derrotado y arrasado en lo económico, lo industrial, lo cultural y lo social, con un invierno brutal en 1946 que llevó la comida a menos de ochocientas calorías por persona al día. Imagine que un académico japonés hubiera publicado entonces este artículo.
+
+> Ánimo, todos. Dentro de nuestra vida nuestra economía crecerá hasta casi quince veces el tamaño que tenía antes del fin de la guerra. Nuestra esperanza de vida casi se duplicará. Nuestra bolsa producirá rendimientos como pocas veces ha visto un país en la historia. Pasaremos más de cuarenta años sin ver el desempleo superar el 6 %. Seremos líderes mundiales en innovación electrónica y en sistemas de gestión de empresas. En poco tiempo seremos tan ricos que seremos dueños de algunos de los bienes raíces más codiciados de Estados Unidos. Los estadounidenses, por cierto, serán nuestros aliados más cercanos y tratarán de copiar nuestras ideas económicas.
+> [Párrafo 21](#original-psicologia-cap17-p21)
+
+Eso es exactamente lo que pasó en Japón en la generación siguiente a la guerra, y es la prueba del capítulo: el pronóstico opuesto al de Panarin suena absurdo, y el pesimista suena sabio. Un académico que hubiera escrito eso en 1948 habría sido echado de la sala con una recomendación de ir al médico.
+
+El pesimismo simplemente suena más inteligente y más plausible. A quien dice que todo va a estar bien se lo despacha con un encogimiento de hombros; a quien avisa de un peligro se le presta atención entera. Si alguien me dice que tiene una acción que se multiplicará por diez en un año, lo descarto por mentiroso; si un charlatán me dice que la acción que tengo va a desplomarse por fraude contable, despejo la agenda y lo escucho palabra por palabra. Diga que viene una gran recesión y los diarios lo llaman; diga que viene un crecimiento normal y a nadie le importa; diga que se acerca otra Gran Depresión y sale en televisión. Pero diga que vienen tiempos buenos, que el mercado tiene recorrido o que una empresa tiene potencial, y la reacción habitual es que uno es un vendedor o un distraído del riesgo. La industria de los boletines de inversión lo sabe hace años y está poblada de profetas de la desgracia, aunque la bolsa se haya multiplicado por 17.000 en el último siglo. Matt Ridley, en su libro *El optimista racional*, lo dijo así: un tambor constante de pesimismo ahoga cualquier canción triunfal; decir que el mundo ha mejorado puede pasar por ingenuo, decir que seguirá mejorando suena a locura, y anunciar una catástrofe puede dar un premio de genio. Hans Rosling escribió en *Factfulness* que todos los grupos que preguntó creían el mundo más aterrador, más violento y más sin esperanza de lo que es.
+
+> El atractivo intelectual del pesimismo se conoce desde hace siglos. John Stuart Mill escribió en la década de 1840: «He observado que no es el hombre que espera cuando los demás desesperan, sino el hombre que desespera cuando los demás esperan, el que es admirado por una buena clase de personas como un sabio».
+> [Párrafo 35](#original-psicologia-cap17-p35)
+
+John Stuart Mill fue un filósofo y economista británico del siglo XIX, una de las cabezas del liberalismo. Su frase nombra el mecanismo: el que desespera cuando otros esperan gana fama de lúcido, aunque se equivoque, porque la lucidez se confunde con la mala noticia.
+
+La pregunta es por qué, y qué tiene que ver con el dinero. Aquí vale repetir la premisa del libro: nadie está loco. Hay razones válidas para que el pesimismo seduzca cuando se trata de dinero, y conocerlas sirve para no llevarlas demasiado lejos. La primera es instintiva y difícil de evitar.
+
+> Parte es instintivo e inevitable. Kahneman dice que la aversión asimétrica a la pérdida es un escudo evolutivo. Escribe: cuando se comparan o se sopesan directamente, las pérdidas pesan más que las ganancias. Esta asimetría entre el poder de las expectativas o las experiencias positivas y negativas tiene una historia evolutiva. Los organismos que tratan las amenazas como más urgentes que las oportunidades tienen mejores posibilidades de sobrevivir y reproducirse.
+> [Párrafo 39](#original-psicologia-cap17-p39)
+
+Daniel Kahneman, el psicólogo que ganó el Nobel de economía, ya apareció en el capítulo 12. Su hallazgo es que perder cien duele más de lo que alegra ganar cien, y que eso no es un defecto del carácter sino una herencia útil: el que huía del ruido en la sabana vivía un día más. En el dinero, el mismo instinto exagera el miedo.
+
+A eso se suman otras cosas que hacen el pesimismo financiero fácil y más persuasivo. Una: el dinero está en todas partes, así que lo malo que pasa tiende a afectar a todos y a captar la atención de todos. Un huracán sobre Florida no pone en riesgo directo al 92 por ciento de los estadounidenses; una recesión sí puede tocar a cualquiera. Más de la mitad de los hogares de Estados Unidos tiene acciones directamente, y a los que no, la televisión les hace seguir el índice Dow Jones como su termómetro económico. Una subida del 1 por ciento se menciona de paso en el noticiero; una caída del 1 por ciento se anuncia en letras grandes y rojas. Casi nadie pregunta por qué subió el mercado, como si subir fuera su oficio, y en cambio siempre hay alguien explicando por qué bajó. Solo el 2,5 por ciento de los estadounidenses tenía acciones en vísperas del desplome de 1929, y el país entero miró el derrumbe como si fuera su propio destino, fuera uno abogado, agricultor o mecánico.
+
+> Esta caída de valor afectó de inmediato solo a unos pocos estadounidenses. Pero tan de cerca habían seguido los demás el mercado y lo habían tomado como un índice de su destino, que de pronto detuvieron buena parte de su actividad económica. Como escribió después el economista Joseph Schumpeter, «la gente sintió que el suelo bajo sus pies se hundía».
+> [Párrafo 55](#original-psicologia-cap17-p55)
+
+Eric Rauchway es un historiador estadounidense que estudia la Gran Depresión; Joseph Schumpeter fue un economista austríaco que enseñó en Harvard. La escena explica el mecanismo del pánico: la caída fue de pocos, pero el miedo se contagió a todos, y con el miedo se paró el gasto.
+
+Hay dos temas que afectan la vida de cualquiera, tenga interés o no: el dinero y la salud. La salud es un asunto individual; el dinero es sistémico, y en un sistema donde la decisión de uno afecta a todos, se entiende que el riesgo financiero tenga un reflector que ningún otro tema tiene. La segunda razón es que el pesimista suele extender la tendencia del presente sin contar con que los mercados se adaptan. En 2008 el ambientalista Lester Brown escribió que hacia 2030 China necesitaría 98 millones de barriles de petróleo al día, cuando el mundo producía 85 y quizá no produciría mucho más: ahí se acababan las reservas. En ese escenario tiene razón. Pero así no funcionan los mercados: hay una ley de hierro según la cual las circunstancias extremas, buenas o malas, rara vez duran, porque la oferta y la demanda se adaptan de maneras difíciles de predecir. El barril que costaba 20 dólares en 2001 llegó a 138 en 2008, y a ese precio sacar petróleo difícil era como sacar oro.
+
+> Los incentivos de los productores de petróleo cambiaron por completo. Los yacimientos de difícil acceso que no valían la pena a 20 dólares el barril, porque el costo de perforar no compensaba el precio de venta, se volvieron la mina de oro de una vida ahora que un barril se vendía a 138.
+> [Párrafo 65](#original-psicologia-cap17-p65)
+
+De ahí salió el auge del fracking, la técnica de romper la roca con agua y arena para sacar petróleo y gas atrapados. El historiador del petróleo Daniel Yergin calcula que el 86 por ciento de las reservas de Estados Unidos no viene de lo estimado al descubrirlas, sino de las revisiones que llegan cuando mejora la tecnología; con eso, la producción estadounidense pasó de unos cinco millones de barriles diarios en 2008 a trece en 2019, y la mundial supera hoy los cien millones.
+
+Al pesimista que en 2008 extendía la tendencia del petróleo, las cosas le parecían malas; al realista que entendía que la necesidad es la madre de la invención, mucho menos asustadizas. Suponer que lo feo seguirá feo es un pronóstico fácil de hacer y persuasivo, porque no exige imaginar un mundo que cambie. Pero los problemas se corrigen y la gente se adapta: las amenazas incentivan soluciones de igual tamaño. La tercera razón es de ritmo: el progreso ocurre demasiado despacio para notarlo y los retrocesos demasiado rápido para ignorarlos. Hay muchas tragedias de la noche a la mañana; casi no hay milagros de la noche a la mañana.
+
+> El 5 de enero de 1889, el Detroit Free Press rechazó el viejo sueño de que el hombre pudiera volar algún día. Los aeroplanos, escribió el diario, «parecen imposibles».
+> [Párrafo 76](#original-psicologia-cap17-p76)
+
+El texto que sigue en el libro hace la cuenta: el aparato más liviano, con combustible y piloto, no bajaría de 300 o 400 libras, y ningún animal vuela por encima de cincuenta. La naturaleza había llegado a su límite y había fracasado en pasarlo. La conclusión era razonable y estaba equivocada.
+
+Seis meses después, Orville Wright dejó la escuela secundaria para ayudar a su hermano Wilbur a armar una imprenta en el cobertizo del patio. Fue la primera invención de los dos, y no la última. Si hay que hacer la lista de los inventos más importantes del siglo XX, el avión está al menos entre los cinco primeros, si no es el primero: empezó guerras mundiales, las terminó y unió ciudades, campos, océanos y países. Pero la historia de los hermanos tiene una vuelta: después de conquistar el vuelo, nadie pareció notarlo.
+
+> En su libro de 1952 sobre la historia de Estados Unidos, Frederick Lewis Allen escribió: pasaron varios años antes de que el público entendiera lo que hacían los Wright; la gente estaba tan convencida de que volar era imposible que la mayoría de los que los vieron volar por Dayton, Ohio, en 1905 decidió que lo que había visto debía ser un truco sin importancia, más o menos como la mayoría de la gente hoy vería una demostración de, digamos, telepatía. No fue hasta mayo de 1908, casi cuatro años y medio después del primer vuelo, cuando se envió a reporteros experimentados a observar lo que hacían, cuando editores con oficio dieron crédito a sus despachos entusiasmados, y el mundo despertó por fin al hecho de que el vuelo humano se había logrado.
+> [Párrafo 82](#original-psicologia-cap17-p82)
+
+Frederick Lewis Allen fue un historiador estadounidense que contó la vida corriente de su país, y ya apareció en el capítulo 1 con la Depresión. El detalle importa: no fue la falta de testigos sino la falta de creencia lo que retrasó el asombro. El mundo tuvo el avión delante y siguió pensando que era un truco.
+
+Aun después de entender la maravilla, la subestimaron durante años: primero fue arma militar, después juguete de ricos, después quizá un transporte para unos pocos. El diario Washington Post escribió en 1909 que nunca habría fletes aéreos comerciales y que la carga seguiría arrastrándose por la tierra paciente; el primer avión de carga despegó cinco meses después. Compare esa lentitud para volverse optimista sobre el avión con la velocidad con que se atiende a lo que alimenta el pesimismo: una quiebra, una guerra, un avión que se cae. El crecimiento lo mueve el interés compuesto, que siempre toma tiempo; la destrucción la mueven los puntos únicos de falla, que ocurren en segundos, y la pérdida de confianza, que ocurre en un instante. Es más fácil armar un relato con el pesimismo porque sus piezas están frescas; el relato optimista exige mirar un tramo largo de historia, que se olvida y cuesta más juntar.
+
+> Piense en el avance de la medicina. Mirar el último año sirve de poco. Cualquier década tampoco ayuda mucho. Pero mirar los últimos cincuenta años muestra algo extraordinario. Por ejemplo, la tasa de muertes por enfermedad del corazón ajustada por edad ha bajado más del 70 por ciento desde 1965, según los Institutos Nacionales de Salud. Una caída del 70 por ciento en la mortalidad por enfermedad del corazón basta para salvar algo así como medio millón de vidas estadounidenses al año. Imagínese la población de Atlanta salvada cada año.
+> [Párrafo 93](#original-psicologia-cap17-p93)
+
+Los Institutos Nacionales de Salud son la agencia de investigación médica del gobierno de Estados Unidos. Atlanta es una ciudad de unos quinientos mil habitantes, y la comparación hace visible lo que no se ve: un progreso que ocurre todos los días, repartido en millones de personas, no produce titulares. Un huracán cinco veces por semana llamaría más la atención que ese medio millón de vidas al año.
+
+Lo mismo pasa en las empresas, donde hace falta años para entender la importancia de un producto y una quiebra puede llegar de un día para otro; en la bolsa, donde una caída del 40 por ciento en seis meses abre investigaciones del Congreso y una subida del 140 por ciento en seis años pasa casi inadvertida; y en las carreras, donde una reputación tarda una vida en construirse y un solo correo en destruirse. La punzada corta del pesimismo gana mientras el tirón poderoso del optimismo pasa sin que nadie lo mida. De ahí vuelve la regla de un capítulo anterior: al invertir hay que identificar el precio del éxito, que es la volatilidad y la pérdida dentro del fondo largo del crecimiento, y estar dispuesto a pagarlo.
+
+> En 2004 el diario The New York Times entrevistó a Stephen Hawking, el científico cuya enfermedad incurable de las neuronas lo dejó paralizado y sin habla a los 21 años.
+> [Párrafo 100](#original-psicologia-cap17-p100)
+
+Hawking fue un físico teórico británico que estudió los agujeros negros y escribió *Breve historia del tiempo*, el libro que lo hizo famoso fuera de la ciencia. La entrevista es de 2004, cuando ya llevaba décadas hablando por computadora. Lo que sigue en el libro es su respuesta.
+
+Por su computadora, Hawking le dijo al entrevistador que estaba entusiasmado por vender libros a gente común. El diario le preguntó si siempre era así de alegre, y él contestó que sus expectativas se habían reducido a cero a los veintiún años, y que todo lo que vino después era un regalo. Esperar que las cosas sean magníficas deja el mejor escenario plano: si todo tiene que ser extraordinario, lo extraordinario se vuelve normal. El pesimismo, en cambio, baja las expectativas y achica la distancia entre lo que puede pasar y lo que a uno lo haría feliz. Quizá por eso seduce: esperar que las cosas salgan mal es la mejor manera de llevarse una sorpresa agradable cuando no salen así. Lo cual, ironía de por medio, es algo por lo que estar optimista. El capítulo que sigue trata de las historias.
+
+---
+
 ## Los Originales
 
 Esta sección reúne, en el idioma del libro y por orden de aparición, los párrafos que arriba van en castellano. El número de cada uno lleva de vuelta a su lugar.
@@ -1259,6 +1344,41 @@ Esta sección reúne, en el idioma del libro y por orden de aparición, los pár
 
 > [Párrafo 55](#lugar-psicologia-cap16-p55)
 > But while we can see how much money other people spend on cars, homes, clothes, and vacations, we don’t get to see their goals, worries, and aspirations. A young lawyer aiming to be a partner at a prestigious law firm might need to maintain an appearance that I, a writer who can work in sweatpants, have no need for. But when his purchases set my own expectations, I’m wandering down a path of potential disappointment because I’m spending the money without the career boost he’s getting. We might not even have different styles. We’re just playing a different game. It took me years to figure this out.
+
+### Capítulo 17: La seducción del pesimismo
+
+> [Párrafo 5](#lugar-psicologia-cap17-p5)
+> Before we go further we should define what optimism is. Real optimists don’t believe that everything will be great. That’s complacency. Optimism is a belief that the odds of a good outcome are in your favor over time, even when there will be setbacks along the way. The simple idea that most people wake up in the morning trying to make things a little better and more productive than wake up looking to cause trouble is the foundation of optimism. It’s not complicated. It’s not guaranteed, either. It’s just the most reasonable bet for most people, most of the time. The late statistician Hans Rosling put it differently: “I am not an optimist. I am a very serious possibilist.”
+
+> [Párrafo 9](#lugar-psicologia-cap17-p9)
+> As things looked like they couldn’t get worse, The Wall Street Journal published a story arguing that we hadn’t seen anything yet. It ran a front-page article on the outlook of a Russian professor named Igor Panarin whose economic views rival the flair of science fiction writers.
+
+> [Párrafo 21](#lugar-psicologia-cap17-p21)
+> Chin up, everyone. Within our lifetime our economy will grow to almost 15 times the size it was before the end of the war. Our life expectancy will nearly double. Our stock market will produce returns like any country in history has rarely seen. We will go more than 40 years without ever seeing unemployment top 6%. We will become a world leader in electronic innovation and corporate managerial systems. Before long we will be so rich that we will own some of the most prized real estate in the United States. Americans, by the way, will be our closest ally and will try to copy our economic insights.
+
+> [Párrafo 35](#lugar-psicologia-cap17-p35)
+> The intellectual allure of pessimism has been known for ages. John Stuart Mill wrote in the 1840s: “I have observed that not the man who hopes when others despair, but the man who despairs when others hope, is admired by a large class of persons as a sage.”
+
+> [Párrafo 39](#lugar-psicologia-cap17-p39)
+> Part of it is instinctual and unavoidable. Kahneman says the asymmetric aversion to loss is an evolutionary shield. He writes: When directly compared or weighted against each other, losses loom larger than gains. This asymmetry between the power of positive and negative expectations or experiences has an evolutionary history. Organisms that treat threats as more urgent than opportunities have a better chance to survive and reproduce.
+
+> [Párrafo 55](#lugar-psicologia-cap17-p55)
+> This fall in value immediately afflicted only a few Americans. But so closely had the others watched the market and regarded it as an index of their fates that they suddenly stopped much of their economic activity. As the economist Joseph Schumpeter later wrote, “people felt that the ground under their feet was giving way.”⁵⁸
+
+> [Párrafo 65](#lugar-psicologia-cap17-p65)
+> The incentives for oil producers changed dramatically. Hard-to-tap oil supplies that weren’t worth the fight at $20 a barrel—the cost of drilling didn’t offset the price you could sell it for—became the bonanza of a lifetime now that you could sell a barrel for $138.
+
+> [Párrafo 76](#lugar-psicologia-cap17-p76)
+> On January 5th, 1889, the Detroit Free Press pushed back against the long-held dream that man could one day fly like a bird. Airplanes, the paper wrote, “appear impossible”:
+
+> [Párrafo 82](#lugar-psicologia-cap17-p82)
+> In his 1952 book on American history, Frederick Lewis Allen wrote: Several years went by before the public grasped what the Wrights were doing; people were so convinced that flying was impossible that most of those who saw them flying about Dayton [Ohio] in 1905 decided that what they had seen must be some trick without significance—somewhat as most people today would regard a demonstration of, say, telepathy. It was not until May, 1908—nearly four and a half years after the Wright’s first flight
+
+> [Párrafo 93](#lugar-psicologia-cap17-p93)
+> Consider the progress of medicine. Looking at the last year will do you little good. Any single decade won’t do much better. But looking at the last 50 years will show something extraordinary. For example, the age-adjusted death rate per capita from heart disease has declined more than 70% since 1965, according to the National Institute of Health.⁶³ A 70% decline in heart-disease death is enough to save something like half a million American lives per year. Picture the population of Atlanta saved every year.
+
+> [Párrafo 100](#lugar-psicologia-cap17-p100)
+> In 2004 The New York Times interviewed Stephen Hawking, the scientist whose incurable motor-neuron disease left him paralyzed and unable to talk at age 21.
 
 © 2026 Osmancito
 
