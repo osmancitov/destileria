@@ -648,6 +648,105 @@ El capítulo cierra con un resumen de combinaciones —4 y 9, 9 y 18, 5 y 20, 10
 
 ---
 
+## Los osciladores y la opinión contraria
+
+[![Un muelle de piedra al atardecer sobre un agua quieta y ancha: junto al muelle, una boya roja y blanca sube y baja con la marea alrededor de su línea de flotación, y su cadena deja un rastro curvo bajo la superficie; dos barcas amarradas se mecen en sentido contrario, una cabeceando hacia arriba y la otra hacia abajo. El cielo está en calma, con reflejos anaranjados y lilas sobre el agua. Al estilo de Claude Monet: Impresionismo, luz y reflejos sobre el agua, pinceladas sueltas, paleta suave. Sin fotorrealismo. Etiqueta discreta en esquina inferior derecha: La boya y la marea · Claude Monet · Osmancito.](../img/261102_analisis-tecnico-de-los-mercados-financieros_los-osciladores-y-la-opinion-contraria.jpg)](../img/261102_analisis-tecnico-de-los-mercados-financieros_los-osciladores-y-la-opinion-contraria.jpg)
+
+En los mercados sin tendencia, donde el precio se mueve de lado dentro de una banda, los sistemas que siguen tendencia simplemente no funcionan. El oscilador es la herramienta hecha para ese terreno, y el capítulo empieza advirtiendo que su valor no se agota ahí.
+
+> El valor del oscilador no se limita, sin embargo, a las bandas horizontales. Usado junto con los gráficos de precio en las fases de tendencia, el oscilador se vuelve un aliado valiosísimo porque avisa al operador de los extremos de corto plazo, las condiciones que se conocen como sobrecompra y sobreventa. También puede advertir que una tendencia está perdiendo impulso antes de que esa situación se vea en el precio mismo. Los osciladores pueden señalar que una tendencia se acerca a su final mostrando ciertas divergencias.
+> [Párrafo 2](#original-murphy-cap10-p2)
+
+Las tres cosas que anuncia el párrafo son las tres que el capítulo va a desarrollar: extremos, pérdida de impulso y divergencias. Y las tres son avisos, no órdenes: el oscilador es un ayudante, no el jefe.
+
+El oscilador se dibuja debajo del gráfico de precio: una banda horizontal cuyos picos y valles coinciden con los del precio, con una línea central que suele ser el cero y, en algunos, límites de 0 a 100. La regla general es comprar cuando la línea está abajo y vender cuando está arriba. La forma más básica es el impulso: la diferencia entre el cierre de hoy y el de hace diez días, dibujada alrededor de cero. Con cinco días la línea es más nerviosa; con cuarenta, más suave.
+
+> Hablemos un poco más de lo que mide este indicador de impulso. Al dibujar las diferencias de precio de un periodo fijo, el técnico está estudiando las tasas de ascenso o de descenso. Si los precios suben y la línea de impulso está sobre la línea cero y subiendo, la tendencia al alza está acelerando. Si la línea de impulso, que venía inclinada hacia arriba, empieza a aplanarse, eso significa que las ganancias nuevas de los últimos cierres son iguales a las de diez días atrás. Aunque los precios sigan avanzando, la tasa de ascenso (la velocidad) se niveló. Cuando la línea de impulso empieza a caer hacia la línea cero, la tendencia al alza sigue vigente pero a una tasa que desacelera. La tendencia está perdiendo impulso.
+> [Párrafo 11](#original-murphy-cap10-p11)
+
+El impulso mide velocidad, no posición: es la aguja del velocímetro, no el cuentakilómetros. Un coche puede seguir avanzando mientras la aguja baja, y eso es exactamente lo que la línea anuncia antes de que el precio lo muestre.
+
+La línea de impulso mide la velocidad, no el nivel: si las ganancias nuevas son iguales a las de diez días atrás, la línea se aplana aunque el precio siga subiendo, y cuando empieza a bajar hacia el cero, la tendencia alcista sigue pero desacelera. Por eso va siempre un paso delante del precio. Muchos usan el cruce del cero como señal de compra o de venta, con una condición: nunca contra la tendencia dominante.
+
+> Un problema de la línea de impulso, tal como se describió, es que no tiene un límite superior ni inferior fijo. Se dijo antes que uno de los grandes valores del análisis de osciladores es poder determinar cuándo un mercado está en zona extrema. Pero, ¿qué tan alto es demasiado alto y qué tan bajo es demasiado bajo en la línea de impulso? La forma más simple de resolverlo es la inspección visual. Mire el historial de la línea de impulso en el gráfico y trace líneas horizontales por sus límites superior e inferior. Habrá que ajustarlas cada tanto, sobre todo después de un cambio de tendencia importante, pero es la manera más simple y probablemente la más eficaz de identificar los extremos.
+> [Párrafo 16](#original-murphy-cap10-p16)
+
+Sin escala fija no hay extremo objetivo: el mismo valor puede ser normal en un mercado y una señal en otro. De ahí el remedio casero de Murphy: calibrar el instrumento a ojo contra su propia historia, y volver a calibrarlo cuando la tendencia cambie.
+
+La tasa de cambio (ROC) hace lo mismo con una razón en lugar de una resta: divide el cierre de hoy entre el de hace diez días y pone el 100 como línea central. Y de dos promedios móviles sale un tercer oscilador: el histograma de su diferencia. Cuando las dos líneas se separan demasiado, el mercado está en un extremo y la tendencia se detiene hasta que la corta vuelve a la larga, que es la zona de compra ideal en una subida.
+
+> Es posible normalizar un oscilador dividiendo sus valores entre un divisor constante. En la construcción de su índice de canal de materias primas (CCI), Donald R. Lambert compara el precio actual con un promedio móvil de un lapso elegido, por lo general 20 días. Después normaliza los valores del oscilador con un divisor basado en la desviación media. El CCI oscila así en un rango constante, de +100 hacia arriba a −100 hacia abajo. Lambert recomendaba posiciones largas en los mercados con valores por encima de +100, y los mercados con CCI por debajo de −100 eran candidatos a ventas en corto.
+> [Párrafo 23](#original-murphy-cap10-p23)
+
+Normalizar es poner la misma regla a todos los mercados: en vez de preguntar cuánto subió el oscilador, se pregunta cuántas desviaciones medias se apartó. Así el +100 significa lo mismo en el oro que en el trigo, que es lo que faltaba cuando la línea no tenía límites.
+
+El RSI lo presentó J. Welles Wilder en su libro de 1978, Nuevos conceptos en sistemas técnicos de comercio, y es el oscilador que Murphy usa para mostrar los principios generales, por lo popular que es. Wilder señaló los dos problemas de la línea de impulso: el movimiento errático que provocan los valores que se caen del cálculo, y la falta de un rango fijo para comparar.
+
+> El término «fuerza relativa» es, dicho sea de paso, un nombre mal puesto que confunde a quien lo conoce del análisis bursátil. Fuerza relativa suele significar una línea de razón que compara dos entidades distintas: la razón entre una acción o un grupo industrial y el índice S&P 500 es una forma de medir la fuerza relativa de distintas acciones o grupos contra una referencia objetiva. Más adelante mostraremos lo útil que puede ser el análisis de fuerza relativa o de razones. El índice de fuerza relativa de Wilder no mide en realidad la fuerza relativa entre entidades distintas y, en ese sentido, el nombre engaña un poco. Lo que sí resuelve el RSI es el problema del movimiento errático y la necesidad de un límite superior e inferior constante. La fórmula se calcula así:
+> [Párrafo 26](#original-murphy-cap10-p26)
+
+Son dos cosas distintas con el mismo nombre: la fuerza relativa clásica compara dos activos entre sí; el RSI de Wilder compara un activo consigo mismo, sus días de ganancia contra sus días de pérdida. La aclaración evita confundir dos herramientas que sirven para fines distintos.
+
+El RSI se calcula con 14 días (14 semanas en gráficos semanales): se promedian los puntos ganados y los perdidos, y la razón entre ambos entra en la fórmula. Se dibuja de 0 a 100, con 70 y 30 como extremos que en mercados alcistas y bajistas se corren a 80 y 20. Wilder llamó fallos de swing a las figuras que aparecen en esas zonas, y sobre el RSI también se pueden trazar líneas de tendencia y promedios.
+
+> En mi propia experiencia con el oscilador RSI, su mayor valor está en los fallos de swing o divergencias que ocurren cuando el RSI está por encima de 70 o por debajo de 30. Aclaremos otro punto importante del uso de osciladores. Toda tendencia fuerte, al alza o a la baja, suele producir una lectura extrema del oscilador en poco tiempo. En esos casos, decir que un mercado está sobrecomprado o sobrevendido suele ser prematuro y puede hacer salir demasiado pronto de una tendencia rentable. En tendencias alcistas fuertes, los mercados sobrecomprados pueden seguir sobrecomprados un buen rato. Que el oscilador haya entrado en la zona alta no es razón suficiente para liquidar una posición larga (ni, mucho peor, para vender en corto contra una tendencia alcista fuerte).
+> [Párrafo 32](#original-murphy-cap10-p32)
+
+Es el error más caro del principiante: vender porque el RSI pasó de 70 y quedarse mirando cómo la tendencia sigue sin él. La sobrecompra no es una orden de venta, es un estado que puede durar semanas.
+
+La primera entrada en la zona extrema es un aviso; la que importa es la segunda, y si esa segunda no confirma los máximos o mínimos del precio, hay divergencia. El 50 hace de soporte y resistencia en los retrocesos, y el cruce de vuelta por encima del 30, o por debajo del 70, lo toman muchos como confirmación.
+
+> El oscilador estocástico lo popularizó George Lane (presidente de Investment Educators, Inc., Watseka, Illinois). Se basa en la observación de que, cuando los precios suben, los cierres tienden a quedar cerca del extremo alto del rango del precio. Al contrario, en las bajadas el cierre tiende a quedar cerca del extremo bajo del rango. En el proceso estocástico se usan dos líneas, la %K y la %D. La %D es la más importante y es la que da las señales principales.
+> [Párrafo 36](#original-murphy-cap10-p36)
+
+La idea de Lane es de presión, no de nivel: donde cierra el precio dentro del rango del día dice quién ganó la última batalla. Si los cierres se pegan arriba una y otra vez, los compradores siguen mandando aunque el precio no suba mucho.
+
+El estocástico mide, en porcentaje, dónde está el último cierre dentro del rango de las últimas catorce sesiones: eso es la %K, y la %D es su promedio de tres, más suave y más fiable. Sobre 80 y bajo 20 aparecen las divergencias que importan, y la señal se dispara cuando la %K cruza a la %D. Se puede usar en semanal y en mensual, y Larry Williams construyó su %R con la misma idea, al revés.
+
+> El largo de los osciladores se puede atar a los ciclos del mercado. Se usa un periodo de la mitad del ciclo. Los valores populares de 5, 10 y 20 días se basan en periodos de calendario de 14, 28 y 56 días. El RSI de Wilder usa 14 días, que es la mitad de 28. En el capítulo anterior vimos por qué los números 5, 10 y 20 aparecen una y otra vez en las fórmulas de promedios móviles y osciladores, así que no lo repetimos aquí. Basta decir que 28 días de calendario (20 días de negociación) representan un ciclo mensual dominante importante y que los otros números se relacionan armónicamente con ese ciclo mensual. La popularidad del impulso de 10 días y del RSI de 14 se apoya en buena parte en el ciclo de 28 días y mide la mitad de ese ciclo dominante. Volveremos sobre la importancia de los ciclos en el capítulo 14.
+> [Párrafo 46](#original-murphy-cap10-p46)
+
+Los números del oficio no son capricho: 28 días de calendario son un mes, veinte sesiones, y el resto son sus mitades y sus dobles. Elegir 14 en el RSI o 10 en el impulso es medir medio ciclo mensual, ni más ni menos.
+
+El capítulo ya tiene sus piezas: impulso, tasa de cambio, cruce de promedios, RSI, estocásticos y ciclos. Y ahora la advertencia que Murphy repite: la divergencia es lo más valioso del oscilador, pero nunca vale más que la tendencia. En el arranque de un movimiento, justo tras una ruptura, el oscilador ya está en extremo y esperar su corrección hace perder el tren.
+
+> En esos casos, lo mejor es ignorar el oscilador por un tiempo y tomar la posición. La razón es que, en las primeras etapas de una tendencia nueva, después de una ruptura importante, los osciladores suelen llegar a extremos muy rápido y quedarse ahí un rato. En esos momentos la consideración principal debe ser el análisis básico de tendencia, y el oscilador tiene un papel menor. Más adelante, cuando la tendencia madura, hay que darle más peso. (Veremos en el capítulo 13 que la quinta y última onda del análisis de Elliott suele confirmarse con divergencias bajistas del oscilador.) Muchos movimientos alcistas dinámicos se los perdieron operadores que vieron la señal de tendencia principal pero decidieron esperar a que su oscilador entrara en sobreventa para comprar. En resumen: preste menos atención al oscilador en las primeras etapas de un movimiento importante y mucha atención a sus señales cuando el movimiento madura.
+> [Párrafo 51](#original-murphy-cap10-p51)
+
+Es una regla de calendario, no de fórmula: el mismo indicador pesa poco al principio de un tramo y mucho al final. Quien la ignora se queda fuera de los arranques y entra justo cuando la tendencia ya está cansada.
+
+Con el MACD las señales llegan cuando la línea rápida cruza la lenta, y además los valores oscilan sobre el cero, así que sirve como oscilador: sobrecompra arriba, sobreventa abajo. Su histograma muestra cuándo el hueco entre las líneas se ensancha o se estrecha, y sus giros avisan antes que el cruce, útiles para salir y peligrosos para entrar contra la tendencia. Y en semanal, las señales mandan sobre las diarias.
+
+> Mencionamos en el capítulo anterior una técnica de oscilador que usa dos promedios móviles exponenciales, y aquí está. El indicador de convergencia y divergencia de promedios móviles, o simplemente MACD, lo desarrolló Gerald Appel. Lo que lo hace tan útil es que combina algunos de los principios de oscilador que ya explicamos con un enfoque de cruce de dos promedios. En la pantalla verá solo dos líneas, aunque en el cálculo se usan tres. La línea rápida (la línea MACD) es la diferencia entre dos promedios exponenciales de los cierres (por lo general los últimos 12 y 26 días o semanas). La línea lenta (la línea de señal) es un promedio exponencial de 9 periodos de la línea MACD. Appel recomendaba originalmente un juego de números para las señales de compra y otro para las de venta. La mayoría de los operadores usa los valores por defecto 12, 26 y 9 en todos los casos, también en días y semanas. (Ver figura 10.19a.)
+> [Párrafo 52](#original-murphy-cap10-p52)
+
+El MACD es dos herramientas en una: el cruce de dos promedios del capítulo 9 y un oscilador de cero. Appel lo armó con 12, 26 y 9 y esos números se volvieron el estándar, aunque él mismo usaba otros para comprar y para vender.
+
+La opinión contraria es el estudio de esos extremos por el lado psicológico, la tercera dimensión del análisis. Sus números llegan de encuestas semanales a los profesionales, como el índice de consenso que publica Consensus cada viernes y que usa el 75 % como sobrecompra y el 25 % como sobreventa. La lógica es sencilla: un especulador con todos sus fondos dentro ya está sobrecomprado, no le queda dinero para seguir empujando.
+
+> Humphrey B. Neill, considerado el decano del pensamiento contrario, expuso sus teorías en un libro de 1954 titulado El arte de pensar al contrario. Diez años después, en 1964, James H. Sibbet empezó a aplicar los principios de Neill al comercio de futuros creando el servicio de asesoría Market Vane, que incluye los números del Consenso Alcista (Market Vane, P.O. Box 90490, Pasadena, CA 91109). Cada semana se hace una encuesta entre las cartas de mercado para determinar el grado de optimismo o pesimismo de los profesionales de las materias primas. El propósito de la encuesta es cuantificar el sentimiento del mercado en un conjunto de números que se puedan analizar y usar en la previsión. El razonamiento es que la mayoría de los operadores de futuros se deja influir mucho por los servicios de asesoría; vigilando las opiniones de las cartas profesionales se obtiene, entonces, una medida bastante exacta de la actitud del público operador.
+> [Párrafo 58](#original-murphy-cap10-p58)
+
+Lo que hace Sibbet es convertir una opinión en un dato: si los asesores escriben lo que piensan y el público los lee, contar cuántos son alcistas mide, de rebote, cuánto dinero ya está comprometido en el lado equivocado.
+
+De ahí sale la comparación de manos fuertes y débiles: si el 80 % está largo, el 20 % que está corto tiene que sostener posiciones cuatro veces mayores y mejor financiadas. El punto de equilibrio de estos números es el 55 %, por el sesgo alcista del público, y los extremos son el 90 % y el 20 %. Conviene esperar un cambio en la dirección de las cifras, mirar el interés abierto (que no debe seguir creciendo), el informe de compromisos de los operadores (los coberturistas, por debajo del 50 %) y la reacción del precio a las noticias.
+
+> Una segunda característica de esta filosofía es su capacidad de comparar manos fuertes con manos débiles. El comercio de futuros es un juego de suma cero: por cada largo hay un corto. Si el 80 % de los operadores está del lado largo de un mercado, el 20 % restante (el que tiene posiciones cortas) debe estar lo bastante financiado para absorber los largos del otro 80 %. Los cortos tienen, por lo tanto, posiciones mucho más grandes que los largos (en este caso, cuatro a uno).
+> [Párrafo 63](#original-murphy-cap10-p63)
+
+La suma cero es lo que hace tan útil la cuenta: no se puede estar todos del mismo lado. Los pocos que aguantan el lado contrario lo hacen con posiciones grandes y bolsillos hondos, y esos son los que ganan cuando el débil suelta.
+
+En las acciones, el mismo ejercicio se hace con las encuestas que Barron's publica los fines de semana en su sección de laboratorio de mercado, con cuatro sondeos de sentimiento y las cifras de la semana anterior y de dos y tres semanas atrás para comparar. Y la regla no cambia de mercado a mercado: demasiado optimismo es malo, demasiado pesimismo es bueno.
+
+> Investors Intelligence (30 Church Street, New Rochelle, NY 10801) hace una encuesta semanal entre asesores de inversión y produce tres números: el porcentaje de asesores alcistas, el de bajistas y el de los que esperan una corrección del mercado. Las lecturas alcistas por encima del 55 % avisan de demasiado optimismo y son potencialmente negativas para el mercado. Las lecturas por debajo del 35 % reflejan demasiado pesimismo y se consideran positivas. La cifra de corrección representa a los asesores que son alcistas pero esperan debilidad de corto plazo.
+> [Párrafo 72](#original-murphy-cap10-p72)
+
+Los umbrales son más estrechos que en los futuros porque en las acciones el sesgo alcista es mayor y el asesor rara vez es del todo bajista.
+
+Queda un último uso de esas cifras, y es el más práctico: Investors Intelligence publica cada semana el porcentaje de acciones que están por encima de sus promedios de 10 y de 30 semanas, y también se lee al revés. Por encima del 70 % el mercado está sobrecomprado; por debajo del 30 %, sobrevendido. El de 10 semanas mide los giros intermedios y el de 30 los giros mayores, y la señal llega cuando la cifra vuelve a subir por encima del 30 o a caer por debajo del 70. Con eso el capítulo deja servida la transición al siguiente: si el oscilador avisa de extremos, el que sigue enseña a dibujar el terreno donde ocurren, que son los puntos y las figuras del gráfico.
+
+---
+
 ## Los Originales
 
 Esta sección reúne, en el idioma del libro y por orden de aparición, los párrafos que arriba van en castellano. El número de cada uno lleva de vuelta a su lugar.
@@ -917,6 +1016,47 @@ Esta sección reúne, en el idioma del libro y por orden de aparición, los pár
 
 > [Párrafo 59](#lugar-murphy-cap9-p59)
 > The decision to optimize or not is a personal one. Most evidence, however, suggests that optimization is not the Holy Grail some think it to be. I generally advise traders following only a handful of markets to experiment with optimization. Why should Treasury Bonds or the German mark have the exact same moving averages as corn or cotton? Stock market traders are a different story. Having to follow thousands of stocks argues against optimizing. If you specialize in a handful of markets, try optimizing. If you’re a generalist who follows a large number of markets, use the same technical parameters for all of them.
+
+### Los osciladores y la opinión contraria
+
+> [Párrafo 2](#lugar-murphy-cap10-p2)
+> The value of the oscillator is not limited to horizontal trading ranges, however. Used in conjunction with price charts during trending phases, the oscillator becomes an extremely valuable ally by alerting the trader to short term market extremes, commonly referred to as overbought or oversold conditions. The oscillator can also warn that a trend is losing momentum before that situation becomes evident in the price action itself. Oscillators can signal that a trend may be nearing completion by displaying certain divergences.
+
+> [Párrafo 11](#lugar-murphy-cap10-p11)
+> Let’s talk a bit more about just what this momentum indicator is measuring. By plotting price differences for a set period of time, the chartist is studying rates of ascent or descent. If prices are rising and the momentum line is above the zero line and rising, this means the uptrend is accelerating. If the up-slanting momentum line begins to flatten out, this means that the new gains being achieved by the latest closes are the same as the gains 10 days earlier. While prices may still be advancing, the rate of ascent (or the velocity) has leveled off. When the momentum line begins to drop toward the zero line, the uptrend in prices is still in force, but at a decelerating rate. The uptrend is losing momentum.
+
+> [Párrafo 16](#lugar-murphy-cap10-p16)
+> One problem with the momentum line, as it is described here, is the absence of a fixed upper and lower boundary. It was stated earlier that one of the major values of oscillator analysis is being able to determine when markets are in extreme areas. But, how high is too high and how low is too low on the momentum line? The simplest way to solve this problem is by visual inspection. Check the back history of the momentum line on the chart and draw horizontal lines along its upper and lower boundaries. These lines will have to be adjusted periodically, especially after important trend changes have occurred. But it is the simplest and probably the most effective way of identifying the outer extremities. (See Figures 10.3 and 10.4.)
+
+> [Párrafo 23](#lugar-murphy-cap10-p23)
+> It is possible to normalize an oscillator by dividing the values by a constant divisor. In the construction of his Commodity Channel Index (CCI), Donald R. Lambert compares the current price with a moving average over a selected time span—usually 20 days. He then normalizes the oscillator values by using a divisor based on mean deviation. As a result, the CCI fluctuates in a constant range from +100 on the upside to -100 on the downside. Lambert recommended long positions in those markets with values over +100. Markets with CCI values below -100 were candidates for short sales.
+
+> [Párrafo 26](#lugar-murphy-cap10-p26)
+> The term “relative strength,” incidentally, is a misnomer and often causes confusion among those more familiar with that term as it is used in stock market analysis. Relative strength generally means a ratio line comparing two different entities. A ratio of a stock or industry group to the S&P 500 Index is one way of gauging the relative strength of different stocks or industry groups against one objective benchmark. We’ll show you later in the book how useful relative strength or ratio analysis can be. Wilder’s Relative Strength Index doesn’t really measure the relative strength between different entities and, in that sense, the name is somewhat misleading. The RSI, however, does solve the problem of erratic movement and the need for a constant upper and lower boundary. The actual formula is calculated as follows:
+
+> [Párrafo 32](#lugar-murphy-cap10-p32)
+> In my own personal experience with the RSI oscillator, its greatest value lies in failure swings or divergences that occur when the RSI is over 70 or under 30. Let’s clarify another important point on the use of oscillators. Any strong trend, either up or down, usually produces an extreme oscillator reading before too long. In such cases, claims that a market is overbought or oversold are usually premature and can lead to an early exit from a profitable trend. In strong uptrends, overbought markets can stay overbought for some time. Just because the oscillator has moved into the upper region is not reason enough to liquidate a long position (or, even worse, short into the strong uptrend).
+
+> [Párrafo 36](#lugar-murphy-cap10-p36)
+> The Stochastic oscillator was popularized by George Lane (president of Investment Educators, Inc., Watseka, IL). It is based on the observation that as prices increase, closing prices tend to be closer to the upper end of the price range. Conversely, in downtrends, the closing price tends to be near the lower end of the range. Two lines are used in the Stochastic Process—the %K line and the %D line. The %D line is the more important and is the one that provides the major signals.
+
+> [Párrafo 46](#lugar-murphy-cap10-p46)
+> Oscillator lengths can be tied to underlying market cycles. A time period of 1/2 the cycle length is used. Popular time inputs are 5, 10, and 20 days based on calendar day periods of 14, 28, and 56 days. Wilder’s RSI uses 14 days, which is half of 28. In the previous chapter, we discussed some reasons why the numbers 5, 10, and 20 keep cropping up in moving average and oscillator formulations, so we won’t repeat them here. Suffice it to mention here that 28 calendar days (20 trading days) represent an important dominant monthly trading cycle and that the other numbers are related harmonically to that monthly cycle. The popularity of the 10 day momentum and the 14 day RSI lengths are based largely on the 28 day trading cycle and measure 1/2 of the value of that dominant trading cycle. We’ll come back to the importance of cycles in Chapter 14.
+
+> [Párrafo 51](#lugar-murphy-cap10-p51)
+> In such cases, the oscillator is best ignored for the time being and the position taken. The reason for this is that in the early stages of a new trend, following an important breakout, oscillators often reach extremes very quickly and stay there for awhile. Basic trend analysis should be the main consideration at such times, with oscillators given a lesser role. Later on, as the trend begins to mature, the oscillator should be given greater weight. (We’ll see in Chapter 13, that the fifth and final wave in Elliott Wave analysis is often confirmed by bearish oscillator divergences.) Many dynamic bull moves have been missed by traders who saw the major trend signal, but decided to wait for their oscillators to move into an oversold condition before buying. To summarize, give less attention to the oscillator in the early stages of an important move, but pay close attention to its signals as the move reaches maturity.
+
+> [Párrafo 52](#lugar-murphy-cap10-p52)
+> We mentioned in the previous chapter an oscillator technique that uses 2 exponential moving averages and here it is. The Moving Average Convergence/Divergence indicator, or simply MACD, was developed by Gerald Appel. What makes this indicator so useful is that it combines some of the oscillator principles we’ve already explained with a dual moving average crossover approach. You’ll see only two lines on your computer screen although three lines are actually used in its calculation. The faster line (called the MACD line) is the difference between two exponentially smoothed moving averages of closing prices (usually the last 12 and 26 days or weeks). The slower line (called the signal line) is usually a 9 period exponentially smoothed average of the MACD line. Appel originally recommended one set of numbers for buy signals and another for sell signals. Most traders, however, utilize the default values of 12, 26, and 9 in all instances. That would include daily and weekly values. (See Figure 10.19a.)
+
+> [Párrafo 58](#lugar-murphy-cap10-p58)
+> Humphrey B. Neill, considered the dean of contrary thinking, described his theories in a 1954 book entitled, The Art of Contrary Thinking. Ten years later, in 1964, James H. Sibbet began to apply Neill’s principles to commodity futures trading by creating the Market Vane advisory service, which includes the Bullish Consensus numbers (Market Vane, P.O. Box 90490, Pasadena, CA 91109). Each week a poll of market letters is taken to determine the degree of bullishness or bearishness among commodity professionals. The purpose of the poll is to quantify market sentiment into a set of numbers that can be analyzed and used in the market forecasting process. The rationale behind this approach is that most futures traders are influenced to a great extent by market advisory services. By monitoring the views of the professional market letters, therefore, a reasonably accurate gauge of the attitudes of the trading public can be obtained.
+
+> [Párrafo 63](#lugar-murphy-cap10-p63)
+> A second feature of this philosophy is its ability to compare strong versus weak hands. Futures trading is a zero sum game. For every long there is also a short. If 80% of the traders are on the long side of a market, then the remaining 20% (who are holding short positions) must be well financed enough to absorb the longs held by the other 80%. The shorts, therefore, must be holding much larger positions than the longs (in this case, 4 to 1).
+
+> [Párrafo 72](#lugar-murphy-cap10-p72)
+> Investors Intelligence (30 Church Street, New Rochelle, NY 10801) takes a weekly poll of investment advisors and produces three numbers—the percent of investment advisors that are bullish, those that are bearish, and those that are expecting a market correction. Bullish readings over 55% warn of too much optimism and are potentially negative for the market. Bullish readings below 35% reflect too much pessimism and are considered positive for the market. The correction figure represents advisers who are bullish but expecting short term weakness.
 
 © 2026 Osmancito
 
