@@ -809,6 +809,49 @@ El interés compuesto funciona cuando se le dan años o décadas a un plan, y es
 
 ---
 
+## Capítulo 15: Nada es gratis
+
+[![Al atardecer, en una feria de pueblo, una familia paga en la taquilla de una atracción; detrás se alza una montaña rusa y se encienden las luces de los puestos. Al estilo de August Macke.](../img/261101_la-psicologia-del-dinero_el-precio-de-la-entrada.jpg)](../img/261101_la-psicologia-del-dinero_el-precio-de-la-entrada.jpg)
+
+Todo tiene un precio, y con el dinero la clave está en averiguar cuál es y estar dispuesto a pagarlo. El problema es que el precio de muchas cosas no se ve hasta que uno las vive. General Electric fue en 2004 la empresa más grande del mundo. Después se deshizo: la crisis de 2008 arrasó su división financiera, que aportaba más de la mitad de las ganancias, las apuestas en petróleo y energía dejaron miles de millones en pérdidas, y la acción cayó de 40 dólares en 2007 a 7 en 2018.
+
+> La culpa que se le echó al director ejecutivo Jeff Immelt, que manejaba la empresa desde 2001, fue inmediata y dura. Se lo criticó por su liderazgo, por sus compras, por recortar el dividendo, por despedir trabajadores y, por supuesto, por el desplome de la acción. Con razón: los que reciben riqueza dinástica cuando las cosas van bien cargan con la responsabilidad cuando baja la marea. Dejó el cargo en 2017.
+> [Párrafo 6](#original-psicologia-cap15-p6)
+
+Un director ejecutivo es el jefe máximo de una empresa, el que responde ante los dueños. Immelt dirigió General Electric dieciséis años y se fue con la compañía a la mitad del valor que tenía cuando llegó. La frase final es la regla del capítulo: el que cobra en la bonanza es el que paga en la bajante. Y el precio de un puesto se ve desde adentro, no desde la grada.
+
+De salida, Immelt contestó a los que sostenían que sus actos habían sido un error y que lo obvio era otra cosa: todo trabajo parece fácil cuando no es uno el que lo hace, y los problemas de quien está en la arena son invisibles para los que miran desde la grada.
+
+> Lidiar con las exigencias en conflicto de una mole que se expande, los inversionistas de corto plazo, los reguladores, los sindicatos y una burocracia atrincherada no solo es difícil de hacer: es difícil incluso reconocer la gravedad de los problemas hasta que a uno le toca enfrentarlos. El sucesor de Immelt, que duró catorce meses, lo aprendió también.
+> [Párrafo 10](#original-psicologia-cap15-p10)
+
+Los reguladores son las agencias del Estado que vigilan a las empresas; la burocracia atrincherada es la capa de mandos que se defiende a sí misma. Catorce meses duró el sucesor: lo suficiente para descubrir que el puesto que parecía fácil desde afuera no lo era.
+
+Casi todo es más difícil en la práctica que en la teoría, y casi siempre porque no sabemos identificar el precio del éxito. El índice S&P 500 se multiplicó por 119 en los cincuenta años que terminaron en 2018, y bastaba dejarlo crecer; pero «mantener las acciones a largo plazo» no dice cuánto cuesta sostenerlo cuando la bolsa se hunde. El precio de invertir bien no se paga en dólares: se paga en volatilidad, miedo, duda, incertidumbre y arrepentimiento. Con un carro de treinta mil dólares, casi todo el mundo sabe que hay tres opciones: pagarlos, comprar uno usado más barato o robarlo, y que la tercera no compensa. Con un rendimiento del 11 por ciento anual durante treinta años pasa lo mismo.
+
+> Mucha gente que invierte elige la tercera opción. Como un ladrón de carros, aunque sea buena persona y cumpla la ley, arma trucos y estrategias para quedarse con el rendimiento sin pagar el precio. Compra y vende. Intenta vender antes de la próxima recesión y comprar antes del próximo auge. Casi todo inversionista con un poco de experiencia sabe que la volatilidad es real y frecuente. Muchos dan entonces lo que parece el paso lógico: tratar de evitarla.
+> [Párrafo 25](#original-psicologia-cap15-p25)
+
+La volatilidad es el sube y baja del precio. El paso lógico es una trampa: si uno sale antes de cada caída, también se pierde la subida que nadie anuncia, y los costos de entrar y salir se comen lo que queda. Los dioses del dinero no miran bien a quien busca la recompensa sin pagar, y algunos ladrones se escapan, pero la mayoría paga.
+
+Morningstar, la firma que califica fondos de inversión, miró los fondos tácticos, los que se pasan de acciones a bonos en el momento oportuno para capturar el rendimiento con menos caída. Entre 2010 y 2011, cuando la bolsa estadounidense se desplomó más del 20 por ciento por miedo a otra recesión, era su momento. De 112 fondos, solo nueve superaron en rendimiento ajustado por riesgo a un simple fondo de 60 por ciento en acciones y 40 en bonos. El inversionista particular hace lo mismo, y pierde medio punto al año frente a los fondos en que invierte: al tratar de evitar el precio, paga el doble.
+
+> Jack Welch. Welch se hizo famoso por lograr que las ganancias por acción de cada trimestre superaran lo que calculaba Wall Street. Era el gran maestro. Si los analistas de Wall Street esperaban 0,25 dólares por acción, Jack entregaba 0,26 sin importar el estado del negocio ni de la economía. Lo hacía maquillando los números, y esa palabra es generosa: a menudo traía ganancias de trimestres futuros al trimestre en curso para que los números obedientes saludaran a su amo.
+> [Párrafo 34](#original-psicologia-cap15-p34)
+
+Las ganancias por acción son lo que gana la empresa dividido entre sus acciones, y es la cifra que mira la bolsa cada tres meses. Welch dirigió General Electric entre 1981 y 2001 y fue el modelo de gerente de su época. La revista Forbes documentó uno de los trucos: vender locomotoras a socios financieros sin nombre en vez de a usuarios finales, en operaciones que dejaban casi todo el riesgo en la empresa.
+
+Los accionistas tuvieron así la ilusión de una marcha pareja, sin sobresaltos, y la factura llegó igual: una década de pérdidas enormes que antes había quedado tapada por los maquillajes. Las ganancias de un centavo de la era Welch se volvieron pérdidas de diez centavos. El caso más raro fue el de Freddie Mac y Fannie Mae, las dos gigantes hipotecarias que quebraron en la crisis, que a comienzos de los años dos mil ocultaron miles de millones en ganancias para repartirlas en ejercicios futuros y dar la ilusión de suavidad. La ilusión de no tener que pagar.
+
+> La respuesta es simple: el precio del éxito al invertir no es evidente de inmediato. No es una etiqueta que se vea, así que cuando llega la cuenta no se siente como el pago por algo bueno. Se siente como una multa por haber hecho algo mal. Y aunque la gente suele pagar con gusto las tarifas, las multas se supone que se evitan. Uno debe tomar decisiones que prevengan y eviten las multas. Las multas de tránsito y las del fisco significan que uno hizo algo mal y merece un castigo. La respuesta natural de cualquiera que ve su riqueza bajar y lee esa caída como una multa es evitar las multas futuras.
+> [Párrafo 41](#original-psicologia-cap15-p41)
+
+La diferencia entre tarifa y multa es toda la lección: la tarifa se paga para recibir algo, la multa se paga por haber fallado. El que confunde una con otra vende en la caída, y con eso convierte el precio de la entrada en el precio de una equivocación.
+
+Pensar la volatilidad como una tarifa y no como una multa es lo que permite quedarse el tiempo suficiente para que las ganancias trabajen. Una entrada a Disneyland cuesta cien dólares y da un día inolvidable con los hijos, y nadie siente ese pago como un castigo. Con el mercado pasa igual: uno puede ir a la feria del condado, con entradas de diez dólares, o quedarse en casa gratis, y aun así pasarla bien, pero normalmente se recibe lo que se paga. Lo difícil es convencerse de que la entrada vale la pena, y no hay garantía de que lo sea: a veces llueve en Disneyland. Pero si uno ve la entrada como una multa, nunca va a disfrutar la función. El capítulo se resume en cuatro palabras: encontrar el precio y pagarlo.
+
+---
+
 ## Los Originales
 
 Esta sección reúne, en el idioma del libro y por orden de aparición, los párrafos que arriba van en castellano. El número de cada uno lleva de vuelta a su lugar.
@@ -1139,6 +1182,23 @@ Esta sección reúne, en el idioma del libro y por orden de aparición, los pár
 
 > [Párrafo 33](#lugar-psicologia-cap14-p33)
 > We should avoid the extreme ends of financial planning. Assuming you’ll be happy with a very low income, or choosing to work endless hours in pursuit of a high one, increases the odds that you’ll one day find yourself at a point of regret. The fuel of the End of History Illusion is that people adapt to most circumstances, so the benefits of an extreme plan—the simplicity of having hardly anything, or the thrill of having almost everything—wear off. But the downsides of those extremes—not being able to afford retirement, or looking back at a life spent devoted to chasing dollars—become enduring regrets. Regrets are especially painful when you abandon a previous plan and feel like you have to run in the other direction twice as fast to make up for lost time.
+
+### Capítulo 15: Nada es gratis
+
+> [Párrafo 6](#lugar-psicologia-cap15-p6)
+> Blame placed on CEO Jeff Immelt—who ran the company since 2001— was immediate and harsh. He was criticized for his leadership, his acquisitions, cutting the dividend, laying off workers and—of course—the plunging stock price. Rightly so: those rewarded with dynastic wealth when times are good hold the burden of responsibility when the tide goes out. He stepped down in 2017.
+
+> [Párrafo 10](#lugar-psicologia-cap15-p10)
+> Dealing with the conflicting demands of sprawling bloat, short-term investors, regulators, unions, and entrenched bureaucracy is not only hard to do, but it’s hard to even recognize the severity of the problems until you’re the one dealing with them. Immelt’s successor, who lasted 14 months, learned this as well.
+
+> [Párrafo 25](#lugar-psicologia-cap15-p25)
+> Many people in investing choose the third option. Like a car thief—though well-meaning and law-abiding—they form tricks and strategies to get the return without paying the price. They trade in and out. They attempt to sell before the next recession and buy before the next boom. Most investors with even a little experience know that volatility is real and common. Many then take what seems like the next logical step: trying to avoid it.
+
+> [Párrafo 34](#lugar-psicologia-cap15-p34)
+> Jack Welch. Welch became famous for ensuring quarterly earnings per share beat Wall Street estimates. He was the grandmaster. If Wall Street analysts expected $0.25 per share, Jack would deliver $0.26 no matter the state of business or the economy. He’d do that by massaging the numbers— that description is charitable—often pulling gains from future quarters into the current quarter to make the obedient numbers salute their master.
+
+> [Párrafo 41](#lugar-psicologia-cap15-p41)
+> The answer is simple: The price of investing success is not immediately obvious. It’s not a price tag you can see, so when the bill comes due it doesn’t feel like a fee for getting something good. It feels like a fine for doing something wrong. And while people are generally fine with paying fees, fines are supposed to be avoided. You’re supposed to make decisions that preempt and avoid fines. Traffic fines and IRS fines mean you did something wrong and deserve to be punished. The natural response for anyone who watches their wealth decline and views that drop as a fine is to avoid future fines.
 
 © 2026 Osmancito
 
