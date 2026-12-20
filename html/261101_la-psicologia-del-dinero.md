@@ -654,6 +654,70 @@ El hombre que predicaba los fondos baratos tenía dinero en los fondos caros de 
 
 ---
 
+## Capítulo 12: ¡Sorpresa!
+
+[![Un hombre mayor camina de noche por un sendero de tierra y alumbra con un farol solo el tramo que ya dejó atrás; delante, el camino se pierde en la oscuridad. Al estilo de Arnold Böcklin.](../img/261101_la-psicologia-del-dinero_la-luz-detras.jpg)](../img/261101_la-psicologia-del-dinero_la-luz-detras.jpg)
+
+> El profesor de Stanford Scott Sagan dijo una vez algo que todo el que siga la economía o los mercados debería colgar en la pared: «Las cosas que nunca habían ocurrido ocurren todo el tiempo».
+> [Párrafo 1](#original-psicologia-cap12-p1)
+
+Sagan enseña ciencia política en Stanford, una universidad de California, y estudia la guerra y las armas nucleares, un terreno donde lo peor nunca ha pasado y eso no tranquiliza a nadie. La frase abre un capítulo sobre las sorpresas y sobre el uso que se les da.
+
+La historia se ocupa sobre todo de lo que sorprendió, y aun así se lee como guía del futuro. Tener aprecio por la historia económica es sensato: calibra lo que uno espera y muestra dónde suele equivocarse la gente. Pero no es un mapa. Housel llama historiador convertido en profeta al que toma los datos del pasado como señal del porvenir en un terreno donde la innovación y el cambio son la vida misma.
+
+> No se puede culpar a los inversionistas por hacerlo. Si uno ve la inversión como una ciencia dura, la historia debería ser una guía perfecta del futuro. Los geólogos pueden mirar mil millones de años de datos históricos y armar modelos de cómo se comporta la tierra. Los meteorólogos también. Y los médicos: los riñones funcionan igual en 2020 que en 1020.
+> [Párrafo 9](#original-psicologia-cap12-p9)
+
+Una ciencia dura es la que se apoya en leyes que no cambian según el ánimo de lo que estudia. El geólogo lee las rocas, el meteorólogo la atmósfera y el médico el cuerpo: los riñones filtran la sangre igual en cualquier siglo, así que su historia sirve para predecir.
+
+Con el dinero no pasa. Invertir no es una ciencia dura sino un gentío tomando decisiones imperfectas con información incompleta sobre lo que afecta su bienestar, y eso vuelve nerviosos y codiciosos hasta a los listos. El físico Richard Feynman dijo que imagine cuánto más difícil sería la física si los electrones tuvieran sentimientos; los inversionistas los tienen. Lo que mueve todo lo del dinero son las historias que la gente se cuenta y los gustos que tiene, y eso cambia con la cultura y con la generación. Otra ilusión del oficio: admirar de más a quien ya estuvo ahí, porque haber vivido un episodio da más confianza que puntería. El inversionista Michael Batnick lo dijo con las tasas: quien no las ha visto subir no está mejor preparado por estudiar la última subida. Con esa confianza se pierden de vista los casos raros, que mueven la aguja: la Gran Depresión, la Segunda Guerra Mundial, la burbuja de internet, el 11 de septiembre, el derrumbe de la vivienda.
+
+> Quince mil millones de personas nacieron en los siglos XIX y XX. Pero trate de imaginar cuánto más distinta sería hoy la economía global, y el mundo entero, si solo siete de ellas no hubieran existido:
+> [Párrafo 25](#original-psicologia-cap12-p25)
+
+Los siete son Adolf Hitler, el dictador nazi que desató la Segunda Guerra Mundial; Iósif Stalin, el dictador soviético; Mao Zedong, fundador de la China comunista; Gavrilo Princip, el joven que mató en Sarajevo en 1914 al archiduque Francisco Fernando y encendió la Primera Guerra Mundial; Thomas Edison, el inventor de la bombilla práctica; Bill Gates, fundador de Microsoft; y Martin Luther King, el líder del movimiento por los derechos civiles de los negros estadounidenses. Housel calcula que esas siete personas son cuatro cienmilmillonésimas partes de la humanidad y quizá la mayor parte del rumbo del último siglo.
+
+Con los proyectos y los inventos pasa igual: la Depresión, la Segunda Guerra Mundial, el Proyecto Manhattan que construyó la bomba atómica, las vacunas, los antibióticos, ARPANET —la red militar de la que salió internet—, el 11 de septiembre, la caída de la Unión Soviética. Lo difícil es ver cómo se acumulan: el 11 de septiembre llevó a la Reserva Federal, el banco central de Estados Unidos, a bajar las tasas; eso alimentó la burbuja de la vivienda; la burbuja trajo la crisis de 2008; la crisis dejó trabajo escaso; millones fueron a la universidad y de ahí salieron 1,6 billones de dólares en préstamos estudiantiles con una mora del 10,8 %. Casi todo lo que pasa se rastrea hasta un puñado de hechos imposibles de prever: los padres de Hitler discutieron o no una noche, y de eso dependió que naciera. El error es tomar la Depresión o la guerra como medida del peor caso, cuando no tenían precedente.
+
+> Nassim Taleb escribe en su libro *Engañados por el azar*: en el Egipto faraónico, los escribas anotaban la crecida máxima del Nilo y la usaban como estimación del peor caso futuro. Lo mismo se ve en la central nuclear de Fukushima, que sufrió una falla catastrófica en 2011 cuando la golpeó un tsunami. Se había construido para resistir el peor terremoto del registro histórico, y sus constructores no imaginaron uno peor, ni pensaron que el peor hecho pasado tenía que ser una sorpresa, porque no tenía precedente.
+> [Párrafo 32](#original-psicologia-cap12-p32)
+
+Taleb fue operador de bolsa y escribe sobre el azar y lo improbable; *Engañados por el azar* es su libro de 2001. Los escribas egipcios medían hasta dónde llegaba el río en su crecida y planeaban con esa marca, como quien levanta un muro a la altura de la última inundación. Fukushima estaba hecha para el terremoto más fuerte que se conocía; el de 2011 fue mayor, movió un tsunami y la planta se fundió.
+
+No es una falla del análisis sino de la imaginación, y esa imaginación no se premia entre los que pronostican. En una cena en Nueva York en 2017 le preguntaron a Daniel Kahneman, el psicólogo que ganó el Nobel de economía por estudiar cómo decide la gente, qué hacer cuando un pronóstico falla: contestó que uno se promete no repetir el error cuando lo que debe aprender es que el mundo es difícil de anticipar. Los hechos que más moverán la aguja son los que la historia no anticipa, malos como una recesión o buenos como un invento. El segundo peligro es otro: la historia no cuenta los cambios de estructura. El plan de jubilación 401(k) tiene 42 años y la cuenta Roth IRA nació en los años noventa.
+
+> Tomemos el capital de riesgo. Hace 25 años apenas existía. Hoy hay fondos de capital de riesgo sueltos que son más grandes que toda la industria de una generación atrás. En sus memorias, el fundador de Nike, Phil Knight, cuenta sus primeros días en el negocio:
+> [Párrafo 45](#original-psicologia-cap12-p45)
+
+El capital de riesgo es dinero de fondos que compran una parte de empresas jóvenes con la esperanza de que alguna crezca mucho. Phil Knight fundó Nike, la empresa de calzado deportivo, y escribió un libro sobre aquellos años de empezar.
+
+Knight recuerda que el capital de riesgo no existía: un joven con una idea tenía pocas puertas donde tocar y todas las cuidaban guardianes sin imaginación que no querían riesgo. Eran bancos. Por eso los datos de hace unas décadas sobre cómo se financian las empresas nuevas están viejos.
+
+> Tomemos los mercados públicos. El S&P 500 no incluyó acciones financieras hasta 1976; hoy las financieras son el 16 % del índice. Las acciones de tecnología eran casi inexistentes hace 50 años. Hoy son más de una quinta parte del índice. Las reglas contables han cambiado con el tiempo. También los datos que se publican, la auditoría y la liquidez del mercado. Las cosas cambiaron.
+> [Párrafo 48](#original-psicologia-cap12-p48)
+
+El S&P 500 es el índice de quinientas empresas grandes de Estados Unidos y la medida habitual del mercado. Las financieras son los bancos y las aseguradoras; las reglas contables dicen cómo cuenta una empresa lo que gana y lo que tiene; la liquidez es la facilidad con que se compra y se vende sin mover el precio.
+
+El ritmo de las recesiones cambió: cada dos años en el siglo XIX, cada cinco en la primera mitad del XX y cada ocho en los últimos cincuenta. Cuando Housel escribía, en 2020, llevaba doce años la que empezó en diciembre de 2007, la pausa más larga desde antes de la guerra civil estadounidense. Unos dicen que la Reserva Federal maneja mejor el ciclo; otros, que la industria pesada produce de más y los servicios no; los pesimistas, que hay menos y más fuertes. Lo que importa es que cambiaron, y para mostrarlo el libro toma a Benjamin Graham.
+
+Graham escribió *El inversor inteligente* (*The Intelligent Investor*), un clásico que no se queda en la teoría: trae instrucciones, con fórmulas, para decidir. Housel lo leyó de adolescente y le parecieron una receta para hacerse rico. Al aplicarlas descubre que casi ninguna funciona hoy.
+
+> Graham recomendaba comprar acciones que se vendieran por menos de su activo circulante neto, en esencia el efectivo en el banco menos todas las deudas. Suena muy bien, pero pocas acciones se venden tan baratas hoy, salvo, digamos, una acción de centavos acusada de fraude contable.
+> [Párrafo 59](#original-psicologia-cap12-p59)
+
+El activo circulante neto es lo que quedaría si la empresa pagara todas sus deudas con el dinero y los bienes que tiene a mano. Una acción de centavos se cotiza por debajo del dólar y suele ser el terreno donde aparecen las contabilidades inventadas.
+
+Otro criterio mandaba no pagar más de una vez y media el valor en libros; quien lo siguiera la última década habría tenido casi solo acciones de seguros y bancos. El libro es de los mejores que se han escrito sobre invertir, pero como guía práctica es dudoso. Graham no era un charlatán: fue un inversionista exitoso y un *contrarian*, de los que van contra la corriente, que no se aferraba a una idea cuando demasiados la habían copiado. Jason Zweig, que anotó una edición posterior, cuenta que probaba y volvía a probar sus supuestos, buscando lo que sirve hoy. En cada edición descartó las fórmulas de la anterior. Murió en 1976, y poco antes le preguntaron si seguía recomendando el análisis detallado de acciones sueltas.
+
+> En general, no. Ya no soy partidario de las técnicas elaboradas del análisis de valores para encontrar oportunidades superiores. Era una actividad lucrativa hace, digamos, 40 años, cuando se publicó por primera vez nuestro manual. Pero la situación ha cambiado mucho desde entonces. Lo que cambió fue esto: la competencia creció a medida que las oportunidades se hicieron conocidas; la tecnología puso la información al alcance; y las industrias cambiaron cuando la economía pasó del sector industrial al tecnológico, que tiene otros ciclos y otro uso del capital.
+> [Párrafo 70](#original-psicologia-cap12-p70)
+
+El análisis de valores es el estudio minucioso de una empresa para averiguar si su acción está barata. El manual es *Análisis de valores* (*Security Analysis*), de 1934, que Graham escribió con David Dodd y que fundó la manera de estudiar una empresa por sus números.
+
+Las cosas cambiaron, y ahí está la rareza: cuanto más atrás se mira, más probable es examinar un mundo que ya no rige. En la jerga de la bolsa hay una burla para eso, «esta vez es distinto», que viene de John Templeton y su idea de que son las cuatro palabras más peligrosas al invertir; Templeton admitía que al menos el 20 % de las veces sí lo es, y Michael Batnick le dio la vuelta. Nada de eso quiere decir ignorar la historia, sino leerla en el grano correcto: cuanto más atrás, más general lo que uno se lleva. La relación con la codicia y el miedo, cómo se comporta la gente bajo presión y cómo responde a los incentivos se mantienen; las tendencias, los oficios y los sectores cambian siempre. Los historiadores no son profetas, y queda la pregunta de cómo planear un futuro que no se parecerá al pasado.
+
+---
+
 ## Los Originales
 
 Esta sección reúne, en el idioma del libro y por orden de aparición, los párrafos que arriba van en castellano. El número de cada uno lleva de vuelta a su lugar.
@@ -921,6 +985,32 @@ Esta sección reúne, en el idioma del libro y por orden de aparición, los pár
 
 > [Párrafo 43](#lugar-psicologia-cap11-p43)
 > Jack Bogle, the late founder of Vanguard, spent his career on a crusade to promote low-cost passive index investing. Many thought it interesting that his son found a career as an active, high-fee hedge fund and mutual fund manager. Bogle—the man who said high-fee funds violate “the humble rules of arithmetic”—invested some of his own money in his son’s funds.
+
+### Capítulo 12: ¡Sorpresa!
+
+> [Párrafo 1](#lugar-psicologia-cap12-p1)
+> Stanford professor Scott Sagan once said something everyone who follows the economy or investment markets should hang on their wall: “Things that have never happened before happen all the time.”
+
+> [Párrafo 9](#lugar-psicologia-cap12-p9)
+> You can’t blame investors for doing this. If you view investing as a hard science, history should be a perfect guide to the future. Geologists can look at a billion years of historical data and form models of how the earth behaves. So can meteorologists. And doctors—kidneys operate the same way in 2020 as they did in 1020.
+
+> [Párrafo 25](#lugar-psicologia-cap12-p25)
+> Fifteen billion people were born in the 19th and 20th centuries. But try to imagine how different the global economy—and the whole world—would be today if just seven of them never existed:
+
+> [Párrafo 32](#lugar-psicologia-cap12-p32)
+> Nassim Taleb writes in his book Fooled By Randomness: In Pharaonic Egypt … scribes tracked the high-water mark of the Nile and used it as an estimate for a future worst-case scenario. The same can be seen in the Fukushima nuclear reactor, which experienced a catastrophic failure in 2011 when a tsunami struck. It had been built to withstand the worst past historical earthquake, with the builders not imagining much worse—and not thinking that the worst past event had to be a surprise, as it had no precedent.
+
+> [Párrafo 45](#lugar-psicologia-cap12-p45)
+> Or take venture capital. It barely existed 25 years ago. There are single venture capital funds today that are larger than the entire industry was a generation ago. In his memoir, Nike founder Phil Knight wrote about his early days in business:
+
+> [Párrafo 48](#lugar-psicologia-cap12-p48)
+> Or take public markets. The S&P 500 did not include financial stocks until 1976; today, financials make up 16% of the index. Technology stocks were virtually nonexistent 50 years ago. Today, they’re more than a fifth of the index. Accounting rules have changed over time. So have disclosures, auditing, and the amount of market liquidity. Things changed.
+
+> [Párrafo 59](#lugar-psicologia-cap12-p59)
+> Graham advocated purchasing stocks trading for less than their net working assets—basically cash in the bank minus all debts. This sounds great, but few stocks actually trade that cheaply anymore—other than, say, a penny stock accused of accounting fraud.
+
+> [Párrafo 70](#lugar-psicologia-cap12-p70)
+> In general, no. I am no longer an advocate of elaborate techniques of security analysis in order to find superior value opportunities. This was a rewarding activity, say, 40 years ago, when our textbook was first published. But the situation has changed a great deal since then. What changed was: Competition grew as opportunities became well known; technology made information more accessible; and industries changed as the economy shifted from industrial to technology sectors, which have different business cycles and capital uses.
 
 © 2026 Osmancito
 
