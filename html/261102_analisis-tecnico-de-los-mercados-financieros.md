@@ -529,6 +529,42 @@ El capítulo cierra con los derivados. En las opciones hay interés abierto y vo
 
 ---
 
+## Los gráficos de largo plazo
+
+[![Una llanura vista desde una colina baja: en primer plano, un sendero de tierra que sube y baja en ondulaciones cortas, marcado por piedras y hierba pisada; detrás, el terreno se extiende hasta el horizonte en ondulaciones cada vez más amplias, y en el fondo una cordillera azul apenas insinuada. La luz es la de última hora, con el sol bajo a la derecha, sombras largas en las ondulaciones cercanas y una luz pareja y dorada en la distancia; el cielo está casi limpio, con una franja de nubes al ras del horizonte. Al estilo de Camille Pissarro: Impresionismo, textura viva, luz difusa, pincelada comunal, escenas vibrantes. Sin fotorrealismo. Etiqueta discreta en esquina inferior derecha: Las ondas del sendero · Camille Pissarro · Osmancito.](../img/261102_analisis-tecnico-de-los-mercados-financieros_los-graficos-de-largo-plazo.jpg)](../img/261102_analisis-tecnico-de-los-mercados-financieros_los-graficos-de-largo-plazo.jpg)
+
+El gráfico diario es el más usado y el que menos abarca: cubre de seis a nueve meses. Como casi todo el mundo mira solo el corto plazo, los gráficos semanales y mensuales quedan sin leer, y con ellos se pierde la estructura de fondo del mercado. En el semanal cada barra es una semana de precios y en el mensual cada barra es un mes: el tiempo se comprime para que quepa mucho más.
+
+> Los gráficos de largo plazo dan una perspectiva de la tendencia del mercado que es imposible de conseguir solo con los gráficos diarios. En la presentación de la filosofía técnica, en el capítulo 1, se señaló que una de las mayores ventajas del análisis de gráficos es que sus principios se aplican a casi cualquier dimensión de tiempo, incluido el pronóstico de largo plazo. También tratamos allí el error de quienes sostienen que el análisis técnico debe limitarse a elegir el momento a corto plazo y dejar el pronóstico de largo plazo al analista fundamental.
+> [Párrafo 4](#original-murphy-cap8-p4)
+
+La idea del capítulo 1 vuelve aquí como práctica: si las herramientas valen para cualquier plazo, entonces valen para el semanal y el mensual, y quien no los mira se queda con un tercio de la información del precio.
+
+Las mismas herramientas sirven: tendencias, soportes, líneas, retrocesos y figuras se leen igual en un gráfico de veinte años. El problema es armar el gráfico, porque un contrato de futuros vive un año y medio y va venciendo, mientras que las acciones no vencen nunca. La solución habitual es encadenar los contratos más próximos al vencimiento, y eso trae saltos: a veces el contrato que vence cotiza con prima o con descuento sobre el siguiente, y el cambio de uno a otro dibuja un hueco que el mercado no hizo. Los técnicos lo esquivan de varias maneras: dejan de graficar el contrato próximo uno o dos meses antes de que venza, usan el segundo o el tercero, o siguen el mes de contrato con más interés abierto, que es el que mejor representa el valor del mercado. Otros encadenan el mismo mes calendario año tras año, como hacía Gann, o promedian varios contratos.
+
+> Una solución ingeniosa al problema de la continuidad de precios la desarrolló Robert Pelletier, presidente de Commodity Systems, Inc., un servicio de datos de materias primas y acciones (CSI. 200 W. Palmetto Park Road, Boca Raton, FL 33422), y la llamó contrato perpetuo. («Contrato perpetuo» es una marca registrada de esa firma.)
+> [Párrafo 10](#original-murphy-cap8-p10)
+
+El contrato perpetuo no es un contrato: es una serie inventada que siempre mira al mismo plazo hacia adelante, a tres o seis meses, y se calcula como promedio ponderado de los dos contratos que rodean ese plazo. Sirve para probar sistemas sobre años de historia; para leer un gráfico, la serie de contratos próximos basta.
+
+Con la serie continua se ve lo que el gráfico diario esconde: las tendencias de largo plazo no solo están bien definidas, sino que duran años. Un pronóstico hecho sobre una de esas tendencias puede sostenerse durante años sin cambios.
+
+> La persistencia de las tendencias de largo plazo plantea otra pregunta interesante que conviene mencionar: la del azar. Aunque los analistas técnicos no aceptan la teoría de que la actividad del mercado es aleatoria e impredecible, parece seguro observar que el azar que exista en la acción del precio es probablemente un fenómeno de muy corto plazo. La persistencia de las tendencias a lo largo de periodos largos, en muchos casos de años, es un argumento poderoso contra lo que afirman los teóricos del paseo aleatorio: que los precios son serialmente independientes y que la acción pasada no influye en la futura.
+> [Párrafo 14](#original-murphy-cap8-p14)
+
+Es la respuesta del capítulo 1 con otro argumento: si los precios fueran aleatorios, no habría tendencias que duren años. Murphy concede que el ruido existe, pero lo encierra en el corto plazo, que es justo donde el gráfico diario mira.
+
+En esos gráficos aparecen las mismas figuras, leídas igual que en el diario: el doble techo y la cabeza y hombros se ven con claridad, y los triángulos también. Se suman los días de cambio semanales y mensuales, que pesan mucho más que el diario. Para estudiarlos hay un orden: primero el mensual de veinte años, después el semanal de los últimos cinco, luego el diario de seis a nueve meses y, si hace falta, el intradía. Así se va de lo grande a lo pequeño, y no al revés, que obliga a rehacer el análisis cada vez que se mira un plazo más largo. Queda una pregunta: si el gráfico abarca veinte años, ¿hay que ajustar los precios por la inflación?
+
+> El último punto de este debate va al corazón de la teoría técnica, que dice que la acción del precio lo descuenta todo, incluso la inflación. Todos los mercados financieros se ajustan a los periodos de inflación y de deflación y a los cambios del valor de las monedas. La respuesta real a si los gráficos de largo plazo deben ajustarse por inflación está en los propios gráficos. Muchos mercados fracasan en niveles de resistencia históricos fijados varios años antes y rebotan en niveles de soporte que no se veían desde hacía años. También es claro que la caída de la inflación desde comienzos de los ochenta ha ayudado a sostener los mercados alcistas de bonos y acciones. Parece que esos mercados ya hicieron su propio ajuste por inflación. (Véase la figura 8.1).
+> [Párrafo 22](#original-murphy-cap8-p22)
+
+El argumento es el mismo del capítulo 1 aplicado al dinero: si el precio lo descuenta todo, también descuenta que el dólar vale menos. Ajustar además el gráfico sería contar dos veces la misma historia. Los niveles históricos que el mercado respeta son la prueba que Murphy pone sobre la mesa.
+
+Con eso queda una advertencia que el capítulo subraya: los gráficos largos sirven para analizar, no para operar. Marcan la tendencia principal y los objetivos de precio, pero no el momento de entrar ni de salir; para eso están el diario y el intradía. El resto del capítulo son ejemplos, del 8.2 al 8.12, con los niveles y las líneas que se pueden dibujar en un semanal o en un mensual, y la promesa de que cualquier cosa que se haga en el diario se puede hacer en ellos.
+
+---
+
 ## Los Originales
 
 Esta sección reúne, en el idioma del libro y por orden de aparición, los párrafos que arriba van en castellano. El número de cada uno lleva de vuelta a su lugar.
@@ -749,6 +785,20 @@ Esta sección reúne, en el idioma del libro y por orden de aparición, los pár
 
 > [Párrafo 49](#lugar-murphy-cap7-p49)
 > It is possible to chart the trends of the three market groups, and to use those trends to spot extremes in their positions. One way to do that is to study the net trader positions published in Futures Charts (Published by Commodity Trend Service, PO Box 32309, Palm Beach Gardens, FL 33420). That charting service plots three lines that show the net trader positions for all three groups on a weekly price chart for each market going back four years. By providing four years of data, historical comparisons are easily done. Nick Van Nice, the publisher of that chart service, looks for situations where the commercials are at one extreme, and the two categories of traders at the other, to find buying and selling opportunities (as shown in Figures 7.13 and 7.14). Even if you don’t use the COT Report as a primary input in your trading decisions, it’s not a bad idea to keep an eye on what those three groups are doing.
+
+### Los gráficos de largo plazo
+
+> [Párrafo 4](#lugar-murphy-cap8-p4)
+> Long range price charts provide a perspective on the market trend that is impossible to achieve with the use of daily charts alone. During our introduction to the technical philosophy in Chapter 1, it was pointed out that one of the greatest advantages of chart analysis is the application of its principles to virtually any time dimension, including long range forecasting. We also addressed the fallacy, espoused by some, that technical analysis should be limited to short term “timing” with longer range forecasting left to the fundamental analyst.
+
+> [Párrafo 10](#lugar-murphy-cap8-p10)
+> An innovative solution to the problem of price continuity was developed by Robert Pelletier, president of Commodity Systems, Inc., a commodity and stock data service (CSI. 200 W. Palmetto Park Road, Boca Raton, FL 33422), called the Perpetual Contract. ™ (“Perpetual Contract™” is a registered trademark of that firm.)
+
+> [Párrafo 14](#lugar-murphy-cap8-p14)
+> The persistence of long range trends raises another interesting question that should be mentioned—the question of randomness. While technical analysts do not subscribe to the theory that market action is random and unpredictable, it seems safe to observe that whatever randomness does exist in price action is probably a phenomenon of the very short term. The persistence of existing trends over long periods of time, in many cases for years, is a compelling argument against the claims of Random Walk Theorists that prices are serially independent and that past price action has no effect on future price action.
+
+> [Párrafo 22](#lugar-murphy-cap8-p22)
+> The final point in this debate goes to the heart of the technical theory, which states that price action discounts everything, even inflation. All financial markets adjust to periods of inflation and deflation and to changes in currency values. The real answer to whether long range charts should be adjusted for inflation lies in the charts themselves. Many markets fail at historic resistance levels set several years earlier and then bounce off support levels not seen in several years. It’s also clear that falling inflation since the early 1980s has helped support bull markets in bonds and stocks. It would seem that those markets have already made their own inflation adjustment. (See Figure 8.1.)
 
 © 2026 Osmancito
 
