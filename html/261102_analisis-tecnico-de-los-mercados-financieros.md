@@ -973,6 +973,47 @@ Con eso queda cerrada la parte del libro que mira el mercado: figuras, tendencia
 
 ---
 
+## La computadora y los sistemas de operación
+
+[![Una mesa de taller con una máquina de madera y latón: una rueda dentada grande engranada con otra pequeña, una manivela de hierro y un péndulo que cuelga de un brazo, con virutas y un compás de puntas sobre la tabla; la luz entra de lado por una ventana y marca cada diente de las ruedas. Al estilo de Alberto Durero: Grabado renacentista, precisión lineal extrema, alto contraste, detalle minucioso, crosshatching. Sin fotorrealismo. Etiqueta discreta en esquina inferior derecha: La manivela y el engranaje · Alberto Durero · Osmancito.](../img/261102_analisis-tecnico-de-los-mercados-financieros_la-computadora-y-los-sistemas-de-operacion.jpg)](../img/261102_analisis-tecnico-de-los-mercados-financieros_la-computadora-y-los-sistemas-de-operacion.jpg)
+
+La computadora puso al alcance de cualquiera un arsenal de estudios que antes exigía semanas de trabajo. Eso es una ventaja y también un problema, y el capítulo empieza por el problema: tener las herramientas no es saber usarlas.
+
+> El operador que no está bien formado en los conceptos que hay detrás de los distintos indicadores, y que no se siente cómodo con la forma de interpretar cada uno, puede sentirse abrumado por la enorme variedad de software que hay hoy en el mercado. Peor todavía: la cantidad de datos técnicos impresionantes que uno tiene a mano a veces genera una falsa sensación de seguridad y de competencia. Los operadores suponen por error que son mejores solo porque tienen acceso a tanta potencia de computadora.
+> [Párrafo 2](#original-murphy-cap15-p2)
+
+La falsa competencia es el riesgo del capítulo: cuarenta indicadores en pantalla dan la sensación de haber entendido el mercado. Lo que dan es una opinión más ruidosa, y el capítulo entero es un intento de reducirla.
+
+Murphy pone el límite él mismo: hay cosas que se hacen mejor con un gráfico y una regla que con una impresión de computadora, y la máquina hace mejor al buen técnico pero no convierte al malo en bueno. Lo que sí trae de nuevo es la posibilidad de probar cada estudio por rentabilidad, y eso quizá sea lo más valioso del programa. Antes de todo eso hace falta lo aburrido: los datos. El paquete de gráficos no los trae; hay que contratarlos, bajarlos a diario y, al empezar, cargar varios meses de historia.
+
+> Al empezar, el usuario tiene que reunir datos históricos de al menos varios meses para tener con qué trabajar. Después, los datos se recogen a diario. Es posible analizar datos «en línea» durante la jornada conectándose a un servicio de cotizaciones. Sin embargo, en nuestro uso de datos diarios nos referiremos a datos de cierre, que están disponibles después de que cierran los mercados. La última pieza del equipo que quizá quiera es una impresora para obtener una copia de lo que aparezca en la pantalla. Se recomienda mucho tener lectora de CD-Rom, porque algunos proveedores de software entregan varios años de datos históricos en un disco para empezar. Hay proveedores de datos que también dan capacidad de gráficos, lo que simplifica aún más la tarea. Uno de esos servicios es Telescan (5959 Corporate Drive, Suite 2000, Houston, TX 77036, (800) 324-8246, www.telescan.com).
+> [Párrafo 9](#original-murphy-cap15-p9)
+
+La lista de compras es de otra época y se lee como arqueología: módem, impresora, CD-Rom. Lo que no cambió es el fondo: sin datos limpios y completos no hay análisis, y esa parte nunca fue la divertida.
+
+Con ochenta estudios en el menú, la tentación es usarlos todos. La receta es más modesta: precio, volumen, líneas de tendencia, retrocesos porcentuales, promedios y osciladores, y de los osciladores elegir uno o dos. Los ciclos y las herramientas de Fibonacci, como entradas secundarias. Y luego dos estudios de Wilder que sí valen el tiempo: el parabólico y el movimiento direccional. El parabólico es un sistema de stop y reversa que siempre está en el mercado y dibuja su stop como una parábola.
+
+> Wilder incorporó un factor de aceleración al sistema. Cada día el stop se mueve en la dirección de la tendencia nueva. Al principio el movimiento del stop es relativamente lento, para dar tiempo a que la tendencia se establezca. A medida que el factor de aceleración aumenta, el SAR empieza a moverse más rápido y acaba alcanzando al precio. Si la tendencia falla o no llega a materializarse, el resultado suele ser una señal de stop and reverse. Como muestran los gráficos que acompañan, el sistema parabólico funciona muy bien en mercados con tendencia. Note que, aunque las partes con tendencia se capturaron bien, el sistema dio latigazos constantes en los periodos laterales, sin tendencia.
+> [Párrafo 14](#original-murphy-cap15-p14)
+
+El factor de aceleración es una idea elegante y una trampa: cuanto más dura la tendencia, más cerca va el stop, y cuando el precio se detiene el sistema ya está encima y lo saca. En un rango, eso ocurre una y otra vez.
+
+El antídoto está en el mismo libro de Wilder: la línea ADX, que mide de 0 a 100 si el mercado tiene dirección, y las dos líneas del movimiento direccional, +DI y −DI, que dan compra cuando la positiva cruza arriba. Con el DMI como filtro, muchas señales malas del parabólico se descartan: el parabólico avisa antes y el direccional dice si vale la pena escucharlo.
+
+> Otro inconveniente es que en general no se deja lugar a anticipar los reveses del mercado. Los sistemas que siguen tendencia cabalgan la tendencia hasta que se da la vuelta. No reconocen cuándo el mercado llegó a un soporte o una resistencia de largo plazo, cuándo se están dando divergencias en los osciladores o cuándo es claramente visible una quinta onda de Elliott. La mayoría de los operadores se pondría más defensiva en ese punto y empezaría a tomar algunas ganancias. El sistema, en cambio, se queda con la posición hasta bastante después de que el mercado cambió de dirección. Por eso le toca al operador decidir cómo emplear mejor el sistema: si seguirlo a ciegas o incorporarlo a un plan de operación con otros factores técnicos. Eso nos lleva a la sección siguiente, sobre cómo usar un sistema mecánico como un dato técnico más en el proceso de previsión y de operación.
+> [Párrafo 19](#original-murphy-cap15-p19)
+
+El defecto no es un error de cálculo: es que el sistema no ve el contexto. Reconoce el precio y nada más, mientras el operador ve el soporte, la divergencia y la onda. Por eso el capítulo no propone mejorarlo sino rebajarlo.
+
+Y la salida es esa: usar las señales como confirmación y como filtro para no operar contra la tendencia, y como pantalla que avisa de los cambios recientes entre miles de mercados. Ahí la computadora sí es insustituible, y los programas de entonces, con su lenguaje para escribir sistemas propios, lo volvían posible sin ser programador. El resumen del propio Murphy sirve de regla: si el ADX sube, hay tendencia y conviene el promedio móvil; si baja, hay rango y conviene el oscilador.
+
+> Otro gran beneficio es la cantidad de ayuda educativa que se obtiene con esos paquetes de software. Solo los manuales tienen el tamaño de un libro e incluyen las fórmulas técnicas y toda clase de explicaciones útiles. Las capacidades de selección y alerta de la computadora de hoy son especialmente útiles para quien vigila los mercados globales de bonos y acciones y miles de acciones individuales, sin hablar de los fondos mutuos. En el capítulo 17 hablaremos de un uso aún más sofisticado de la tecnología informática para desarrollar redes neuronales. Pero el mensaje es claro: si va en serio con invertir u operar en los mercados financieros, consiga una computadora y aprenda a usarla. No se arrepentirá.
+> [Párrafo 26](#original-murphy-cap15-p26)
+
+El consejo cierra el capítulo sin adornos y envejeció bien: la herramienta se volvió obligatoria y el problema que el capítulo señalaba sigue igual, porque la computadora no cambió la necesidad de saber qué se está mirando.
+
+---
+
 ## Los Originales
 
 Esta sección reúne, en el idioma del libro y por orden de aparición, los párrafos que arriba van en castellano. El número de cada uno lleva de vuelta a su lugar.
@@ -1375,6 +1416,23 @@ Esta sección reúne, en el idioma del libro y por orden de aparición, los pár
 
 > [Párrafo 40](#lugar-murphy-cap14-p40)
 > Most of the books referred to in this chapter on cycles can be obtained through mail order firms like Traders Press (see reference in previous chapter) or Traders’ Library, P.O. Box 2466, Ellicott City, MD 21041, [800] 272-2855). There’s also a lot more software to help you perform cycle analysis with your computer. The Ehrlich Cycle Forecaster and Walt Bressert’s CycleTrader are both available as add-on options to run with charting software provided by Omega Research. Bressert’s CycleTrader integrates the concepts he describes in his book, The Power of Oscillator/Cycle Combinations. (Bressert Marketing Group, 100 East Walton, Suite 200, Chicago, IL 60611 (312) 867-8701). More information on the MESA computer program can be gotten from John Ehlers (Box 1801, Goleta, CA 93116 (805) 969-6478). For ongoing cycle research and analysis, don’t forget the Foundation for the Study of Cycles.
+
+### La computadora y los sistemas de operación
+
+> [Párrafo 2](#lugar-murphy-cap15-p2)
+> The trader not properly schooled in the concepts that underlie the various indicators, and who is not comfortable with how each indicator is interpreted, may find him- or herself overwhelmed with the vast array of computer software currently available. Even worse, the amount of impressive technical data at one’s fingertips sometimes fosters a false sense of security and competence. Traders mistakenly assume that they are automatically better simply because they have access to so much computer power.
+
+> [Párrafo 9](#lugar-murphy-cap15-p9)
+> When first starting out, the user must collect historical data going back for at least several months to have something to work with. After that, data should be collected daily. It is possible to analyze “on line” data during the trading day by hooking up to a quote service. However, in our use of daily data, we will be referring to end-of-day data, which is available after the markets close. The final piece of equipment you might want is a printer to obtain a copy of whatever appears on the terminal screen. CD-Rom capability is highly recommended since some software vendors provide you with several years of historical data on a CD-Rom disk to get you started. There are some data vendors that also provide charting capability, which simplifies your task even more. One such service is Telescan (5959 Corporate Drive, Suite 2000, Houston, TX 77036, (800) 324-8246, www.telescan.com).
+
+> [Párrafo 14](#lugar-murphy-cap15-p14)
+> Wilder built an acceleration factor into the system. Each day the stop moves in the direction of the new trend. At first, the movement of the stop is relatively slow to allow the trend time to become established. As the acceleration factor increases, the SAR begins to move faster, eventually catching up to the price action. If the trend falters, or fails to materialize, the result is usually a stop and reverse signal. As the accompanying charts show, the Parabolic system works extremely well in trending markets. Notice that while the trending portions were captured well, the system whipsawed constantly during the sideways, nontrending periods.
+
+> [Párrafo 19](#lugar-murphy-cap15-p19)
+> Another drawback is that no allowance is generally made for anticipating market reversals. Trend-following systems ride with the trend until it turns. They don’t recognize when a market has reached a long term support or resistance level, when oscillator divergences are being given, or when an Elliott Wave fifth pattern is clearly visible. Most traders would get more defensive at that point, and begin taking some profits. The system, however, will stay with the position until well after the market has changed direction. Therefore, it’s up to the trader to determine how best to employ the system. That is to say, whether it should be followed blindly or whether it should be incorporated into a trading plan with other technical factors. That brings us to our next section on how a mechanical system can be used as just another technical input into the forecasting and trading process.
+
+> [Párrafo 26](#lugar-murphy-cap15-p26)
+> Another big benefit is the amount of educational help that you can obtain with those software packages. The user manuals alone are the size of a book and include technical formulas and all kinds of useful explanations. The screening and alert capabilities of today’s computer are especially helpful to those monitoring global bond and stock markets and thousands of individual common stocks, not to mention mutual funds. In Chapter 17, we’ll talk about an even more sophisticated use of computer technology for developing neural networks. But the message to you is clear. If you are serious about investing or trading financial markets, get a computer and learn how to use it. You’ll be glad you did.
 
 © 2026 Osmancito
 
