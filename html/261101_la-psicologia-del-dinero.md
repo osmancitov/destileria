@@ -852,6 +852,49 @@ Pensar la volatilidad como una tarifa y no como una multa es lo que permite qued
 
 ---
 
+## Capítulo 16: Tú y yo
+
+[![En una sala amplia, cuatro personas sentadas a mesas distintas juegan cosas distintas: ajedrez, cartas, dados y damas, sin mirarse entre sí. Al estilo de Georges Seurat.](../img/261101_la-psicologia-del-dinero_juegos-distintos.jpg)](../img/261101_la-psicologia-del-dinero_juegos-distintos.jpg)
+
+El estallido de la burbuja de las empresas de internet a comienzos de los años dos mil borró 6,2 billones de dólares de riqueza de las familias; el fin de la burbuja de la vivienda se llevó más de 8. Las burbujas arruinan vidas, y la pregunta de por qué ocurren y por qué se repiten tiene una respuesta fácil: la codicia, que sería un rasgo indeleble de la naturaleza humana.
+
+> Eso puede ser cierto, y es una respuesta suficientemente buena para la mayoría. Pero recuerda del capítulo 1: nadie está loco. La gente toma decisiones financieras que lamenta, y a menudo las toma con información escasa y sin lógica. Pero las decisiones tenían sentido para ella cuando las tomó. Culpar a las burbujas de la codicia y detenerse ahí se pierde lecciones importantes sobre cómo y por qué la gente racionaliza lo que en retrospectiva parecen decisiones codiciosas.
+> [Párrafo 9](#original-psicologia-cap16-p9)
+
+El capítulo 1 de este libro ya lo dijo con la historia de Ronald Read y del ejecutivo que lanzaba monedas de oro al mar: nadie está loco. La respuesta de la codicia cierra la pregunta antes de abrirla, porque no explica por qué una persona sensata compra a un precio que después parece un disparate. La explicación tiene que estar en lo que esa persona veía en el momento.
+
+Aprender de las burbujas es difícil porque no se parecen al cáncer, donde una biopsia da un aviso claro, sino al ascenso y caída de un partido político: el resultado se conoce después y la culpa no se acuerda nunca. La competencia por el rendimiento es feroz y alguien tiene que ser dueño de cada activo en cada momento, así que nadie quiere pensar que lo suyo está sobrevalorado. Housel propone una razón que se pasa por alto y que toca a cualquiera: los inversionistas toman sus señales de otros que están jugando un juego distinto.
+
+> Parte de por qué es difícil aprender de las burbujas es que no son como el cáncer, donde una biopsia nos da un aviso y un diagnóstico claros. Se parecen más al ascenso y la caída de un partido político, donde el resultado se conoce en retrospectiva pero la causa y la culpa nunca se acuerdan.
+> [Párrafo 10](#original-psicologia-cap16-p10)
+
+Una biopsia es el examen de un trozo de tejido que confirma o descarta la enfermedad. El cáncer tiene una causa que se puede nombrar; un partido político sube y baja por razones que cada lado cuenta a su manera. La comparación importa: la burbuja se juzga después, y por eso se aprende poco de ella.
+
+Cuánto vale una acción de Google depende de quién sea el que compra. Para el que piensa a treinta años, el precio sensato sale de analizar los flujos de caja descontados de tres décadas; para el que piensa a diez, del potencial de la industria tecnológica y de si la empresa sabe ejecutar su visión; para el que piensa a un año, del ciclo de productos y de si viene un mercado bajista; y para el que compra y vende el mismo día, el precio sensato es «da igual», porque solo intenta sacarle unos pesos a lo que pase antes del almuerzo. Cuando los horizontes son distintos, un precio que a uno le parece absurdo tiene sentido para el otro. Con Yahoo! en 1999 pasó eso: pagar un disparate frente a las ventas tenía sentido para dueños que pensaban vender ese mismo día, y durante años la acción se movió como ellos querían. Una regla del dinero es que persigue el rendimiento todo lo que puede: si un activo viene subiendo, para un grupo de operadores de corto plazo no es irracional suponer que seguirá subiendo el tiempo que ellos necesitan. Ese impulso atrae más operadores, y cuando los que fijan el precio son los de horizonte corto, la burbuja está hecha: no es tanto que las valoraciones suban, sino que los horizontes se acortan.
+
+> Es común decir que la burbuja de las empresas de internet fue una época de optimismo irracional sobre el futuro. Pero uno de los titulares más comunes de esa era anunciaba volúmenes de negociación récord, que es lo que pasa cuando los inversionistas compran y venden en un mismo día. Los inversionistas, sobre todo los que fijaban los precios, no estaban pensando en los próximos veinte años. El fondo mutuo promedio tenía una rotación anual del 120 por ciento en 1999, es decir que, como mucho, pensaba en los próximos ocho meses. Lo mismo hacían los inversionistas particulares que compraban esos fondos.
+> [Párrafo 32](#original-psicologia-cap16-p32)
+
+El fondo mutuo es el fondo de inversión abierto a cualquiera, y la rotación mide cuántas veces al año cambia su cartera: un 120 por ciento significa que, en promedio, una acción no duraba más de ocho meses en sus manos. Maggie Mahar, periodista financiera, contó en su libro *Bull!* cómo la prensa pasó de las planillas anuales a los informes cada tres meses, y con eso empujó a la gente a correr detrás de los fondos que encabezaban las listas, justo cuando estaban más caros. El dato de la rotación es la prueba de que el que fijaba el precio no pensaba a veinte años.
+
+La burbuja de la vivienda de mediados de los años dos mil repitió el patrón. Pagar 700.000 dólares por una casa de dos habitaciones en Florida para criar allí una familia no se justifica; para comprarla y revenderla en unos meses en un mercado que sube, sí, y eso era lo que hacía mucha gente. Attom, la empresa que registra las operaciones inmobiliarias, contó las casas vendidas más de una vez en doce meses y vio que pasaron de 20.000 en el primer trimestre de 2000 a más de 100.000 en el mismo trimestre de 2004. A los que hacían eso no les importaban los precios de largo plazo ni si el valor se sostenía con ingresos: solo importaba que el mes que viene la casa valiera más. Se les puede llamar especuladores e irresponsables; lo que no se puede es llamarlos irracionales. El daño llega cuando el que juega a largo plazo empieza a tomar señales del que juega a corto.
+
+> La acción de Cisco subió 300 por ciento en 1999, hasta 60 dólares por acción. A ese precio la empresa valía 600.000 millones de dólares, lo que es una locura. Pocos pensaban de verdad que valiera tanto; los operadores de corto plazo solo se estaban divirtiendo. El economista Burton Malkiel señaló una vez que la tasa de crecimiento implícita en esa valoración significaba que Cisco sería más grande que toda la economía de Estados Unidos en veinte años.
+> [Párrafo 47](#original-psicologia-cap16-p47)
+
+Cisco fabrica los equipos que sostienen las redes. Burton Malkiel es un economista de la Universidad de Princeton, autor de *Un paseo aleatorio por Wall Street*, el libro que popularizó la idea de que nadie le gana al mercado de forma consistente. Su cálculo no era una opinión sobre Cisco: era la cuenta que había que creer para pagar 60 dólares, y casi nadie la creía.
+
+El problema es que, si uno era inversionista de largo plazo en 1999, 60 dólares era el único precio al que se podía comprar, y muchos compraban. Uno miraba alrededor y pensaba que los otros sabían algo, y hasta se sentía listo. Los que fijaban el precio jugaban otro juego: para ellos 60 era razonable porque pensaban vender antes de que acabara el día; para el que pensaba guardar años, era un desastre en camino. Los dos inversionistas casi nunca saben que el otro existe, pero corren por el mismo campo y, cuando chocan, alguien sale herido. Por eso el comentarista de la cadena CNBC que dice «compre esta acción» no sabe quién es usted: no es lo mismo un adolescente jugando, una viuda con presupuesto corto o un fondo que necesita arreglar sus cuentas antes de cerrar el trimestre.
+
+> Pero aunque podemos ver cuánto dinero gasta la demás gente en carros, casas, ropa y vacaciones, no llegamos a ver sus metas, sus preocupaciones y sus aspiraciones. Un abogado joven que quiere ser socio de un estudio prestigioso puede necesitar mantener una apariencia que yo, que soy escritor y puedo trabajar en ropa de gimnasio, no necesito. Pero cuando sus compras marcan mis propias expectativas, me voy por un camino de decepción posible, porque gasto el dinero sin recibir el empujón de carrera que él recibe. Puede que ni siquiera tengamos estilos distintos. Es que estamos jugando un juego distinto. Tardé años en entenderlo.
+> [Párrafo 55](#original-psicologia-cap16-p55)
+
+El mismo error se cuela en el gasto. Mucho de lo que se consume en los países ricos es social: se compra por influencia de gente que se admira y para que otros admiren a uno. De los demás se ve el carro, la casa, la ropa y las vacaciones, no las metas ni los miedos, y por eso la comparación siempre se hace con la mitad visible de la cuenta.
+
+La conclusión es entender el propio horizonte y no dejarse persuadir por quien juega otro juego. Suena obvio y casi nadie lo hace: se llama «inversionistas» a todos, como si fueran jugadores de baloncesto con las mismas reglas. Housel escribió hace años su propia frase: soy un inversionista pasivo, optimista sobre la capacidad del mundo de generar crecimiento económico, y confío en que en los próximos treinta años ese crecimiento llegue a mis inversiones. Escrita, la frase deja fuera todo lo que no le toca: lo que hizo el mercado este año o si habrá recesión el próximo son parte de un juego que no juega, así que no les presta atención. El capítulo que sigue trata del pesimismo.
+
+---
+
 ## Los Originales
 
 Esta sección reúne, en el idioma del libro y por orden de aparición, los párrafos que arriba van en castellano. El número de cada uno lleva de vuelta a su lugar.
@@ -1199,6 +1242,23 @@ Esta sección reúne, en el idioma del libro y por orden de aparición, los pár
 
 > [Párrafo 41](#lugar-psicologia-cap15-p41)
 > The answer is simple: The price of investing success is not immediately obvious. It’s not a price tag you can see, so when the bill comes due it doesn’t feel like a fee for getting something good. It feels like a fine for doing something wrong. And while people are generally fine with paying fees, fines are supposed to be avoided. You’re supposed to make decisions that preempt and avoid fines. Traffic fines and IRS fines mean you did something wrong and deserve to be punished. The natural response for anyone who watches their wealth decline and views that drop as a fine is to avoid future fines.
+
+### Capítulo 16: Tú y yo
+
+> [Párrafo 9](#lugar-psicologia-cap16-p9)
+> That may be true, and it’s a good enough answer for most. But remember from chapter 1: no one is crazy. People make financial decisions they regret, and they often do so with scarce information and without logic. But the decisions made sense to them when they were made. Blaming bubbles on greed and stopping there misses important lessons about how and why people rationalize what in hindsight look like greedy decisions.
+
+> [Párrafo 10](#lugar-psicologia-cap16-p10)
+> Part of why bubbles are hard to learn from is that they are not like cancer, where a biopsy gives us a clear warning and diagnosis. They are closer to the rise and fall of a political party, where the outcome is known in hindsight but the cause and blame are never agreed upon.
+
+> [Párrafo 32](#lugar-psicologia-cap16-p32)
+> It’s common to say the dot-com bubble was a time of irrational optimism about the future. But one of the most common headlines of that era was announcing record trading volume, which is what happens when investors are buying and selling in a single day. Investors—particularly the ones setting prices—were not thinking about the next 20 years. The average mutual fund had 120% annual turnover in 1999, meaning they were, at most, thinking about the next eight months. So were the individual investors who bought those mutual funds. Maggie Mahar wrote in her book Bull!:
+
+> [Párrafo 47](#lugar-psicologia-cap16-p47)
+> Cisco stock rose 300% in 1999 to $60 per share. At that price the company was valued at $600 billion, which is insane. Few actually thought it was worth that much; the day-traders were just having their fun. Economist Burton Malkiel once pointed out that Cisco’s implied growth rate at that valuation meant it would become larger than the entire U.S. economy within 20 years.
+
+> [Párrafo 55](#lugar-psicologia-cap16-p55)
+> But while we can see how much money other people spend on cars, homes, clothes, and vacations, we don’t get to see their goals, worries, and aspirations. A young lawyer aiming to be a partner at a prestigious law firm might need to maintain an appearance that I, a writer who can work in sweatpants, have no need for. But when his purchases set my own expectations, I’m wandering down a path of potential disappointment because I’m spending the money without the career boost he’s getting. We might not even have different styles. We’re just playing a different game. It took me years to figure this out.
 
 © 2026 Osmancito
 
