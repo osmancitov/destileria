@@ -1058,6 +1058,40 @@ Todos hacemos algo de eso, y como la niña, ni nos molesta. No andamos por el mu
 
 ---
 
+## Capítulo 19: Todo junto
+
+[![Un dentista de 1931 inclinado sobre un paciente en un sillón, con instrumental antiguo sobre una bandeja y una lámpara que ilumina la escena. Al estilo de David Teniers el Joven.](../img/261101_la-psicologia-del-dinero_el-dentista-de-1931.jpg)](../img/261101_la-psicologia-del-dinero_el-dentista-de-1931.jpg)
+
+El capítulo es un resumen: unas cuantas lecciones cortas y aplicables. Empieza con la historia de una cita al dentista que salió horriblemente mal, porque enseña algo vital sobre el peligro de dar consejos con el dinero ajeno. Clarence Hughes fue al dentista en 1931 con la boca ardiendo de dolor. El dentista lo durmió con una anestesia rudimentaria y, cuando despertó horas después, tenía dieciséis dientes menos y las amígdalas extirpadas. Murió una semana más tarde por las complicaciones de la operación. Su esposa demandó al dentista, y no porque la cirugía hubiera salido mal: en 1931 toda cirugía podía matar. Lo demandó porque Clarence nunca había dado su consentimiento.
+
+> El caso pasó por varios tribunales, pero no llegó a ninguna parte. El consentimiento entre médico y paciente no era blanco o negro en 1931. Un tribunal resumió la idea de que los médicos necesitan libertad para tomar las mejores decisiones médicas: «Sin eso, no podríamos gozar del avance de la ciencia».
+> [Párrafo 11](#original-psicologia-cap19-p11)
+
+El caso es real y está documentado en los textos de ética médica: el consentimiento informado, la obligación de explicar y pedir permiso antes de tratar, no existía como derecho. La frase del tribunal muestra la lógica de la época: el avance de la medicina se pagaba con la obediencia del paciente.
+
+Durante casi toda la historia, la ética de la medicina fue que el oficio del médico era arreglar al paciente, y lo que el paciente pensara del plan no importaba. El doctor Jay Katz lo contó en su libro *El silencioso mundo entre el médico y el paciente*: los médicos sentían que debían atender las necesidades físicas y emocionales del enfermo por su propia autoridad, sin consultar las decisiones. No era ego ni maldad, sino la creencia en dos cosas: que todo paciente quiere curarse y que hay una manera universal y correcta de curarlo. Si uno cree eso, pedir permiso sobra. Pero así no funciona la medicina: en los últimos cincuenta años las escuelas dejaron de enseñar a tratar enfermedades y empezaron a enseñar a tratar pacientes, lo que significa poner las opciones sobre la mesa y dejar que el paciente decida el camino.
+
+> Esta tendencia la empujaron en parte las leyes de protección al paciente y en parte el libro influyente de Katz, que sostenía que los pacientes tienen opiniones radicalmente distintas sobre qué vale la pena en medicina, así que hay que tomar en cuenta sus creencias. Katz escribió:
+> [Párrafo 19](#original-psicologia-cap19-p19)
+
+El libro termina la cita de Katz: es «un disparate peligroso» afirmar que el médico puede confiar en sus buenas intenciones y en su capacidad de juzgar lo correcto, porque la medicina es una profesión compleja y la relación entre médico y paciente también lo es. La misma frase sirve, palabra por palabra, para el dinero.
+
+¿Y cuál es la profesión igual? La de asesor financiero. Housel no puede decirle a nadie qué hacer con su dinero porque no lo conoce: no sabe qué quiere, ni cuándo lo quiere, ni por qué lo quiere. No quiere tratar a nadie como el dentista trató a Clarence Hughes. Pero los médicos no son inútiles: conocen las probabilidades y saben qué suele funcionar, aunque cada paciente llegue a una conclusión distinta sobre el tratamiento. Con los asesores pasa lo mismo: hay verdades universales en el dinero, aunque cada uno las aplique a su manera. Con esa advertencia, el capítulo pasa a las recomendaciones. La primera: buscar la humildad cuando las cosas van bien y el perdón cuando van mal, porque nunca es tan bueno ni tan malo como parece, y la suerte y el riesgo son reales y difíciles de distinguir. La segunda: menos ego y más riqueza, porque el ahorro es la distancia entre el ego y el ingreso, y la riqueza es lo que no se ve. La tercera: manejar el dinero de un modo que deje dormir, que es distinto de buscar el mayor rendimiento o ahorrar un porcentaje fijo; a unos no los deja dormir no tener el mayor rendimiento y a otros los desvela estar muy expuestos, y cada cual sabrá.
+
+> Si quieres hacerlo mejor como inversionista, la cosa más poderosa que puedes hacer es aumentar tu horizonte de tiempo. El tiempo es la fuerza más poderosa al invertir. Hace crecer lo pequeño y desvanece los grandes errores. No puede neutralizar la suerte y el riesgo, pero empuja los resultados hacia lo que la gente merece.
+> [Párrafo 33](#original-psicologia-cap19-p33)
+
+El horizonte de tiempo es cuánto falta para necesitar el dinero. La frase tiene truco: el tiempo no elimina la suerte, solo la reparte, y por eso el capítulo anterior insistía en el margen. Aun así, es la palanca más grande que tiene un inversionista común, porque no requiere información ni talento, solo aguantar.
+
+> Acepta que muchas cosas salgan mal. Puedes equivocarte la mitad de las veces y aun así hacer una fortuna, porque una minoría pequeña de cosas explica la mayoría de los resultados. Hagas lo que hagas con tu dinero, debes estar cómodo con que mucho no funcione. Así es el mundo. Por eso conviene medir cómo te fue mirando la cartera entera y no las inversiones sueltas. Está bien tener un montón de inversiones malas y unas pocas extraordinarias: suele ser el mejor escenario. Juzgar por inversiones sueltas hace que los aciertos parezcan más brillantes de lo que fueron y los errores más lamentables de lo que deberían.
+> [Párrafo 34](#original-psicologia-cap19-p34)
+
+Es la misma idea de los capítulos 6 y 16: unos pocos casos explican casi todo. En una cartera, el resultado lo hacen dos o tres posiciones y el resto es ruido. La consecuencia práctica es la que dice el párrafo: juzgar el conjunto y no la pieza, porque el detalle siempre exagera.
+
+Quedan las demás. Usar el dinero para ganar control sobre el tiempo propio, porque no tenerlo es un lastre universal para la felicidad, y poder hacer lo que uno quiera, cuando quiera, con quien quiera y todo el tiempo que quiera paga el dividendo más alto que existe en las finanzas. Ser más amable y menos ostentoso, porque a nadie le impresionan las posesiones de uno tanto como a uno mismo, y lo que se busca es respeto y admiración, que se consiguen mejor con bondad que con potencia y cromo. Ahorrar, simplemente ahorrar: no hace falta una razón concreta, y ahorrar para lo que no se puede predecir ni definir es una de las mejores razones, porque la vida de cualquiera es una cadena de sorpresas. Definir el costo del éxito y estar dispuesto a pagarlo, porque nada que valga la pena es gratis y los costos financieros casi nunca traen etiqueta: la incertidumbre, la duda y el arrepentimiento se pagan como tarifa y no como multa. Adorar el margen de error, porque la distancia entre lo que puede pasar y lo que uno necesita que pase es lo que da aguante, y el aguante es lo que hace magia al interés compuesto. Evitar los extremos, porque las metas y los deseos cambian y cuanto más extremas fueron las decisiones, más se lamentan después. Gustar del riesgo, que paga con el tiempo, y desconfiar del riesgo ruinoso, que impide tomar los riesgos futuros que sí pagan. Definir el juego propio y cuidarse de la gente que juega otro. Y respetar el desorden: gente inteligente, informada y razonable puede estar en desacuerdo en finanzas, porque las metas son distintas y no hay una sola respuesta correcta, sino la que a uno le sirve. El capítulo cierra con lo que le sirve a Housel, que es lo que cuenta el capítulo 20.
+
+---
+
 ## Los Originales
 
 Esta sección reúne, en el idioma del libro y por orden de aparición, los párrafos que arriba van en castellano. El número de cada uno lleva de vuelta a su lugar.
@@ -1489,6 +1523,20 @@ Esta sección reúne, en el idioma del libro y por orden de aparición, los pár
 
 > [Párrafo 106](#lugar-psicologia-cap18-p106)
 > I have had several occasions to ask founders and participants in innovative start-ups a question: To what extent will the outcome of your effort depend on what you do in your firm? This is evidently an easy question; the answer comes quickly and it has never been less than 80%. Even when they are not sure they will succeed, these bold people think their fate is almost entirely in their own hands. They are surely wrong: the outcome of a start-up depends as much on the achievements of its competitors and on changes in the market as on its own efforts. However, entrepreneurs naturally focus on what they know best—their plans and actions and the most immediate threats and opportunities, such as the availability of funding. They know less about their competitors and therefore find it natural to imagine a future in which the competition plays little part.
+
+### Capítulo 19: Todo junto
+
+> [Párrafo 11](#lugar-psicologia-cap19-p11)
+> The case wove through courts, but went nowhere. Consent between doctor and patient wasn’t black and white in 1931. One court summed up the idea that doctors require freedom to make the best medical decisions: “Without such, we could not enjoy the advancement of science.”
+
+> [Párrafo 19](#lugar-psicologia-cap19-p19)
+> This trend was partly driven by patient-protection laws, partly by Katz’s influential book, which argued that patients have wildly different views about what’s worth it in medicine, so their beliefs have to be taken into consideration. Katz wrote:
+
+> [Párrafo 33](#lugar-psicologia-cap19-p33)
+> If you want to do better as an investor, the single most powerful thing you can do is increase your time horizon. Time is the most powerful force in investing. It makes little things grow big and big mistakes fade away. It can’t neutralize luck and risk, but it pushes results closer towards what people deserve.
+
+> [Párrafo 34](#lugar-psicologia-cap19-p34)
+> Become OK with a lot of things going wrong. You can be wrong half the time and still make a fortune, because a small minority of things account for the majority of outcomes. No matter what you’re doing with your money you should be comfortable with a lot of stuff not working. That’s just how the world is. So you should always measure how you’ve done by looking at your full portfolio, rather than individual investments. It is fine to have a large chunk of poor investments and a few outstanding ones. That’s usually the best-case scenario. Judging how you’ve done by focusing on individual investments makes winners look more brilliant than they were, and losers appear more regrettable than they should.
 
 © 2026 Osmancito
 
