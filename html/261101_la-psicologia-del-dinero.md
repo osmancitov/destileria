@@ -680,21 +680,21 @@ Los siete son Adolf Hitler, el dictador nazi que desató la Segunda Guerra Mundi
 Con los proyectos y los inventos pasa igual: la Depresión, la Segunda Guerra Mundial, el Proyecto Manhattan que construyó la bomba atómica, las vacunas, los antibióticos, ARPANET —la red militar de la que salió internet—, el 11 de septiembre, la caída de la Unión Soviética. Lo difícil es ver cómo se acumulan: el 11 de septiembre llevó a la Reserva Federal, el banco central de Estados Unidos, a bajar las tasas; eso alimentó la burbuja de la vivienda; la burbuja trajo la crisis de 2008; la crisis dejó trabajo escaso; millones fueron a la universidad y de ahí salieron 1,6 billones de dólares en préstamos estudiantiles con una mora del 10,8 %. Casi todo lo que pasa se rastrea hasta un puñado de hechos imposibles de prever: los padres de Hitler discutieron o no una noche, y de eso dependió que naciera. El error es tomar la Depresión o la guerra como medida del peor caso, cuando no tenían precedente.
 
 > Nassim Taleb escribe en su libro *Engañados por el azar*: en el Egipto faraónico, los escribas anotaban la crecida máxima del Nilo y la usaban como estimación del peor caso futuro. Lo mismo se ve en la central nuclear de Fukushima, que sufrió una falla catastrófica en 2011 cuando la golpeó un tsunami. Se había construido para resistir el peor terremoto del registro histórico, y sus constructores no imaginaron uno peor, ni pensaron que el peor hecho pasado tenía que ser una sorpresa, porque no tenía precedente.
-> [Párrafo 32](#original-psicologia-cap12-p32)
+> [Párrafo 48](#original-psicologia-cap12-p48)
 
 Taleb fue operador de bolsa y escribe sobre el azar y lo improbable; *Engañados por el azar* es su libro de 2001. Los escribas egipcios medían hasta dónde llegaba el río en su crecida y planeaban con esa marca, como quien levanta un muro a la altura de la última inundación. Fukushima estaba hecha para el terremoto más fuerte que se conocía; el de 2011 fue mayor, movió un tsunami y la planta se fundió.
 
 No es una falla del análisis sino de la imaginación, y esa imaginación no se premia entre los que pronostican. En una cena en Nueva York en 2017 le preguntaron a Daniel Kahneman, el psicólogo que ganó el Nobel de economía por estudiar cómo decide la gente, qué hacer cuando un pronóstico falla: contestó que uno se promete no repetir el error cuando lo que debe aprender es que el mundo es difícil de anticipar. Los hechos que más moverán la aguja son los que la historia no anticipa, malos como una recesión o buenos como un invento. El segundo peligro es otro: la historia no cuenta los cambios de estructura. El plan de jubilación 401(k) tiene 42 años y la cuenta Roth IRA nació en los años noventa.
 
 > Tomemos el capital de riesgo. Hace 25 años apenas existía. Hoy hay fondos de capital de riesgo sueltos que son más grandes que toda la industria de una generación atrás. En sus memorias, el fundador de Nike, Phil Knight, cuenta sus primeros días en el negocio:
-> [Párrafo 45](#original-psicologia-cap12-p45)
+> [Párrafo 61](#original-psicologia-cap12-p61)
 
 El capital de riesgo es dinero de fondos que compran una parte de empresas jóvenes con la esperanza de que alguna crezca mucho. Phil Knight fundó Nike, la empresa de calzado deportivo, y escribió un libro sobre aquellos años de empezar.
 
 Knight recuerda que el capital de riesgo no existía: un joven con una idea tenía pocas puertas donde tocar y todas las cuidaban guardianes sin imaginación que no querían riesgo. Eran bancos. Por eso los datos de hace unas décadas sobre cómo se financian las empresas nuevas están viejos.
 
 > Tomemos los mercados públicos. El S&P 500 no incluyó acciones financieras hasta 1976; hoy las financieras son el 16 % del índice. Las acciones de tecnología eran casi inexistentes hace 50 años. Hoy son más de una quinta parte del índice. Las reglas contables han cambiado con el tiempo. También los datos que se publican, la auditoría y la liquidez del mercado. Las cosas cambiaron.
-> [Párrafo 48](#original-psicologia-cap12-p48)
+> [Párrafo 64](#original-psicologia-cap12-p64)
 
 El S&P 500 es el índice de quinientas empresas grandes de Estados Unidos y la medida habitual del mercado. Las financieras son los bancos y las aseguradoras; las reglas contables dicen cómo cuenta una empresa lo que gana y lo que tiene; la liquidez es la facilidad con que se compra y se vende sin mover el precio.
 
@@ -703,14 +703,14 @@ El ritmo de las recesiones cambió: cada dos años en el siglo XIX, cada cinco e
 Graham escribió *El inversor inteligente* (*The Intelligent Investor*), un clásico que no se queda en la teoría: trae instrucciones, con fórmulas, para decidir. Housel lo leyó de adolescente y le parecieron una receta para hacerse rico. Al aplicarlas descubre que casi ninguna funciona hoy.
 
 > Graham recomendaba comprar acciones que se vendieran por menos de su activo circulante neto, en esencia el efectivo en el banco menos todas las deudas. Suena muy bien, pero pocas acciones se venden tan baratas hoy, salvo, digamos, una acción de centavos acusada de fraude contable.
-> [Párrafo 59](#original-psicologia-cap12-p59)
+> [Párrafo 75](#original-psicologia-cap12-p75)
 
 El activo circulante neto es lo que quedaría si la empresa pagara todas sus deudas con el dinero y los bienes que tiene a mano. Una acción de centavos se cotiza por debajo del dólar y suele ser el terreno donde aparecen las contabilidades inventadas.
 
 Otro criterio mandaba no pagar más de una vez y media el valor en libros; quien lo siguiera la última década habría tenido casi solo acciones de seguros y bancos. El libro es de los mejores que se han escrito sobre invertir, pero como guía práctica es dudoso. Graham no era un charlatán: fue un inversionista exitoso y un *contrarian*, de los que van contra la corriente, que no se aferraba a una idea cuando demasiados la habían copiado. Jason Zweig, que anotó una edición posterior, cuenta que probaba y volvía a probar sus supuestos, buscando lo que sirve hoy. En cada edición descartó las fórmulas de la anterior. Murió en 1976, y poco antes le preguntaron si seguía recomendando el análisis detallado de acciones sueltas.
 
 > En general, no. Ya no soy partidario de las técnicas elaboradas del análisis de valores para encontrar oportunidades superiores. Era una actividad lucrativa hace, digamos, 40 años, cuando se publicó por primera vez nuestro manual. Pero la situación ha cambiado mucho desde entonces. Lo que cambió fue esto: la competencia creció a medida que las oportunidades se hicieron conocidas; la tecnología puso la información al alcance; y las industrias cambiaron cuando la economía pasó del sector industrial al tecnológico, que tiene otros ciclos y otro uso del capital.
-> [Párrafo 70](#original-psicologia-cap12-p70)
+> [Párrafo 86](#original-psicologia-cap12-p86)
 
 El análisis de valores es el estudio minucioso de una empresa para averiguar si su acción está barata. El manual es *Análisis de valores* (*Security Analysis*), de 1934, que Graham escribió con David Dodd y que fundó la manera de estudiar una empresa por sus números.
 
@@ -997,19 +997,19 @@ Esta sección reúne, en el idioma del libro y por orden de aparición, los pár
 > [Párrafo 25](#lugar-psicologia-cap12-p25)
 > Fifteen billion people were born in the 19th and 20th centuries. But try to imagine how different the global economy—and the whole world—would be today if just seven of them never existed:
 
-> [Párrafo 32](#lugar-psicologia-cap12-p32)
+> [Párrafo 48](#lugar-psicologia-cap12-p48)
 > Nassim Taleb writes in his book Fooled By Randomness: In Pharaonic Egypt … scribes tracked the high-water mark of the Nile and used it as an estimate for a future worst-case scenario. The same can be seen in the Fukushima nuclear reactor, which experienced a catastrophic failure in 2011 when a tsunami struck. It had been built to withstand the worst past historical earthquake, with the builders not imagining much worse—and not thinking that the worst past event had to be a surprise, as it had no precedent.
 
-> [Párrafo 45](#lugar-psicologia-cap12-p45)
+> [Párrafo 61](#lugar-psicologia-cap12-p61)
 > Or take venture capital. It barely existed 25 years ago. There are single venture capital funds today that are larger than the entire industry was a generation ago. In his memoir, Nike founder Phil Knight wrote about his early days in business:
 
-> [Párrafo 48](#lugar-psicologia-cap12-p48)
+> [Párrafo 64](#lugar-psicologia-cap12-p64)
 > Or take public markets. The S&P 500 did not include financial stocks until 1976; today, financials make up 16% of the index. Technology stocks were virtually nonexistent 50 years ago. Today, they’re more than a fifth of the index. Accounting rules have changed over time. So have disclosures, auditing, and the amount of market liquidity. Things changed.
 
-> [Párrafo 59](#lugar-psicologia-cap12-p59)
+> [Párrafo 75](#lugar-psicologia-cap12-p75)
 > Graham advocated purchasing stocks trading for less than their net working assets—basically cash in the bank minus all debts. This sounds great, but few stocks actually trade that cheaply anymore—other than, say, a penny stock accused of accounting fraud.
 
-> [Párrafo 70](#lugar-psicologia-cap12-p70)
+> [Párrafo 86](#lugar-psicologia-cap12-p86)
 > In general, no. I am no longer an advocate of elaborate techniques of security analysis in order to find superior value opportunities. This was a rewarding activity, say, 40 years ago, when our textbook was first published. But the situation has changed a great deal since then. What changed was: Competition grew as opportunities became well known; technology made information more accessible; and industries changed as the economy shifted from industrial to technology sectors, which have different business cycles and capital uses.
 
 © 2026 Osmancito
