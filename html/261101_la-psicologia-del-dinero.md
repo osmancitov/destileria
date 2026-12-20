@@ -980,6 +980,84 @@ Por su computadora, Hawking le dijo al entrevistador que estaba entusiasmado por
 
 ---
 
+## Capítulo 18: Cuando creerás cualquier cosa
+
+[![Un astrónomo extranjero, de pie en una azotea, mira una ciudad iluminada de noche con un catalejo, mientras la gente de la calle sigue su vida sin mirarlo. Al estilo de Albert Bierstadt.](../img/261101_la-psicologia-del-dinero_la-historia-que-falta.jpg)](../img/261101_la-psicologia-del-dinero_la-historia-que-falta.jpg)
+
+Imagine un extraterrestre enviado a la Tierra para vigilar la economía. Sobrevuela Nueva York y trata de medir cómo cambió entre 2007 y 2009. Lo que ve en la superficie es casi idéntico: la misma cantidad de gente en las calles, los mismos edificios de oficinas con los mismos escritorios y computadoras, las mismas fábricas y almacenes, las mismas universidades entregando los mismos títulos, las mismas patentes.
+
+> En la Nochevieja de 2007 sobrevuela Times Square. Ve decenas de miles de fiesteros felices rodeados de luces brillantes, vallas gigantescas, fuegos artificiales y cámaras de televisión.
+> [Párrafo 3](#original-psicologia-cap18-p3)
+
+Times Square es la plaza del centro de Nueva York donde se celebra la Nochevieja y donde están las vallas publicitarias más caras del mundo. El extraterrestre mira la escena como quien mira una fotografía: cuenta cosas. Y las cosas, en 2009, seguían ahí.
+
+Vuelve en la Nochevieja de 2009 y ve lo mismo: la misma multitud, las mismas luces, los mismos fuegos. Baja un poco y encuentra las mismas fábricas, las mismas carreteras con los mismos camiones, las mismas aulas. Solo una cosa cambió a sus ojos: la tecnología.
+
+> Nota que la tecnología ha mejorado. Todo el mundo en 2009 lleva teléfonos inteligentes que no existían en 2007. Las computadoras son más rápidas. La medicina es mejor. Los carros rinden más. La tecnología solar y el fracking han avanzado. Las redes sociales han crecido de forma exponencial.
+> [Párrafo 11](#original-psicologia-cap18-p11)
+
+El fracking es la técnica de romper la roca con agua y arena a presión para sacar petróleo y gas, la misma que apareció en el capítulo anterior con el precio del barril. Para el extraterrestre, el inventario del mundo mejoró: más aparatos, mejor salud, más energía. Todo lo que se puede contar, contaba más.
+
+Con eso concluye que la economía está igual o mejor que dos años antes. Entonces mira las cifras y no lo puede creer: los hogares estadounidenses son 16 billones de dólares más pobres, hay diez millones de desempleados más, la bolsa vale la mitad y la confianza de la gente en su futuro económico se ha hundido. «No lo entiendo», dice. «He visto las ciudades, he visto las fábricas. Tienen el mismo conocimiento, las mismas herramientas, las mismas ideas. ¿Por qué son más pobres?». Había un solo cambio que no podía ver: las historias que nos contábamos sobre la economía. En 2007 nos contábamos que los precios de la vivienda eran estables, que los banqueros eran prudentes y que los mercados ponían bien el precio del riesgo. En 2009 dejamos de creer esa historia, y fue lo único que cambió. Cuando el relato de que las casas seguirían subiendo se rompió, subieron las moras hipotecarias, los bancos perdieron dinero, prestaron menos, las empresas despidieron, el gasto cayó y volvieron los despidos. El daño de 2009 no fue material, como el de la Alemania de 1945 con sus fábricas arrasadas: fue un daño de relato, y fue feroz. Las historias son, con diferencia, la fuerza más poderosa de la economía: son el combustible que deja trabajar a la parte tangible, o el freno que la detiene.
+
+> Ali Hajaji tenía un hijo enfermo. Los ancianos de su aldea en Yemen propusieron un remedio casero: meterle la punta de un palo encendido por el pecho para drenar la enfermedad del cuerpo.
+> [Párrafo 45](#original-psicologia-cap18-p45)
+
+Yemen es un país del sur de la península arábiga, uno de los más pobres del mundo. El remedio se llama cauterización y se practicó durante siglos en muchas culturas. El padre lo explicó al diario The New York Times con una frase que resume el capítulo: «Cuando no tienes dinero y tu hijo está enfermo, crees cualquier cosa».
+
+La medicina es miles de años anterior a la medicina que sirve. Antes del método científico y del descubrimiento de los microbios hubo sangrías, curas de hambre, agujeros en el cuerpo para dejar salir los males y otros tratamientos que no hacían más que apurar la muerte. Parece una locura, pero cuando uno necesita con urgencia una solución y no hay ninguna buena a mano, el camino de menor resistencia es el del padre de Yemen: no solo probar cualquier cosa, sino creerla. En la gran peste de Londres, Daniel Defoe escribió en 1722 que la gente se volvió más adicta que nunca a las profecías, los sueños y los cuentos de viejas, y que las paredes amanecían empapeladas con avisos de curanderos que ofrecían «píldoras preventivas infalibles» y «conservantes que nunca fallan». La peste mató a la cuarta parte de los londinenses en dieciocho meses.
+
+> La medicina precede a la medicina útil en miles de años. Antes del método científico y del descubrimiento de los gérmenes existían la sangría, la terapia del hambre, abrir agujeros en el cuerpo para dejar salir los males y otros tratamientos que no hacían otra cosa que apresurar la muerte.
+> [Párrafo 47](#original-psicologia-cap18-p47)
+
+La sangría consistía en sacar sangre del enfermo para equilibrar los humores, y se practicó hasta el siglo XIX; a George Washington le sacaron casi dos litros en su última enfermedad. El párrafo importa porque el error no fue de ignorantes: lo sostuvieron los médicos mejor formados de su tiempo.
+
+Piense ahora en las mismas condiciones, información limitada y apuestas altas, aplicadas al dinero. ¿Por qué la gente escucha comentarios de inversión en televisión que no tienen historial? En parte porque en la bolsa lo que está en juego es enorme: con unos cuantos aciertos uno se hace rico sin esfuerzo, y si hay un uno por ciento de probabilidad de que una predicción se cumpla, y cumplirse le cambiaría la vida, no es loco prestarle atención. Además hay tantas opiniones que, en cuanto uno elige una estrategia, se compromete con ella en el dinero y en la cabeza: si quiere que cierta acción se multiplique, ese es su bando. El problema es que el televidente no sabe calibrar probabilidades bajas como el uno por ciento, y termina creyendo con firmeza lo que solo desea. Invertir es uno de los pocos campos que ofrece todos los días la posibilidad de una recompensa extrema, y por eso la gente cree en la charlatanería financiera como nunca creería en la del clima.
+
+> Considere que el 85 por ciento de los fondos mutuos activos rindió por debajo de su índice de referencia en los diez años que terminaron en 2018. Esa cifra se ha mantenido bastante estable durante generaciones. Uno pensaría que una industria con un desempeño tan pobre sería un servicio de nicho y tendría dificultades para seguir en el negocio. Pero hay casi cinco billones de dólares invertidos en esos fondos. Dé a alguien la posibilidad de invertir junto al «próximo Warren Buffett» y creerá con tal fe que millones de personas pondrán detrás de eso los ahorros de su vida.
+> [Párrafo 58](#original-psicologia-cap18-p58)
+
+Un fondo activo es el que un gestor maneja eligiendo acciones, en vez de copiar un índice; su referencia es el índice contra el que se mide, como el S&P 500. Cinco billones de dólares en fondos que en su mayoría pierden contra el índice: la cifra mide la fuerza del relato, no la del resultado.
+
+El caso de Bernie Madoff es el extremo. En retrospectiva su esquema era obvio: rendimientos que nunca variaban, auditados por una firma de contabilidad poco conocida, y una negativa a explicar cómo se lograban. Aun así reunió miles de millones de algunos de los inversionistas más sofisticados del mundo.
+
+> O tome a Bernie Madoff. En retrospectiva su esquema Ponzi debía haber sido obvio. Reportaba rendimientos que nunca variaban, los auditaba una firma de contabilidad relativamente desconocida, y se negaba a divulgar mucha información sobre cómo se lograban esos rendimientos. Sin embargo, Madoff reunió miles de millones de dólares de algunos de los inversionistas más sofisticados del mundo. Contaba una buena historia, y la gente quería creerla.
+> [Párrafo 59](#original-psicologia-cap18-p59)
+
+Un esquema Ponzi es una estafa que paga a los viejos inversores con el dinero de los nuevos, sin negocio real detrás; se llama así por Charles Ponzi, que lo hizo en los años veinte. Madoff fue presidente de una bolsa de valores y terminó condenado a 150 años de prisión en 2009. El detalle que importa es quiénes cayeron: no fueron ingenuos, eran profesionales.
+
+Aquí entra lo que el libro llamó ficciones atractivas. La primera regla es que cuanto más uno quiere que algo sea verdad, más fácil le resulta creer una historia que exagera las probabilidades de que lo sea. Una documental preguntó a una mujer centenaria cuál había sido el día más feliz de su vida, y ella contestó que el Día del Armisticio, el acuerdo de 1918 que terminó la Primera Guerra Mundial: estaba feliz porque creía que ya no habría más guerras. La Segunda Guerra Mundial empezó veintiún años después y mató a 75 millones de personas. Hay muchas cosas que creemos ciertas solo porque queremos desesperadamente que lo sean, y eso pesa en el dinero más que en ninguna otra parte, sobre todo en las inversiones. Una ficción atractiva aparece cuando uno es inteligente, quiere encontrar soluciones y se topa con poco control y mucho en juego. De ahí sale la segunda regla del capítulo: todos tenemos una visión incompleta del mundo y nos armamos un relato completo para tapar los huecos.
+
+> Todo lo que se cruza lo encaja en uno de los pocos docenas de modelos mentales que ha aprendido. Cuando me voy a trabajar, ella no se queda confundida preguntándose qué son el salario y las cuentas. Tiene una explicación clarísima de la situación: papá no está jugando conmigo, y yo quería que jugara conmigo, así que estoy triste.
+> [Párrafo 76](#original-psicologia-cap18-p76)
+
+El párrafo habla de la hija de Housel, que tenía un año cuando escribía el libro. Su modelo explica todo lo que le pasa con las pocas piezas que tiene, y acierta lo suficiente para no vivir confundida. El resto del capítulo sostiene que a los adultos les pasa lo mismo, con más piezas y la misma confianza.
+
+Todos hacemos eso, a cualquier edad. Igual que la niña, uno no sabe lo que no sabe, y por eso es igual de propenso a explicar el mundo con los modelos que tiene a mano. Buscamos las causas más comprensibles de todo lo que encontramos y nos equivocamos en muchas, porque sabemos bastante menos de cómo funciona el mundo de lo que creemos. Vale hasta para la materia más llena de hechos: la historia, que es solo el recuento de lo que ya pasó, debería ser clara y objetiva.
+
+> La cantidad de pruebas es tan abrumadora que la selección es inevitable. Donde hay selección hay arte. Los que leen historia tienden a buscar lo que les da la razón y confirma sus opiniones personales.
+> [Párrafo 84](#original-psicologia-cap18-p84)
+
+La frase es del historiador militar británico B. H. Liddell Hart, en su libro *¿Por qué no aprendemos de la historia?*, de 1971. Su punto no es que la historia mienta, sino que elegir qué contar es un acto de interpretación: el que lee defiende lealtades y resiste la verdad incómoda, porque todos quieren estar del lado de los ángeles.
+
+Daniel Kahneman contó a Housel que la habilidad de explicar el pasado nos da la ilusión de que el mundo se entiende, incluso cuando no se entiende, y que esa ilusión produce errores en muchos campos. La mayoría de la gente, ante algo que no comprende, no se da cuenta de que no lo comprende, porque arma una explicación que le hace sentido con su propia experiencia, por limitada que sea. Y de eso, en el dinero, salen dos cosas: una fascinante y otra aterradora. Uno puede creer que sabe por qué la bolsa se comporta como se comporta, y tener demasiada confianza en lo que hará después. Prever el mercado es difícil, en parte, porque uno es la única persona del mundo que cree que el mundo funciona como uno lo ve: si alguien decide por razones que a mí me resultan incomprensibles, puedo seguirlo a ciegas hacia una decisión que a él le sirve y a mí me arruina, y así se forman las burbujas del capítulo 16.
+
+> Piense en los pronósticos del mercado. Somos muy, muy malos en eso. Una vez calculé que si uno supone simplemente que el mercado sube cada año su promedio histórico, acierta más que si sigue el promedio de los pronósticos anuales de los veinte mejores estrategas de los grandes bancos de Wall Street. Nuestra capacidad de predecir recesiones no es mucho mejor. Y como los grandes hechos salen de la nada, los pronósticos pueden hacer más daño que bien, al dar la ilusión de previsibilidad en un mundo donde los hechos imprevistos controlan la mayoría de los resultados. Carl Richards escribe: «El riesgo es lo que queda cuando uno cree que ya pensó en todo».
+> [Párrafo 93](#original-psicologia-cap18-p93)
+
+Carl Richards es un planificador financiero estadounidense que dibuja conceptos de dinero con trazos simples. Su frase es la definición más corta del margen de error que aparece en este libro: lo que queda después de la lista de riesgos es justamente el riesgo.
+
+La gente lo sabe: Housel no ha conocido a un inversionista que crea de verdad que los pronósticos del mercado son útiles, y sin embargo la demanda sigue siendo enorme. La razón es que necesitamos creer que vivimos en un mundo previsible y controlable, y buscamos a quien suene autorizado para que nos lo confirme. Satisfacer esa necesidad es un comezón emocional que hay que rascar, no un problema analítico que resolver: la ilusión de control convence más que la realidad de la incertidumbre. Parte del asunto es confundir los campos de precisión con los de incertidumbre. La sonda New Horizons pasó por Plutón tras un viaje de nueve años y medio y tres mil millones de millas, y llegó con un minuto de diferencia sobre lo previsto al lanzamiento: una precisión del 99,99998 por ciento. Pero la astrofísica no depende de los humores humanos y las finanzas sí. Aun así queremos que invertir se parezca a viajar a Plutón, porque la idea de un ingeniero que controla el resultado casi por completo es hermosa y consuela.
+
+> He tenido varias ocasiones de preguntar a fundadores y participantes de empresas innovadoras lo siguiente: ¿en qué medida el resultado de su esfuerzo dependerá de lo que ustedes hagan en su empresa? Es evidentemente una pregunta fácil; la respuesta llega rápido y nunca ha sido menor al 80 por ciento. Incluso cuando no están seguros de tener éxito, estas personas audaces creen que su destino está casi por completo en sus manos. Seguramente se equivocan: el resultado de una empresa nueva depende tanto de lo que logren sus competidores y de los cambios del mercado como de sus propios esfuerzos. Sin embargo, los emprendedores se concentran en lo que mejor conocen, sus planes y sus acciones y las amenazas y oportunidades más inmediatas, como la disponibilidad de financiamiento. Saben menos de sus competidores y por eso les resulta natural imaginar un futuro en el que la competencia juega un papel pequeño.
+> [Párrafo 106](#original-psicologia-cap18-p106)
+
+El párrafo es de Kahneman y describe un sesgo que él llamaba de control: uno planea con lo que quiere hacer y puede hacer, y olvida los planes y las habilidades de los demás. En los negocios, esa confianza es combustible; en las cuentas propias, es una factura que llega después.
+
+Todos hacemos algo de eso, y como la niña, ni nos molesta. No andamos por el mundo a ciegas ni confundidos: tenemos que pensar que el mundo en que operamos tiene sentido con lo que sabemos, porque levantarse de la cama sería muy difícil si uno sintiera lo contrario. Pero el extraterrestre que da vueltas sobre la Tierra, seguro de entender lo que pasa por lo que ve y equivocado del todo porque no puede conocer las historias que van por dentro de cada cabeza, es todos nosotros. El capítulo que sigue junta todas las piezas en un solo cuadro.
+
+---
+
 ## Los Originales
 
 Esta sección reúne, en el idioma del libro y por orden de aparición, los párrafos que arriba van en castellano. El número de cada uno lleva de vuelta a su lugar.
@@ -1379,6 +1457,38 @@ Esta sección reúne, en el idioma del libro y por orden de aparición, los pár
 
 > [Párrafo 100](#lugar-psicologia-cap17-p100)
 > In 2004 The New York Times interviewed Stephen Hawking, the scientist whose incurable motor-neuron disease left him paralyzed and unable to talk at age 21.
+
+### Capítulo 18: Cuando creerás cualquier cosa
+
+> [Párrafo 3](#lugar-psicologia-cap18-p3)
+> On New Year’s Eve 2007 he hovers over Times Square. He sees tens of thousands of happy partygoers surrounded by bright lights, monstrous billboards, fireworks, and TV cameras.
+
+> [Párrafo 11](#lugar-psicologia-cap18-p11)
+> He notices that technology has improved. Everyone in 2009 carries smartphones that didn’t exist in 2007. Computers are now faster. Medicine is better. Cars get better gas mileage. Solar and fracking technology has advanced. Social media has grown exponentially.
+
+> [Párrafo 45](#lugar-psicologia-cap18-p45)
+> Ali Hajaji’s son was sick. Elders in his Yemeni village proposed a folk remedy: shove the tip of a burning stick through his son’s chest to drain the sickness from his body.
+
+> [Párrafo 47](#lugar-psicologia-cap18-p47)
+> Medicine predates useful medicine by thousands of years. Before the scientific method and the discovery of germs there was blood-letting, starvation therapy, cutting holes in your body to let the evils out, and other treatments that did nothing but hasten your demise.
+
+> [Párrafo 58](#lugar-psicologia-cap18-p58)
+> Consider that 85% of active mutual funds underperformed their benchmark over the 10 years ending 2018.⁶⁵ That figure has been fairly stable for generations. You would think an industry with such poor performance would be a niche service and have a hard time staying in business. But there’s almost five trillion dollars invested in these funds.⁶⁶ Give someone the chance of investing alongside “the next Warren Buffett” and they’ll believe with such faith that millions of people will put their life savings behind it.
+
+> [Párrafo 59](#lugar-psicologia-cap18-p59)
+> Or take Bernie Madoff. In hindsight his Ponzi scheme should have been obvious. He reported returns that never varied, they were audited by a relatively unknown accounting firm, and he refused to release much information on how the returns were achieved. Yet Madoff raised billions of dollars from some of the most sophisticated investors in the world. He told a good story, and people wanted to believe it.
+
+> [Párrafo 76](#lugar-psicologia-cap18-p76)
+> Everything she comes across fits into one of a few dozen mental models she’s learned. When I go to work she doesn’t stop in confusion, wondering what salary and bills are. She has a crystal clear explanation of the situation: Dad isn’t playing with me, and I wanted him to play with me, so I’m sad.
+
+> [Párrafo 84](#lugar-psicologia-cap18-p84)
+> The sheer quantity of evidence is so overwhelming that selection is inevitable. Where there is selection there is art. Those who read history tend to look for what proves them right and confirms their personal opinions.
+
+> [Párrafo 93](#lugar-psicologia-cap18-p93)
+> Think about market forecasts. We’re very, very bad at them. I once calculated that if you just assume that the market goes up every year by its historic average, your accuracy is better than if you follow the average annual forecasts of the top 20 market strategists from large Wall Street banks. Our ability to predict recessions isn’t much better. And since big events come out of nowhere, forecasts may do more harm than good, giving the illusion of predictability in a world where unforeseen events control most outcomes. Carl Richards writes: “Risk is what’s left over when you think you’ve thought of everything.”
+
+> [Párrafo 106](#lugar-psicologia-cap18-p106)
+> I have had several occasions to ask founders and participants in innovative start-ups a question: To what extent will the outcome of your effort depend on what you do in your firm? This is evidently an easy question; the answer comes quickly and it has never been less than 80%. Even when they are not sure they will succeed, these bold people think their fate is almost entirely in their own hands. They are surely wrong: the outcome of a start-up depends as much on the achievements of its competitors and on changes in the market as on its own efforts. However, entrepreneurs naturally focus on what they know best—their plans and actions and the most immediate threats and opportunities, such as the availability of funding. They know less about their competitors and therefore find it natural to imagine a future in which the competition plays little part.
 
 © 2026 Osmancito
 
