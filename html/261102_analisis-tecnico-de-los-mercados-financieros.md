@@ -747,6 +747,77 @@ Queda un último uso de esas cifras, y es el más práctico: Investors Intellige
 
 ---
 
+## Los gráficos de puntos y figuras
+
+[![Un muro de piedra seca en un campo de Provenza, visto de cerca y en diagonal: las piedras se apilan en columnas que alternan bloques claros y bloques oscuros, y una columna clara sobresale una piedra por encima de la anterior; al fondo, un olivo y una ladera ocre bajo una luz dura de mediodía. Al estilo de Paul Cézanne: postimpresionismo, pinceladas constructivas, volúmenes geométricos, paleta terrosa. Sin fotorrealismo. Etiqueta discreta en esquina inferior derecha: El muro de las equis · Paul Cézanne · Osmancito.](../img/261102_analisis-tecnico-de-los-mercados-financieros_los-graficos-de-puntos-y-figuras.jpg)](../img/261102_analisis-tecnico-de-los-mercados-financieros_los-graficos-de-puntos-y-figuras.jpg)
+
+Todo lo que se ha visto hasta aquí medía dos cosas a la vez: precio y tiempo. El gráfico de puntos y figuras tira el tiempo por la borda y dibuja solo el precio, y por eso es anterior a todos los demás: los operadores lo usaban antes de que existiera el análisis técnico como oficio.
+
+> La primera técnica de gráficos que usaron los operadores del mercado de acciones antes del cambio de siglo fue el gráfico de puntos y figuras. El nombre «puntos y figuras» se atribuye a Victor deVilliers, en su clásico de 1933 El método de puntos y figuras para anticipar los movimientos del precio de las acciones. La técnica tuvo varios nombres con los años. En las décadas de 1880 y 1890 se la conocía como «el método del libro». Ese fue el nombre que le dio Charles Dow en un editorial del Wall Street Journal del 20 de julio de 1901.
+> [Párrafo 1](#original-murphy-cap11-p1)
+
+Que Dow lo bautizara en 1901 dice mucho: el método ya llevaba quince años en uso cuando la teoría de Dow empezaba a formularse. Es la técnica más vieja del libro, y la única que no necesita un eje de tiempo.
+
+Dow lo llamó «el método del libro»; después fue «figuras» y desde 1933, «puntos y figuras». En el gráfico solo se anota lo que cambia: si el precio no se mueve, la hoja queda intacta. Las columnas alternan equis de subida y oes de bajada, y una columna que supera en una casilla a la anterior es una ruptura, mucho más precisa que la del gráfico de barras. Y el gráfico es flexible: cambiando el tamaño de la casilla y el número de casillas para revertir, el mismo mercado se ve nervioso o tranquilo.
+
+> Ya dijimos que el gráfico intradía fue el tipo original que usaban los técnicos de puntos y figuras. La técnica se usó primero para seguir el movimiento del mercado de acciones. La intención era capturar y registrar en el papel cada movimiento de un punto de las acciones en estudio. Se pensaba que así se podían detectar mejor la acumulación (compra) y la distribución (venta). Solo se empleaban números enteros. A cada casilla se le daba un valor de un punto y cada movimiento de un punto en cualquier dirección quedaba registrado. Las fracciones se ignoraban en buena medida. Cuando la técnica se adoptó después para los mercados de materias primas, hubo que ajustar el valor de la casilla a cada mercado. Construyamos un gráfico intradía con datos de precio reales.
+> [Párrafo 10](#original-murphy-cap11-p10)
+
+La casilla es la unidad de medida del gráfico, y no es la misma para todos: un punto en una acción, y en cada materia prima el valor que corresponda a su escala. Cambiar la casilla es cambiar la lente, no el método.
+
+El gráfico intradía original se armaba a mano, casilla por casilla, con cada punto de movimiento. Con los datos reales de precio del ejemplo, el ejercicio se escala a cinco puntos por casilla.
+
+> Siga sin problema por el resto del gráfico para afinar su comprensión del proceso de trazado. Note que este gráfico tiene varias columnas donde aparecen a la vez equis y oes. Esa situación solo se da en el gráfico de reversión de 1 punto y la causa es la necesidad de llenar al menos 2 casillas en cada columna. Algún purista discutirá que se mezclen equis y oes. La experiencia muestra, sin embargo, que esta forma de dibujar los precios hace mucho más fácil seguir el orden de las operaciones.
+> [Párrafo 12](#original-murphy-cap11-p12)
+
+La mezcla de equis y oes en una misma columna parece un error de dibujo y es una concesión práctica: con reversión de un punto no hay otra forma de dejar constancia de cada operación. Murphy se queda con la práctica.
+
+De la reversión de 1 casilla salen la de 3 y la de 5: la primera para el corto plazo, la de 3 para la tendencia intermedia y la de 5 para el largo, y siempre se construyen desde la de 1, nunca al revés. Y aparece la ventaja que los gráficos de barras no tienen: el conteo horizontal, que mide el ancho de una congestión para proyectar el objetivo del movimiento. Se cuentan columnas: veinte columnas son veinte casillas de objetivo, y la línea desde la que se cuenta es la que tiene menos huecos vacíos, la más llena de equis y oes. En el conteo se incluyen todas las columnas, también las vacías.
+
+> Como se ve, no son muy distintas de las que ya tratamos con los gráficos de barras. La mayoría de las figuras son variantes de los techos y suelos dobles y triples, la cabeza y hombros, las uves y las uves invertidas y los platillos. El término «fulcro» aparece bastante en la literatura de puntos y figuras. En esencia, el fulcro es un área de congestión bien definida, que ocurre después de un avance o un descenso significativo y que forma una base de acumulación o un techo de distribución. En una base, por ejemplo, el fondo del área se somete a pruebas repetidas, interrumpidas por intentos de rebote. Muy a menudo el fulcro toma la apariencia de un suelo doble o triple. La figura de base se completa cuando se produce una ruptura (catapulta) por encima del área de congestión.
+> [Párrafo 19](#original-murphy-cap11-p19)
+
+El fulcro es el nombre que le da esta escuela a lo que en los gráficos de barras es una congestión: el lugar donde se peleó la batalla, contado por el ancho que ocupó la pelea. De ese ancho sale el objetivo.
+
+En los gráficos intradía las líneas de tendencia se trazan como siempre, bajo los mínimos o sobre los máximos. En los de tres puntos, en cambio, se trazan a 45 grados y no tienen por qué unir techos ni suelos. Antes de verlo, la historia: A. W. Cohen escribió el manual en 1947 y el nombre del libro cambió al del servicio Chartcraft cuando este arrancó en 1948.
+
+> El método original de reversión de 1 casilla exigía precios intradía. La reversión de 3 casillas era una condensación de la de 1 y estaba pensada para el análisis de la tendencia intermedia. Cohen razonó que ocurrían tan pocas reversiones de 3 casillas en las acciones durante el día que no hacía falta usar precios intradía para construir el gráfico de 3 casillas. De ahí la decisión de usar solo los precios máximo y mínimo, que estaban disponibles en casi todos los diarios financieros. Esta técnica modificada, que es la base del servicio Chartcraft, simplificó enormemente el gráfico de puntos y figuras y lo hizo accesible al operador medio.
+> [Párrafo 22](#original-murphy-cap11-p22)
+
+La simplificación de Cohen es lo que salvó al método: si alcanza con el máximo y el mínimo del diario, cualquiera puede llevar el gráfico a mano. Sin eso habría quedado como una curiosidad de especialistas con cinta de telégrafo.
+
+La construcción es mecánica: se asigna un valor a cada casilla y se mira solo el máximo mientras la columna es de equis; cuando el máximo ya no llena la casilla siguiente, se mira el mínimo para ver si hay reversión de tres casillas, y entonces se baja una casilla y se abre columna de oes a la derecha. De ahí salen dieciséis figuras, ocho de compra y ocho de venta, que van de la más simple a la más fuerte.
+
+> La ruptura al alza por encima de un triángulo alcista (B-6) combina dos señales. Primero tiene que estar presente una señal de compra simple. Después hay que superar la línea de tendencia superior. (Veremos cómo trazar líneas de tendencia en estos gráficos en la sección siguiente.) La señal B-7, ruptura al alza por encima de una línea de resistencia alcista, se explica sola. De nuevo tienen que darse dos cosas: ya se dio una señal de compra, y hay que superar por completo la línea superior del canal. La última figura, la ruptura al alza por encima de una línea de resistencia bajista (B-8), también exige dos elementos: una señal de compra simple combinada con la superación de la línea de tendencia descendente. Por supuesto, todo lo dicho sobre las figuras B-1 a B-8 vale igual para las S-1 a S-8, salvo que en estas últimas los precios van hacia abajo en lugar de hacia arriba.
+> [Párrafo 29](#original-murphy-cap11-p29)
+
+Las figuras complejas se construyen por suma: una señal simple más una línea de tendencia superada. Y cuanto más ancha la base, más columnas penetradas y más fuerte la señal, que es la misma lógica del conteo horizontal.
+
+Las líneas de 45 grados son el sustituto de las tendencias en este gráfico: la de soporte alcista baja desde el fondo de la columna más baja de oes, y mientras el precio quede por encima, la tendencia es alcista; la de resistencia bajista sale del techo de la columna más alta de equis, y mientras el precio quede por debajo, la tendencia es bajista.
+
+> A veces hay que ajustar esas líneas. Por ejemplo, a veces una corrección dentro de una tendencia alcista rompe por debajo de la línea de soporte ascendente y después la tendencia se reanuda. En esos casos hay que trazar una nueva línea de soporte a 45 grados desde el fondo de ese mínimo de reacción. A veces la tendencia es tan fuerte que la línea alcista original queda demasiado lejos del precio, y entonces conviene trazar una línea más ajustada, buscando la de «mejor ajuste».
+> [Párrafo 32](#original-murphy-cap11-p32)
+
+La línea de 45 grados envejece: cuanto más dura la tendencia, más lejos queda del precio y menos protege. Redibujarla más cerca no es trampa, es mantenimiento del instrumento.
+
+Con tres puntos de reversión hay dos formas de medir objetivos: la horizontal, que multiplica las columnas del área por el valor de la reversión, y la vertical, que mide la primera columna del tramo nuevo y la triplica. Y para operar, la señal vale desde la primera vez, pero las repeticiones sirven para añadir posiciones y el stop se sube bajo la última columna de oes, salvo en los tramos sin corrección, los «postes», donde se pone a tres casillas.
+
+> En su libro de 1995, El gráfico de puntos y figuras (John Wiley & Sons), Thomas J. Dorsey defiende el método Chartcraft de 3 puntos de reversión para las acciones. También trata la aplicación de puntos y figuras al comercio de materias primas y opciones. Además de explicar cómo construir y leer los gráficos, Dorsey muestra cómo aplicar la técnica al análisis de fuerza relativa, al análisis sectorial y a la construcción de un índice de porcentaje alcista de la Bolsa de Nueva York. Muestra cómo se pueden construir gráficos de puntos y figuras para la línea de avances y descensos del NYSE, el índice de máximos y mínimos del NYSE y el porcentaje de acciones por encima de sus promedios de 10 y 30 semanas. Dorsey atribuye a Michael Burke, editor de Chartcraft (Chartcraft, Inc., Investors Intelligence, 30 Church Street, New Rochelle, N.Y. 10801), el desarrollo de estos indicadores innovadores, que están disponibles en ese servicio de gráficos.
+> [Párrafo 40](#original-murphy-cap11-p40)
+
+Dorsey lleva el método al terreno de la amplitud: si se puede dibujar un gráfico de puntos y figuras de un precio, también se puede dibujar de un índice de acciones alcistas. Es la misma técnica aplicada a un recuento en lugar de a un precio.
+
+La computadora quitó el trabajo de dibujar, y con eso llegaron variantes como la de Ken Tower: casillas porcentuales según la volatilidad de cada acción y promedios móviles de 10 y 20 columnas trazados sobre el propio gráfico de puntos y figuras, con puntos para el rápido y rayas para el lento.
+
+> Kenneth Tower (CMT), analista técnico de UST Securities Corporation (5 Vaughn Drive, CN5209, Princeton, N.J. 08543), usa un método logarítmico de puntos y figuras. Un proceso de selección que mide la volatilidad de una acción en los últimos 3 años determina el tamaño de casilla porcentual adecuado para cada acción. Las figuras 11.19 y 11.20 muestran ejemplos de los gráficos logarítmicos de Tower aplicados a America Online e Intel. El tamaño de casilla de AOL en la figura 11.19 es de 3,6 %. Una reversión de 1 casilla exigiría, entonces, un retroceso del 3,6 %. Como se trata de un gráfico de reversión de 2 casillas, los precios tendrían que retroceder un 7,2 % para iniciar una columna nueva. Cada casilla del gráfico de Intel de la figura 11.20 vale un 3,2 %.
+> [Párrafo 42](#original-murphy-cap11-p42)
+
+La casilla porcentual resuelve un problema viejo: un punto en una acción de 10 dólares es mucho, y en una de 500 es nada. Midiendo en porcentaje, cada casilla pesa lo mismo en cualquier precio, y las acciones se pueden comparar.
+
+Con eso el capítulo cierra y anuncia el siguiente: el gráfico de velas japonesas, que es más viejo todavía y que llegó a Occidente hace apenas unas décadas. Antes de pasar, la cuenta queda así: el gráfico que ignora el tiempo mide mejor las rupturas, y el precio de esa precisión es que hay que elegir la casilla y la reversión a mano.
+
+---
+
 ## Los Originales
 
 Esta sección reúne, en el idioma del libro y por orden de aparición, los párrafos que arriba van en castellano. El número de cada uno lleva de vuelta a su lugar.
@@ -1057,6 +1128,35 @@ Esta sección reúne, en el idioma del libro y por orden de aparición, los pár
 
 > [Párrafo 72](#lugar-murphy-cap10-p72)
 > Investors Intelligence (30 Church Street, New Rochelle, NY 10801) takes a weekly poll of investment advisors and produces three numbers—the percent of investment advisors that are bullish, those that are bearish, and those that are expecting a market correction. Bullish readings over 55% warn of too much optimism and are potentially negative for the market. Bullish readings below 35% reflect too much pessimism and are considered positive for the market. The correction figure represents advisers who are bullish but expecting short term weakness.
+
+### Los gráficos de puntos y figuras
+
+> [Párrafo 1](#lugar-murphy-cap11-p1)
+> The first charting technique used by stock market traders before the turn of the century was point and figure charting. The actual name “point and figure” has been attributed to Victor deVilliers in his 1933 classic, The Point and Figure Method of Anticipating Stock Price Movements. The technique has had various names over the years. In the 1880s and 1890s, it was known as the “book method.” This was the name Charles Dow gave it in a July 20, 1901 editorial of The Wall Street Journal.
+
+> [Párrafo 10](#lugar-murphy-cap11-p10)
+> We’ve already stated that the intraday chart was the original type used by point and figure chartists. The technique was originally used to track stock market movement. The intent was to capture and record on paper each one point move of the stocks under consideration. It was felt that accumulation (buying) and distribution (selling) could be better detected in this manner. Only whole numbers were employed. Each box was given a value of one point and each one point move in either direction was recorded. Fractions were largely ignored. When the technique was later adopted to commodity markets, the value of the box had to be adjusted to fit each different commodity market. Let’s construct an intraday chart using some actual price data.
+
+> [Párrafo 12](#lugar-murphy-cap11-p12)
+> Feel free to continue through the remainder of the chart to sharpen your understanding of the plotting process. Notice that this chart has several columns where both x’s and o’s are present. This situation will only develop on the 1 point reversal chart and is caused by the necessity of having at least 2 boxes filled in each column. Some purists might argue with combining the x’s and o’s. Experience will show, however, that this method of plotting prices makes it much easier to follow the order of the transactions.
+
+> [Párrafo 19](#lugar-murphy-cap11-p19)
+> As you can see, they’re not much different from ones already discussed on bar charting. Most of the patterns are variations on the double and triple tops and bottoms, head and shoulders, V’s and inverted V’s, and saucers. The term “fulcrum” shows up quite a bit in the point and figure literature. Essentially, the fulcrum is a well defined congestion area, occurring after a significant advance or decline, that forms an accumulation base or a distribution top. In a base, for example, the bottom of the area is subjected to repeated tests, interrupted by intermittent rally attempts. Very often, the fulcrum takes on the appearance of a double or triple bottom. The basing pattern is completed when a breakout (catapult) occurs over the top of the congestion area.
+
+> [Párrafo 22](#lugar-murphy-cap11-p22)
+> The original 1 box reversal method of plotting markets required intraday prices. The 3 box reversal was a condensation of the 1 box and was meant for intermediate trend analysis. Cohen reasoned that because so few 3 box reversals occurred in stocks during the day that it was not necessary to use intraday prices to construct the 3 box reversal chart. Hence the decision to use only the high and low prices, which were readily available in most financial newspapers. This modified technique, which is the basis of the Chartcraft service, greatly simplified point and figure charting and made it accessible to the average trader.
+
+> [Párrafo 29](#lugar-murphy-cap11-p29)
+> The upside breakout above a bullish triangle (B-6) combines two signals. First, a simple buy signal must be present. Then the upper trendline must be cleared. (We’ll cover the drawing of trendlines on these charts in the next section). Signal B-7, upside breakout above a bullish resistance line, is self-explanatory. Again, two things must be present. A buy signal must have already been given; and the upper channel line must be completely cleared. The final pattern, the upside breakout above a bearish resistance line (B-8), also requires two elements. A simple buy signal must be combined with a clearing of the down trendline. Of course, everything we’ve said regarding patterns B-1 through B-8 applies equally to patterns S-1 through S-8 except that, in the latter case, prices are headed down instead of up.
+
+> [Párrafo 32](#lugar-murphy-cap11-p32)
+> At times, those lines may have to be adjusted. For example, sometimes a correction in an uptrend breaks below the rising support line after which the uptrend resumes. In such cases, a new support line must be drawn at a 45 degree angle from the bottom of that reaction low. Sometimes a trend is so strong that the original up trendline is simply too far away from the price action. In that case, a tighter trendline should be drawn in an attempt to arrive at a “best fitting” support line.
+
+> [Párrafo 40](#lugar-murphy-cap11-p40)
+> In his 1995 book, Point & Figure Charting (John Wiley & Sons), Thomas J. Dorsey espouses the Chartcraft method of 3 point reversal charting of stocks. He also discusses point and figure application to commodity and options trading. In addition to explaining how to construct and read the charts, Dorsey also shows how the P&F technique can be applied to relative strength analysis, sector analysis, and in the construction of an NYSE Bullish Percent Index. He shows how p&f charts can be constructed for the NYSE advance decline line, the NYSE High-Low Index, and the percentage of stocks over their 10 and 30 week averages. Dorsey credits Michael Burke, the publisher of Chartcraft, (Chartcraft, Inc., Investors Intelligence, 30 Church Street, New Rochelle, N.Y. 10801) with the actual development of these innovative p&f indicators which are available in that chart service.
+
+> [Párrafo 42](#lugar-murphy-cap11-p42)
+> Kenneth Tower (CMT), technical analyst for UST Securities Corporation, (5 Vaughn Drive, CN5209, Princeton, N.J. 08543) uses a logarithmic method of point and figure charting. A screening process that measures the volatility of a stock over the last 3 years determines the right percentage box size for each stock. Figures 11.19 and 11.20 show examples of Tower’s logarithmic p&f charts applied to America Online and Intel. The box size for AOL in Figure 11.19 is 3.6%. A 1 box reversal, therefore, would require a retracement of 3.6%. Since that happens to be a 2 box reversal chart, prices would have to retrace 7.2% to start a new column. Each box size for the Intel chart shown in Figure 11.20 is worth 3.2%.
 
 © 2026 Osmancito
 
