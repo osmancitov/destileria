@@ -405,6 +405,70 @@ Quedan las cinco figuras de cambio repasadas: cabeza y hombros, triple, doble, p
 
 ---
 
+## Figuras de continuación
+
+[![Un arroyo de montaña visto desde lo alto de una piedra: el agua baja por un cauce de roca y, en un tramo, se remansa en una poza quieta y estrecha entre dos paredes que se acercan, para volver a salir con fuerza por el desfiladero y seguir bajando en la misma dirección. La luz es la de media mañana, con el sol entrando por la garganta y el agua en sombra, verde oscura en la poza y blanca en el rebote de la salida; alrededor, helechos y piedra mojada. Al estilo de Charles-François Daubigny: Escuela de Barbizon, paisajes fluviales, naturalismo suave, paleta terrosa, atmósfera serena. Sin fotorrealismo. Etiqueta discreta en esquina inferior derecha: La poza del arroyo · Charles-François Daubigny · Osmancito.](../img/261102_analisis-tecnico-de-los-mercados-financieros_figuras-de-continuacion.jpg)](../img/261102_analisis-tecnico-de-los-mercados-financieros_figuras-de-continuacion.jpg)
+
+El capítulo anterior trataba las figuras que dan la vuelta a la tendencia. Este trata las que la interrumpen un rato y la dejan seguir: la pausa lateral no es el final, es un alto en el camino, y el movimiento siguiente va en la misma dirección que el anterior. Se distinguen además por el tiempo: las de cambio tardan mucho más en formarse y anuncian giros principales; las de continuación son más cortas y se clasifican como intermedias o de corto plazo.
+
+> Observe el uso constante del término «por lo general». El tratamiento de todas las figuras del gráfico tiene que ver, necesariamente, con tendencias generales y no con reglas rígidas: siempre hay excepciones. Hasta la agrupación de las figuras en categorías se vuelve a veces tenue. Los triángulos suelen ser figuras de continuación, pero a veces actúan como figuras de cambio. Aunque se consideran figuras intermedias, en ocasiones aparecen en gráficos de largo plazo y toman importancia de tendencia principal. Una variante del triángulo, la invertida, suele señalar un techo principal del mercado. Hasta la cabeza y hombros, la más conocida de las figuras de cambio, se ve a veces como figura de consolidación.
+> [Párrafo 3](#original-murphy-cap6-p3)
+
+El aviso de Murphy vale para todo el libro: las figuras son tendencias, no leyes. Quien las usa como receta termina forzando la lectura del gráfico para que diga lo que quiere oír.
+
+La primera figura es el triángulo, y hay tres clases: simétrico, ascendente y descendente. El simétrico se dibuja con dos líneas que se acercan, una que baja y otra que sube, y por eso también se llama bobina; el ascendente tiene la línea de abajo subiendo y la de arriba plana, y el descendente al revés. El triángulo simétrico suele continuar la tendencia previa, y para dibujarlo hacen falta cuatro puntos de giro, dos por línea, aunque muchos tienen seis. Tiene además reloj: el precio debería romper entre dos tercios y tres cuartos del ancho del triángulo, medido desde la base hasta el vértice, y si se queda más allá pierde fuerza y suele salir por el vértice sin señal. Con eso la figura da precio y tiempo a la vez: un triángulo de veinte semanas debería romper entre la semana trece y la quince.
+
+> La señal real de tendencia la da el cierre que penetra una de las líneas. A veces, después de la ruptura, el precio vuelve a la línea penetrada: en una tendencia al alza, esa línea se ha vuelto soporte; en una a la baja, la línea de abajo se vuelve resistencia una vez rota. El vértice también hace de soporte o de resistencia importante después de la ruptura. A la ruptura se le pueden aplicar los criterios de penetración de los dos capítulos anteriores; el mínimo es un cierre fuera de la línea y no una simple penetración dentro de la jornada.
+> [Párrafo 14](#original-murphy-cap6-p14)
+
+El vértice sigue actuando como nivel después de que la figura se resolvió: es una de esas zonas que el mercado recuerda aunque ya no haya triángulo dibujado. Por eso conviene dejar la figura en el gráfico, no borrarla.
+
+El volumen dentro del triángulo baja a medida que las oscilaciones se estrechan, como en toda consolidación, y sube al romper; en el retorno vuelve a bajar y sube otra vez cuando la tendencia arranca. Pesa más al alza que a la baja, y durante la formación conviene mirar dónde está el volumen alto: en una tendencia al alza debe ser algo más alto en las subidas que en las caídas. Para medir, el triángulo simétrico tiene dos métodos: la altura de la base proyectada desde la ruptura, o una línea paralela a la de abajo trazada desde el vértice superior, que hace de objetivo y a veces se toca justo cuando las dos líneas se encuentran.
+
+> Los triángulos tienen técnicas de medición. En el caso del triángulo simétrico se usan un par de ellas. La más simple consiste en medir la altura de la línea vertical en la parte más ancha del triángulo, la base, y llevar esa distancia desde el punto de ruptura. La figura 6.2 muestra la distancia proyectada desde la ruptura, que es la técnica que prefiero.
+> [Párrafo 18](#original-murphy-cap6-p18)
+
+Las dos técnicas suelen dar objetivos parecidos; la de la base es la que Murphy usa en todo el libro, porque sirve igual para casi todas las figuras y no obliga a dibujar líneas nuevas.
+
+El ascendente y el descendente se diferencian del simétrico en algo importante: anuncian dirección siempre, estén donde estén. El ascendente es alcista, porque el comprador es más agresivo y empuja el techo plano hasta romperlo; el descendente es bajista, porque el vendedor empuja el suelo plano hacia abajo. Los dos se llaman triángulos rectángulos por la línea horizontal, y los dos pueden aparecer al final de una tendencia contraria: un ascendente al final de una bajada anuncia suelo, y un descendente en un techo anuncia giro.
+
+> La pauta de volumen de los triángulos ascendente y descendente es muy parecida: el volumen baja a medida que la figura se resuelve y sube en la ruptura. Como en el triángulo simétrico, durante la formación el analista puede detectar cambios sutiles en el volumen que coinciden con los vaivenes del precio. En la figura ascendente, el volumen tiende a ser algo más alto en las subidas y más bajo en las caídas; en la descendente, debe ser más alto en las bajadas y más bajo en los rebotes.
+> [Párrafo 28](#original-murphy-cap6-p28)
+
+La lectura del volumen dentro de la figura es la que decide el lado: el triángulo simétrico no dice nada por sí solo, pero el volumen sí insinúa quién manda. Es la misma idea del capítulo 1: el precio dice qué pasa y el volumen dice con cuánta convicción.
+
+El triángulo dura entre uno y tres meses; si dura menos, probablemente es un banderín. Y hay una variante rara, el triángulo invertido o formación de ampliación, que se abre en vez de cerrarse y dibuja un megáfono: en él el volumen crece con las oscilaciones, y eso retrata a un mercado fuera de control, muy emocional y con mucho público, por lo que suele aparecer al final de un mercado alcista y es bajista.
+
+> La bandera y el banderín representan pausas breves en un movimiento dinámico del mercado. De hecho, uno de los requisitos de los dos es que los preceda un movimiento rápido y casi en línea recta. Representan situaciones en las que un avance o una caída empinados se adelantaron a sí mismos y el mercado se detiene un momento a «tomar aire» antes de salir otra vez en la misma dirección.
+> [Párrafo 33](#original-murphy-cap6-p33)
+
+El palo de la bandera es ese tramo casi vertical que viene antes; la tela es la pausa. Cuanto más recto el palo, más fiable la figura, porque el mercado llegó ahí con impulso y no con dudas.
+
+Las dos son de las figuras de continuación más fiables y casi nunca giran la tendencia. La bandera es un paralelogramo de dos líneas paralelas inclinadas contra la tendencia; el banderín es un triángulo pequeño y casi horizontal, y en los dos el volumen se seca mientras se forman. Duran de una a tres semanas, menos en las bajadas, y se completan al romper la línea de arriba en una subida o la de abajo en una caída, con más volumen. Se dice que «izan a media asta»: la pausa cae hacia la mitad del movimiento, y lo que viene después suele repetir el palo, medido desde el punto donde se dio la señal original de tendencia.
+
+> Las cuñas aparecen casi siempre dentro de la tendencia existente y suelen constituir figuras de continuación. La cuña puede aparecer en techos o en suelos y señalar un cambio de tendencia, pero ese caso es mucho menos común. Cerca del final de una tendencia al alza, el analista puede observar una cuña ascendente bien definida. Como una cuña de continuación en una tendencia al alza debe inclinarse hacia abajo, contra la tendencia dominante, la cuña ascendente le avisa de que la figura es bajista y no alcista. En los suelos, una cuña descendente sería la pista de un posible final de la tendencia bajista.
+> [Párrafo 43](#original-murphy-cap6-p43)
+
+La cuña se parece al triángulo en la forma y se distingue por la inclinación: las dos líneas van en el mismo sentido, y ese sesgo es lo que la vuelve una señal. La regla que la resume: cuña que sube, bajista; cuña que baja, alcista.
+
+El rectángulo, que en la teoría de Dow se llamaba línea, es la pausa más simple: el precio va y viene entre dos paralelas horizontales. Suele resolverse en la dirección de la tendencia previa, y su pista está en el volumen: si las subidas traen más volumen que las caídas, sigue la tendencia; si el volumen alto está en las bajadas, hay aviso de giro. Dura de uno a tres meses, y su medida es la altura del rango proyectada desde la ruptura.
+
+> Algunos analistas operan los vaivenes dentro de esa figura: compran en las caídas cerca del fondo y venden en las subidas cerca del techo del rango. Esa técnica permite al operador de corto plazo aprovechar los límites de precio bien definidos y ganar en un mercado que, por lo demás, no tiene tendencia. Como las posiciones se abren en los extremos del rango, los riesgos son pequeños y están bien definidos. Mientras el rango se mantenga, este enfoque contra la tendencia funciona bien. Cuando llega la ruptura, el operador no solo cierra en seguida la última operación perdedora: puede invertir la posición abriendo otra en la dirección de la tendencia nueva. Los osciladores son muy útiles en mercados laterales y menos útiles una vez ocurrida la ruptura, por las razones que se verán en el capítulo 10.
+> [Párrafo 48](#original-murphy-cap6-p48)
+
+Un oscilador es un indicador que se mueve dentro de una banda, como el índice de fuerza relativa que el libro verá más adelante: mide si el mercado está cargado de compras o de ventas y sirve justo cuando no hay tendencia, que es cuando los seguidores de tendencia pierden.
+
+Otros operadores toman el rectángulo como continuación y compran cerca del borde de abajo en una subida, o venden cerca del de arriba en una bajada; otros esperan la ruptura sin opinar. Los sistemas que siguen tendencias lo pasan mal en estos tramos. Después del rectángulo, el capítulo presenta el movimiento medido, esa subida o bajada que se parte en dos tramos iguales y paralelos, y vuelve sobre la cabeza y hombros para mostrar su versión de continuación: la misma figura, pero con el valle del medio por debajo de los hombros, es decir, del revés, de modo que no se confunde con la de cambio.
+
+> El principio de confirmación es uno de los temas comunes que recorren toda la materia del análisis de mercado, y se usa junto con su contraparte, la divergencia. Presentaremos aquí los dos conceptos y explicaremos su sentido, pero volveremos a ellos una y otra vez a lo largo del libro, porque su peso es enorme. Hablamos de la confirmación en el contexto de las figuras, pero se aplica a casi todo el análisis técnico. Confirmar es comparar todas las señales e indicadores técnicos para asegurarse de que la mayoría apunta en la misma dirección y se confirman entre sí.
+> [Párrafo 56](#original-murphy-cap6-p56)
+
+Confirmar es buscar acuerdo entre señales; divergir es lo contrario, que una de ellas diga otra cosa. Murphy anuncia que los dos conceptos vuelven en cada capítulo, y así será: el volumen, los promedios y los osciladores se leen siempre contra el precio.
+
+Con esto se cierran las figuras. El capítulo deja dicho lo que falta: de los tres datos con que trabaja el analista, precio, volumen e interés abierto, casi todo lo visto hasta aquí ha sido precio. El siguiente se ocupa del volumen y del interés abierto, y de cómo entran en el análisis.
+
+---
+
 ## Los Originales
 
 Esta sección reúne, en el idioma del libro y por orden de aparición, los párrafos que arriba van en castellano. El número de cada uno lleva de vuelta a su lugar.
@@ -573,6 +637,32 @@ Esta sección reúne, en el idioma del libro y por orden de aparición, los pár
 
 > [Párrafo 57](#lugar-murphy-cap5-p57)
 > Spikes are the hardest market turns to deal with because the spike (or V pattern) happens very quickly with little or no transition period. They usually take place in a market that has gotten so overextended in one direction, that a sudden piece of adverse news causes the market to reverse direction very abruptly. A daily or weekly reversal, on very heavy volume, is sometimes the only warning they give us. That being the case, there’s not much more we can say about them except that we hope you don’t run into too many of them. Some technical indicators we discuss in later chapters will help you determine when markets have gotten dangerously over-extended. (See Figure 5.9.)
+
+### Figuras de continuación
+
+> [Párrafo 3](#lugar-murphy-cap6-p3)
+> Notice the constant use of the term “usually.” The treatment of all chart patterns deals of necessity with general tendencies as opposed to rigid rules. There are always exceptions. Even the grouping of price patterns into different categories sometimes becomes tenuous. Triangles are usually continuation patterns, but sometimes act as reversal patterns. Although triangles are usually considered intermediate patterns, they may occasionally appear on long term charts and take on major trend significance. A variation of the triangle—the inverted variety—usually signals a major market top. Even the head and shoulders pattern, the best known of the major reversal patterns, will on occasion be seen as a consolidation pattern.
+
+> [Párrafo 14](#lugar-murphy-cap6-p14)
+> The actual trend signal is given by a closing penetration of one of the trendlines. Sometimes a return move will occur back to the penetrated trendline after the breakout. In an uptrend, that line has become a support line. In a downtrend, the lower line becomes a resistance line once it’s broken. The apex also acts as an important support or resistance level after the breakout occurs. Various penetration criteria can be applied to the breakout, similar to those covered in the previous two chapters. A minimum penetration criterion would be a closing price outside the trendline and not just an intraday penetration.
+
+> [Párrafo 18](#lugar-murphy-cap6-p18)
+> Triangles have measuring techniques. In the case of the symmetrical triangle, there are a couple of techniques generally used. The simplest technique is to measure the height of the vertical line at the widest part of the triangle (the base) and measure that distance from the breakout point. Figure 6.2 shows the distance projected from the breakout point, which is the technique I prefer.
+
+> [Párrafo 28](#lugar-murphy-cap6-p28)
+> The volume pattern in both the ascending and descending triangles is very similar in that the volume diminishes as the pattern works itself out and then increases on the breakout. As in the case of the symmetrical triangle, during the formation the chartist can detect subtle shifts in the volume pattern coinciding with the swings in the price action. This means that in the ascending pattern, the volume tends to be slightly heavier on bounces and lighter on dips. In the descending formation, volume should be heavier on the downside and lighter during the bounces.
+
+> [Párrafo 33](#lugar-murphy-cap6-p33)
+> The flag and pennant represent brief pauses in a dynamic market move. In fact, one of the requirements for both the flag and the pennant is that they be preceded by a sharp and almost straight line move. They represent situations where a steep advance or decline has gotten ahead of itself, and where the market pauses briefly to “catch its breath” before running off again in the same direction.
+
+> [Párrafo 43](#lugar-murphy-cap6-p43)
+> Wedges show up most often within the existing trend and usually constitute continuation patterns. The wedge can appear at tops or bottoms and signal a trend reversal. But that type of situation is much less common. Near the end of an uptrend, the chartist may observe a clearcut rising wedge. Because a continuation wedge in an uptrend should slope downward against the prevailing trend, the rising wedge is a clue to the chartist that this is a bearish and not a bullish pattern. At bottoms, a falling wedge would be a tip-off of a possible end of a bear trend.
+
+> [Párrafo 48](#lugar-murphy-cap6-p48)
+> Some chartists trade the swings within such a pattern by buying dips near the bottom and selling rallies near the top of the range. This technique enables the short term trader to take advantage of the well defined price boundaries, and profit from an otherwise trendless market. Because the positions are being taken at the extremes of the range, the risks are relatively small and well defined. If the trading range remains intact, this countertrend trading approach works quite well. When a breakout does occur, the trader not only exits the last losing trade immediately, but can reverse the previous position by initiating a new trade in the direction of the new trend. Oscillators are especially useful in sideways trading markets, but less useful once the breakout has occurred for reasons discussed in Chapter 10.
+
+> [Párrafo 56](#lugar-murphy-cap6-p56)
+> The principle of confirmation is one of the common themes running throughout the entire subject of market analysis, and is used in conjunction with its counterpart— divergence. We’ll introduce both concepts here and explain their meaning, but we’ll return to them again and again throughout the book because their impact is so important. We’re discussing confirmation here in the context of chart patterns, but it applies to virtually every aspect of technical analysis. Confirmation refers to the comparison of all technical signals and indicators to ensure that most of those indicators are pointing in the same direction and are confirming one another.
 
 © 2026 Osmancito
 
