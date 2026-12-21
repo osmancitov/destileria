@@ -1328,6 +1328,49 @@ Queda lo que el apéndice no subraya y conviene tener presente: el contrato cont
 
 ---
 
+## Glosario
+
+[![Un estudio en penumbra con la luz entrando por una ventana alta: un hombre mayor sentado junto a una mesa, con un libro abierto sobre las rodillas y otro sobre un atril, estanterías con volúmenes de lomos gastados, un globo terráqueo y papeles sueltos; el resto de la sala se pierde en la sombra. Al estilo de Rembrandt van Rijn: Barroco holandés, claroscuro cálido, empaste grueso y luz concentrada. Sin fotorrealismo. Etiqueta discreta en esquina inferior derecha: El gabinete de lectura · Rembrandt · Osmancito.](../img/261102_analisis-tecnico-de-los-mercados-financieros_glosario.jpg)](../img/261102_analisis-tecnico-de-los-mercados-financieros_glosario.jpg)
+
+El glosario del libro tiene cincuenta y ocho entradas, en orden alfabético, y no es un apéndice decorativo: es el índice de todo lo que los capítulos explicaron. Leído de corrido no se sigue, porque salta de la A a la Z. Destilado sí: de las cincuenta y ocho entradas, la selección por cobertura eligió cinco, y las cinco son la columna del libro: la amplitud, el análisis entre mercados, el promedio móvil, el RSI y la tendencia.
+
+> Línea de avance y descenso: uno de los indicadores más usados para medir la amplitud de un avance o un descenso del mercado de acciones. Cada día (o cada semana) se compara el número de emisiones que avanzan con el de las que retroceden. Si los avances superan a los descensos, el total neto se suma al acumulado anterior. Si los descensos superan a los avances, la diferencia neta se resta del acumulado anterior. La línea de avance y descenso se compara normalmente con un promedio popular de acciones, como el promedio industrial Dow Jones. Deberían tender en la misma dirección. Cuando la línea de avance y descenso empieza a divergir del promedio de acciones, se da una indicación temprana de una posible reversión de tendencia.
+> [Párrafo 1](#original-murphy-cap24-p1)
+
+La primera entrada elegida contiene la regla del capítulo 18 en tres frases: comparar, acumular y vigilar la divergencia con el promedio. Nada más, y nada menos.
+
+El glosario salta del avance y descenso al análisis entre mercados, y el salto es solo alfabético: son las dos maneras de mirar el mercado desde fuera de un solo gráfico, una contando acciones y la otra mirando los sectores que se mueven alrededor.
+
+> Análisis entre mercados: un aspecto adicional del análisis de mercado que tiene en cuenta la acción del precio de sectores relacionados. Los cuatro sectores son divisas, materias primas, bonos y acciones. También se incluyen los mercados internacionales. Este enfoque se basa en la premisa de que todos los mercados están interrelacionados y se influyen unos a otros.
+> [Párrafo 22](#original-murphy-cap24-p22)
+
+La definición es breve y no adorna: cuatro sectores y una premisa. Todo el capítulo 17 cabe ahí, y la premisa es la que sostiene el resto: los mercados se influyen.
+
+Con el promedio móvil el glosario entra en la caja de herramientas del capítulo 9, y lo hace con la definición más limpia del libro: suaviza el precio y llega tarde, y ese retraso es lo que se paga por quitarle ruido a la serie.
+
+> Promedio móvil: un indicador que sigue la tendencia y funciona mejor en un entorno con tendencia. Los promedios móviles suavizan la acción del precio, pero operan con retraso. Un promedio móvil simple de 10 días de una acción, por ejemplo, suma los precios de cierre de los últimos 10 días y divide el total entre 10. Ese procedimiento se repite cada día. Se puede emplear cualquier número de promedios móviles, con distintas extensiones de tiempo, para generar señales de compra y de venta. Cuando se emplea un solo promedio, la señal de compra se da cuando el precio cierra por encima del promedio. Cuando se emplean dos promedios, la señal de compra se da cuando el promedio corto cruza por encima del largo. Hay tres tipos: simple, ponderado y suavizado exponencialmente.
+> [Párrafo 31](#original-murphy-cap24-p31)
+
+La entrada enumera lo que el capítulo desarrolla: un promedio, dos promedios, el cruce y los tres tipos. Es la misma herramienta que el lector ya vio en los gráficos, escrita en cuatro líneas.
+
+El RSI aparece después, y la entrada trae fecha y autor: Wilder, 1978, libro autopublicado. Los umbrales de 70 y 30 y la advertencia de la divergencia son los mismos que el capítulo de osciladores explicó con más detalle.
+
+> Índice de fuerza relativa (RSI): un oscilador popular, desarrollado por Welles Wilder, Jr. y descrito en su libro autopublicado de 1978 New Concepts in Technical Trading Systems. El RSI se representa en una escala vertical de 0 a 100. Los valores por encima de 70 se consideran sobrecomprados y los valores por debajo de 30, sobrevendidos. Cuando los precios están por encima de 70 o por debajo de 30 y divergen de la acción del precio, se da un aviso de una posible reversión de tendencia. El RSI suele emplear 9 o 14 periodos.
+> [Párrafo 41](#original-murphy-cap24-p41)
+
+Vale la pena notar lo que la entrada no dice: no promete que el RSI acierte. Dice que avisa de una posible reversión, que es el tono de todo el libro.
+
+Y al final de la selección, la entrada que sostiene todas las demás: la tendencia. La definición es de una sencillez que casi sorprende, máximos y mínimos que suben o bajan, y la clasificación en mayor, intermedia y menor que ordena el resto del vocabulario.
+
+> Tendencia: se refiere a la dirección de los precios. Máximos y mínimos ascendentes constituyen una tendencia alcista; máximos y mínimos descendentes constituyen una tendencia bajista. Un rango de operación se caracteriza por máximos y mínimos horizontales. Las tendencias se clasifican en general en mayores (más de un año), intermedias (de uno a seis meses) o menores (menos de un mes).
+> [Párrafo 50](#original-murphy-cap24-p50)
+
+Si el glosario tuviera que quedarse con una entrada, sería esta: todo lo demás, promedios, osciladores, líneas y figuras, mide o intenta medir la dirección que aquí se define.
+
+Quedan cincuenta y tres entradas sin citar, y no están de más: las figuras, los huecos, los soportes y las resistencias, los indicadores de sentimiento y las definiciones de análisis técnico y de análisis visual. El glosario, al final del libro, funciona como lo que es: el mapa de los términos que el lector ya recorrió en los capítulos, y la manera rápida de volver a cualquiera de ellos.
+
+---
+
 ## Los Originales
 
 Esta sección reúne, en el idioma del libro y por orden de aparición, los párrafos que arriba van en castellano. El número de cada uno lleva de vuelta a su lugar.
@@ -1871,6 +1914,23 @@ Esta sección reúne, en el idioma del libro y por orden de aparición, los pár
 
 > [Párrafo 17](#lugar-murphy-cap23-p17)
 > T-Bonds will be used again, because they have a uniform expiration cycle of every 3 months. Let’s say a trader wants a Continuous Contract of T-Bonds using the 2 nearest months and looking 12 weeks into the future (symbol=TRCF212). Today’s date is December 1. A graphical portrayal makes this easier to understand (see Figure D.1). The vertical axis is price and the horizontal axis is time. Today’s date is marked on the horizontal axis and the expiration dates of the two nearest contracts (December and March), are also marked. He wants to look 12 weeks into the future so a mark is made 12 weeks from today which is about February 25. The close price of the December contract was 88.25 and the close of the March contract was 87.75 These points are then put above their expiration dates at the corresponding prices. Then a linear extrapolation is made by merely drawing a line between the two points. The slope of this line will vary up and down depending upon the outlook for long term interest rates (in this T-Bond example). In this particular example the outlook is for higher rates because the March futures price is lower than the December price.
+
+### Glosario
+
+> [Párrafo 1](#lugar-murphy-cap24-p1)
+> Advance-decline line: One of the most widely used indicators to measure the breadth of a stock market advance or decline. Each day (or week) the number of advancing issues is compared to the number of declining issues. If advances outnumber declines, the net total is added to the previous cumulative total. If declines outnumber advances, the net difference is subtracted from the previous cumulative total. The advance-decline line is usually compared to a popular stock average, such as the Dow Jones Industrial Average. They should trend in the same direction. When the advance-decline line begins to diverge from the stock average, an early indication is given of a possible trend reversal.
+
+> [Párrafo 22](#lugar-murphy-cap24-p22)
+> Intermarket analysis: An additional aspect of market analysis that takes into consideration the price action of related market sectors. The four sectors are currencies, commodities, bonds, and stocks. International markets are also included. This approach is based on the premise that all markets are interrelated and impact on one another.
+
+> [Párrafo 31](#lugar-murphy-cap24-p31)
+> Moving average: A trend following indicator that works best in a trending environment. Moving averages smooth out price action but operate with a time lag. A simple 10 day moving average of a stock, for example, adds up the last 10 days’ closing prices and divides the total by 10. That procedure is repeated each day. Any number of moving averages can be employed, with different time spans, to generate buy and sell signals. When only one average is employed, a buy signal is given when the price closes above the average. When two averages are employed, a buy signal is given when the shorter average crosses above the longer average. There are three types: simple, weighted, and exponentially smoothed averages.
+
+> [Párrafo 41](#lugar-murphy-cap24-p41)
+> Relative strength index (RSI): A popular oscillator developed by Welles Wilder, Jr. and described in his self published 1978 book, New Concepts in Technical Trading Systems. RSI is plotted on a vertical scale from 0 to 100. Values above 70 are considered to be overbought and values below 30, oversold. When prices are over 70 or below 30 and diverge from price action, a warning is given of a possible trend reversal. RSI usually employs 9 or 14 time periods.
+
+> [Párrafo 50](#lugar-murphy-cap24-p50)
+> Trend: Refers to the direction of prices. Rising peaks and troughs constitute an uptrend; falling peaks and troughs constitute a downtrend. A trading range is characterized by horizontal peaks and troughs. Trends are generally classified into major (longer than a year), intermediate (one to six months), or minor (less than a month).
 
 © 2026 Osmancito
 
