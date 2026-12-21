@@ -1234,6 +1234,42 @@ El apéndice termina con las fórmulas del Índice de Demanda y con una frase qu
 
 ---
 
+## El perfil de mercado
+
+[![Una sala amplia de luz cálida: seis o siete hombres de pie y sentados alrededor de una mesa larga cubierta de paños y papeles, con cuellos blancos almidonados y trajes oscuros; uno tiene la mano levantada a media frase y otro está inclinado sobre un libro de cuentas; al fondo, un ventanal alto. Al estilo de Frans Hals: Barroco holandés, retrato de grupo, pincelada suelta y viva, gestos detenidos en el instante. Sin fotorrealismo. Etiqueta discreta en esquina inferior derecha: Los mercaderes del paño · Frans Hals · Osmancito.](../img/261102_analisis-tecnico-de-los-mercados-financieros_el-perfil-de-mercado.jpg)](../img/261102_analisis-tecnico-de-los-mercados-financieros_el-perfil-de-mercado.jpg)
+
+El apéndice B es el más conceptual de los cuatro: no añade un indicador, añade una manera de mirar el precio. El Perfil de Mercado entró en los años ochenta a un arsenal donde solo había barras y punto y figura, y lo hizo con una idea prestada de la estadística: si el precio se distribuye, se puede dibujar su distribución. El autor lo explica con un examen de estudiantes antes de hablar de mercados.
+
+> El propósito de este escrito es ilustrar qué es el Perfil de Mercado y definir sus principios básicos. Antes de los primeros años ochenta, las únicas herramientas técnicas disponibles eran el gráfico de barras y el gráfico de punto y figura. Desde entonces se introdujo el Perfil de Mercado para ampliar el arsenal de herramientas técnicas. El Perfil de Mercado es, en esencia, un enfoque estadístico del análisis de los datos de precio. Para quien no tiene formación en estadística, un ejemplo familiar puede ayudar. Piense en un grupo de estudiantes que hace un examen. Normalmente algunos sacan notas muy altas (digamos 90 o más) y otros muy bajas (60 o menos), pero la mayoría de las notas tienden a agruparse alrededor de la media (digamos 75). Con un histograma se puede representar la distribución de frecuencias de esas notas en una «imagen estadística» (figura B.1).
+> [Párrafo 1](#original-murphy-cap21-p1)
+
+El ejemplo del examen es el mejor del apéndice: notas altas, notas bajas y una montaña de notas medianas. Si eso se puede dibujar, el mercado también, y la forma de la montaña dice si compradores y vendedores están de acuerdo o en desacuerdo.
+
+De ahí sale el gráfico. El perfil es un histograma de frecuencias acostado: a cada precio de cada periodo se le pone una letra, la A para el primero, la B para el segundo, y al colapsar todo a la primera columna queda la silueta de la sesión, con el precio a la izquierda y la frecuencia a la derecha. Esa silueta, que tiende a la campana, es el mercado contando cuánto tiempo pasó en cada nivel.
+
+> Cuando uno visita el corro de materias primas en un día agitado, ve lo que mejor se describe como «caos controlado». Debajo de los gritos y los gestos de los locales y de los demás operadores hay un proceso que se puede describir. Piense en el mercado como un lugar donde participantes con distintas necesidades de precio y distintas restricciones de tiempo compiten entre sí para hacer negocio. Las emociones pueden caldearse a medida que sube la ansiedad.
+> [Párrafo 8](#original-murphy-cap21-p8)
+
+La imagen del corro es exacta y no es decorativa: el caos controlado es justo lo que el perfil ordena. Debajo de los gritos hay dos grupos con relojes distintos, los que tienen que operar hoy y los que pueden esperar.
+
+Steidlmayer era local en el CBOT y describió el mercado como lo que es: una subasta doble. El precio sube para apagar la compra y baja para apagar la venta, y ese ir y venir entre equilibrio y desequilibrio se repite en todas las escalas de tiempo. De esa mecánica sale la distinción que sostiene el apéndice: precio y valor no son lo mismo, y el que puede esperar compra barato lo que para el de hoy es caro.
+
+> Precio y valor: la distinción entre precio y valor define una oportunidad generada por el mercado. Hay dos clases de precios: 1) los que se aceptan, definidos como una zona de precio donde el mercado opera a lo largo del tiempo, y 2) los que se rechazan, definidos como una zona de precio donde el mercado pasa muy poco tiempo. Un precio rechazado se considera excesivo en el mercado, y se define como un máximo o un mínimo injusto. Para los operadores de corto plazo, precio y valor son casi sinónimos, porque normalmente operan en la zona de valor justo. Para los de largo plazo, en cambio, la idea de que el precio es igual al valor suele ser inexacta. El precio es observable y objetivo, mientras que el valor se percibe y es subjetivo, y depende de las necesidades concretas de los operadores de largo plazo. Por ejemplo, un precio en la parte alta del rango de hoy, aunque sea excesivo o injusto para hoy, es barato para el operador de largo plazo que cree que la semana que viene los precios estarán mucho más altos (es decir, que el precio de hoy está por debajo del valor que se espera para la semana que viene).
+> [Párrafo 13](#original-murphy-cap21-p13)
+
+Es la mejor idea del apéndice y sirve fuera de él: el precio es un hecho, el valor es una opinión con reloj. El mismo nivel puede ser excesivo para el que opera hoy y una ganga para el que piensa en la semana que viene.
+
+Con eso se clasifica a los grandes: si responden al precio que el mercado pregona, su actividad es reactiva; si hacen lo contrario, es iniciadora, y ahí se mide su confianza. El perfil, además, no se limita a los futuros: sirve para cualquier serie con transacciones continuas, y presenta el precio en dos dimensiones en vez de una.
+
+> El método del Perfil de Mercado se puede usar para analizar cualquier serie de datos de precio de la que se disponga actividad transaccional continua. Esto incluye acciones cotizadas y no cotizadas, notas y bonos del gobierno de Estados Unidos (precios o rendimientos), futuros y opciones de materias primas, cuando corresponda. El gráfico de perfil presenta el movimiento de los precios por unidad de tiempo en dos dimensiones: vertical (la dirección) y horizontal (la frecuencia de ocurrencia). Visto así, la acción del precio despliega una imagen del descubrimiento de precios que no está disponible en el gráfico de barras tradicional, de una sola dimensión (vertical).
+> [Párrafo 18](#original-murphy-cap21-p18)
+
+El cierre es modesto y honesto: más información por unidad de tiempo, no una promesa de adivinar. La ventaja es de lectura, como en todo el libro.
+
+Queda el resto, que el apéndice enumera en viñetas: los extremos de la sesión, la extensión del rango y el área de valor se leen como huellas de lo que hizo el operador de largo plazo, y la forma de la silueta avisa de un cambio de tendencia antes que el promedio. La herramienta es más descriptiva que predictiva, y así la presenta el autor.
+
+---
+
 ## Los Originales
 
 Esta sección reúne, en el idioma del libro y por orden de aparición, los párrafos que arriba van en castellano. El número de cada uno lleva de vuelta a su lugar.
@@ -1741,6 +1777,20 @@ Esta sección reúne, en el idioma del libro y por orden de aparición, los pár
 
 > [Párrafo 11](#lugar-murphy-cap20-p11)
 > The weekly continuation chart of gold futures (Figure A.5) is plotted with both the starc+ and starc- bands. In Feb. 1997 at point 1, gold prices slightly overshot the starc- band. Though the price action was weak, the stare bands indicated that this was not a good time to sell. By waiting, a better selling opportunity was likely to occur. Just three weeks later gold was $22 higher and at the starc+ band (point 2). Point 2 was a low risk selling opportunity. In July (point 3), gold prices dropped well below the starc-band, but instead of declining further, prices moved sideways for the next 12 weeks. Gold prices then started to move lower from November to December 1997 and touched the starc- band three times (points 4). In all instances prices did stabilize or move higher for 1-2 weeks. These bands work well in all time frames even as short as 5 to 10 minute bar charts. Starc bands can help the trader avoid chasing the market, which almost always results in a poor entry price.
+
+### El perfil de mercado
+
+> [Párrafo 1](#lugar-murphy-cap21-p1)
+> The purpose of this writing is to illustrate what Market Profile is and to define its underlying principles. Before the early 1980s, the only technical tools available were the bar chart and the point and figure chart. Since then Market Profile® 1 was introduced to expand the arsenal of technical tools. Market Profile is essentially a statistical approach to the analysis of price data. 2 For those without a statistics background, a familiar example may be helpful. Consider a group of students taking an exam. Typically, some score very high (say 90 or higher), some score very low (say 60 or lower), but most scores tend to be clustered around the average score (say 75). A histogram can be used to depict the frequency distribution of these test scores in a “statistical picture” (Figure B.1).
+
+> [Párrafo 8](#lugar-murphy-cap21-p8)
+> When you visit a commodities trading pit on a busy day, you observe what is best described as “controlled chaos.” Beneath the screaming and gesturing locals and other traders, there is a describable process. Think of the market as a place where participants with differing price needs and time constraints compete with each other to get business done. Emotions can run high as anxiety levels soar.
+
+> [Párrafo 13](#lugar-murphy-cap21-p13)
+> Price and Value: The distinction between price and value defines a market-generated opportunity. There are two kinds of prices: 1) those that are accepted—defined as a price area where the market trades over time and 2) those that are rejected—defined as a price area where the market spends very little time. A rejected price is considered excessive in the market—defined as an unfair high or unfair low. Price and value are all but synonymous for short term traders as they ordinarily trade in the fair value area. For longer term traders, however, the concept that price equals value is often inaccurate. Price is observable and objective while value is perceived and subjective, depending upon the particular needs of longer term traders. For example, a price at the top of today’s range, while excessive or unfair for today, is cheap to the longer term trader who believes that prices next week will be much higher (i.e., today’s price is below next week’s anticipated value).
+
+> [Párrafo 18](#lugar-murphy-cap21-p18)
+> The Market Profile method can be used to analyze any price data series for which continuous transaction activity is available. This includes listed and unlisted equities, U.S. government notes and bonds (prices or yields), commodity futures and options, where applicable. The profile graphic presents the movement of prices, per unit of time, in two dimensions—vertically (i.e., directionally) and horizontally (i.e., frequency of occurrence). When price action is viewed in this way, a picture of price discovery unfolds which is unavailable in the traditional one dimensional (vertical) bar chart.
 
 © 2026 Osmancito
 
