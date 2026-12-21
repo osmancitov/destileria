@@ -1270,6 +1270,35 @@ Queda el resto, que el apéndice enumera en viñetas: los extremos de la sesión
 
 ---
 
+## Los fundamentos de construir un sistema de operación
+
+[![Un taller pequeño en penumbra con la luz de una ventana a la izquierda: un relojero con delantal de cuero inclinado sobre el banco de trabajo, un movimiento de reloj abierto entre las manos, engranajes y resortes sueltos en una bandeja de latón, pinzas y limas alineadas, y un plano con ruedas dentadas clavado en la pared. Tonos ocres y un azul apagado. Al estilo de Gerrit Dou: fijnschilder holandés del siglo XVII, detalle minucioso, luz de ventana y quietud. Sin fotorrealismo. Etiqueta discreta en esquina inferior derecha: El taller del relojero · Gerrit Dou · Osmancito.](../img/261102_analisis-tecnico-de-los-mercados-financieros_los-fundamentos-de-construir-un-sistema.jpg)](../img/261102_analisis-tecnico-de-los-mercados-financieros_los-fundamentos-de-construir-un-sistema.jpg)
+
+El apéndice C es el más práctico de los cuatro y el más escaso en citas posibles: es un procedimiento. El autor empieza separando lo que es arte de lo que es ciencia y lo que es sentido común, y avisa de la trampa desde la primera línea: el objetivo no es el sistema que más gana con datos viejos, sino un concepto sólido que haya funcionado razonablemente y pueda seguir funcionando. De ahí su preferencia por lo mecánico: diez personas con las mismas reglas deben llegar al mismo resultado.
+
+> Desarrolle sus propios conceptos sobre cómo funcionan los mercados. Puede empezar mirando todos los gráficos que pueda, tratando de identificar cruces de medias móviles, configuraciones de osciladores, figuras de precio u otras piezas de evidencia objetiva que precedan a los movimientos importantes del mercado. Intente también reconocer las pistas que avisan con antelación de los movimientos que probablemente fracasen. Estudié gráfico tras gráfico tras gráfico con la esperanza de encontrar esas respuestas. Ese enfoque «visual» me ha funcionado, y lo recomiendo encarecidamente.
+> [Párrafo 4](#original-murphy-cap22-p4)
+
+La imagen del que mira gráfico tras gráfico es la menos vistosa del libro y la más cierta: el concepto no se inventa en el aire, sale de haber visto miles de casos. Después hay que escribirlo como reglas, y ahí no vale la intuición.
+
+El autor pone dos condiciones al concepto: que tenga sentido común y que encaje con la personalidad del operador, porque el que no encaja no se aguanta en una racha mala. Y una advertencia contra el exceso de optimización: ajustar el sistema a los datos viejos promete rentabilidades que después no se repiten. Del concepto a las reglas hay un paso que el apéndice llama el más difícil de los cinco: expresar la idea de forma tan objetiva que cien personas lleguen al mismo resultado.
+
+> Ahora toca convertir nuestra lógica en código de computadora. Para mi propio trabajo uso un programa llamado TradeStation®, de Omega Research, Inc., en Miami, Florida. TradeStation es el paquete de software de análisis técnico más completo que existe para formular y probar sistemas de operación. Reúne todo, desde la visualización de la idea hasta la ayuda para operar el sistema en tiempo real.
+> [Párrafo 13](#original-murphy-cap22-p13)
+
+El párrafo es en buena parte una referencia de software y va citado tal cual, porque así lo eligió el criterio de densidad. Lo que importa del paso lo dice el resto del apéndice: el código es la traducción de las reglas, no una idea nueva.
+
+El cuarto paso es probar, y ahí aparecen las decisiones de método que el apéndice no esconde: qué serie usar (él prefiere la continua ajustada por diferenciales), cuántos datos (todos, sin guardar muestra para verificación) y cómo tratar los costos de transacción, que suma al final para no contaminar la evaluación. Antes de eso avisa de una estadística que desanima: de cada cien ideas que se prueban, menos del 5 % sale rentable, y de esas pocas muchas no son operables.
+
+> Tratemos de entender el concepto que hay detrás de nuestro sistema. ¿Tiene sentido o es solo una coincidencia? Analice la curva de capital. ¿Podemos soportar los drawdowns? Evalúe el sistema operación por operación. ¿Qué pasa si una señal es mala? ¿Con qué rapidez sale el sistema de las perdedoras? ¿Cuánto tiempo se queda con las ganadoras? Asegúrese de que estamos completamente cómodos con los resultados del test; de lo contrario, no podremos operar este sistema en tiempo real.
+> [Párrafo 20](#original-murphy-cap22-p20)
+
+Las preguntas del apéndice son las que separan una prueba de un sistema: la curva de capital, el drawdown que uno puede aguantar de verdad, la salida rápida de las perdedoras y la paciencia con las ganadoras. Si eso no convence, no se opera.
+
+El apéndice termina donde el libro puso el acento: la gestión del dinero. Queda fuera de su alcance, pero la declara clave de todo, con dos reglas que repiten el capítulo 16: aceptar que las pérdidas son parte del juego y controlar el lado malo para que las ganancias se cuiden solas, diversificando entre mercados, sistemas, parámetros y escalas de tiempo. Y una frase final de las que no se olvidan: lo que se saca es proporcional a lo que se pone.
+
+---
+
 ## Los Originales
 
 Esta sección reúne, en el idioma del libro y por orden de aparición, los párrafos que arriba van en castellano. El número de cada uno lleva de vuelta a su lugar.
@@ -1791,6 +1820,17 @@ Esta sección reúne, en el idioma del libro y por orden de aparición, los pár
 
 > [Párrafo 18](#lugar-murphy-cap21-p18)
 > The Market Profile method can be used to analyze any price data series for which continuous transaction activity is available. This includes listed and unlisted equities, U.S. government notes and bonds (prices or yields), commodity futures and options, where applicable. The profile graphic presents the movement of prices, per unit of time, in two dimensions—vertically (i.e., directionally) and horizontally (i.e., frequency of occurrence). When price action is viewed in this way, a picture of price discovery unfolds which is unavailable in the traditional one dimensional (vertical) bar chart.
+
+### Los fundamentos de construir un sistema de operación
+
+> [Párrafo 4](#lugar-murphy-cap22-p4)
+> Develop your own concepts of how markets work. You can begin by looking at as many charts as you can, trying to identify moving average crossovers, oscillator configurations, price patterns or other pieces of objective evidence which precede major market moves. Also attempt to recognize clues that provide advance warning on moves that are likely to fail. I studied chart after chart after chart in the hope of finding such answers. This “visual” approach has worked for me, and I highly recommend it.
+
+> [Párrafo 13](#lugar-murphy-cap22-p13)
+> Now its time to convert our logic into computer code. For my own work, I use a program called TradeStation®, Omega Research, Inc. in Miami, FL. TradeStation is the most comprehensive technical analysis software package available for formulating and testing trading systems. It brings together everything from the visualization of your idea, to assistance in trading your system in real time.
+
+> [Párrafo 20](#lugar-murphy-cap22-p20)
+> Let us try to understand the concept behind our trading system. Does it make sense or is it just a coincidence? Analyze the equity curve. Can we live through the drawdowns? Evaluate the system on a trade-by-trade basis. What happens if a signal is a bad one? How quickly does the system exit from losers? How long does it stay with the winners? Make sure we are completely comfortable with the test results, otherwise we will not be able to trade this system in real time.
 
 © 2026 Osmancito
 
