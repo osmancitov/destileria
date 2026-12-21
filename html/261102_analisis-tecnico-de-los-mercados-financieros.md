@@ -1371,6 +1371,104 @@ Quedan cincuenta y tres entradas sin citar, y no están de más: las figuras, lo
 
 ---
 
+## Bibliografía
+
+[![Un bodegón sobre una mesa de madera: una pila de libros antiguos con los lomos gastados y un pliego abierto encima, una pluma de ave en el tintero de estaño, unas gafas plegadas y un reloj de bolsillo; el fondo es una pared en penumbra. Tonos plateados, grises y ocres. Al estilo de Willem Claesz. Heda: bodegón holandés del siglo XVII, tonos plateados, detalle en los reflejos y composición sobria. Sin fotorrealismo. Etiqueta discreta en esquina inferior derecha: Los libros y la pluma · Willem Claesz. Heda · Osmancito.](../img/261102_analisis-tecnico-de-los-mercados-financieros_bibliografia.jpg)](../img/261102_analisis-tecnico-de-los-mercados-financieros_bibliografia.jpg)
+
+La bibliografía del libro tiene cuarenta y cuatro títulos y va tal como Murphy la dejó: en inglés, con editorial y año, sin traducir y sin comentario. El módulo de la Destilería lo manda así: una lista que no se traduce se queda en su idioma y en su lugar, y no pasa a Los Originales. Aquí va completa, para que el lector pueda volver a ella.
+
+- Achelis, Steven B., *Technical Analysis from A to Z*, Probus, 1995.
+
+- Allen, R.C., *How to Build a Fortune in Commodities* (Windsor Books, Brightwaters, NY) (Best Books, Chicago) 1972.
+
+- Allen, R.C., *How to Use the 4 Day, 9 Day, and 18 Day Moving Averages to Earn Large Profits in Commodities*, Best Books 1974.
+
+- Arms, Richard W., *The Arms Index (TRIN*), Dow Jones-Irwin, 1989.
+
+- —– *Volume Cycles in the Stock Market: Market Timing Through Equivolume—Charting*, Dow Jones-Irwin, 1983.
+
+- Bressert, Walter J., *The Power of Oscillator/Cycle Combinations*, Bressert & Associates, 1991.
+
+- Burke, Michael L., *Three-Point Reversal Method of Point & Figure Construction and Formations*, Chartcraft, 1990.
+
+- Colby, Robert W. and Thomas A. Meyers, *The Encyclopedia of Technical Market Indicators*, Dow Jones-Irwin, 1988.
+
+- Dewey, Edward R. with Og Mandino, *Cycles, the Mysterious Forces That Trigger Events*, Manor Books, 1973.
+
+- Dorsey, Thomas J., *Point & Figure Charting*, Wiley, 1995.
+
+- Edwards, Robert D. and John Magee, *Technical Analysis of Stock Trends*, 5 th Edition, John Magee, 1966.
+
+- Ehlers, John F., *MESA and Trading Market Cycles*, Wiley, 1992.
+
+- Elder, Alexander Dr., *Trading for a Living*, Wiley, 1993.
+
+- —– *Study Guide* for Trading for a Living.
+
+- Freund, John E. and Frank J. Williams, *Modem Business Statistics*, Prentice-Hall.
+
+- Frost, Alfred J. and Robert R. Prechter, *Elliott Wave Principle, Key to Stock Market Profits*, New Classics Library, 1978.
+
+- Gann, W.D., *How to Make Profits in Commodities*, revised edition, Lambert-Gann Publishing, orig. 1942, reprinted in 1976.
+
+- Granville, Joseph, *Granville’s New Key to Stock Market Profits*, Prentice Hall, Englewood Cliffs, NJ, 1963.
+
+- Hadady, R. Earl, *Contrary Opinion: How to Use It for Profit in Trading Commodity Futures*, Hadady Publications, 1983.
+
+- Hamilton, William Peter, *The Stock Market Barometer.* Robert Rhea developed the theory even further in the *Dow Theory* (New York: Barron’s), published in 1932.
+
+- Hurst, J.M., *The Profit Magic of Stock Transaction Timing*, Prentice-Hall, 1970.
+
+- Kaufman, Perry, *Smarter Trading*, McGraw-Hill, 1995.
+
+- Kondratieff, Nikolai, translated by Guy Daniels, *The Long Wave Cycle*, New York: Richardson and Snyder, 1984. (Two other books on the subject are *The K Wave* by David Knox Barker and *The Great Cycle* by Dick Stoken.)
+
+- Lukac, Louis, B. Wade Brorsen, and Scott Irwin, *A Comparison of Twelve Technical Trading Systems*, Traders Press, Greenville, SC, 1990.
+
+- McMillan, Lawrence G., *McMillan on Options*, Wiley, 1996.
+
+- Moore, Geoffrey H., *Leading Indicators for the 1990s*, Dow Jones-Irwin, 1990.
+
+- Morris, Gregory L., *Candlestick Charting Explained*, Dow Jones-Irwin, 1995 (Originally published as CandlePower in 1992).
+
+- Murphy, John J., *Intermarket Technical Analysis*, Wiley, 1991.
+
+- —– *The Visual Investor: How to Spot Market Trends*, Wiley, 1996.
+
+- Neely, Christopher, J., *Technical Analysis in the Foreign Exchange Market: A Layman’s Guide*, Federal Reserve Bank of St. Louis Review, September/October 1997.
+
+- Neill, Humphrey B., *The Art of Contrary Thinking*, Caldwell, OH: The Caxton Printers, 1954.
+
+- Nelson, S.A., *ABC of Stock Market Speculation*, First published in 1903, Reprinted in 1978 by Frasier Publishing Co.
+
+- Nison, Steve, *Japanese Candlestick Charting Techniques*, NY Institute of Finance, 1991.
+
+- —– *Beyond Candlesticks*, Wiley, 1994.
+
+- Prechter, Jr., Robert R., *The Major Works of R. N. Elliott*, Gainesville, GA: New Classics Library, 1980.
+
+- Pring, Martin J., *Technical Analysis Explained*, Third Edition, McGraw-Hill, 1991.
+
+- —– *Pring on Market Momentum*, Intl. Institute for Economic Research, 1993.
+
+- Ruggiero, Murray A., *Cybernetic Trading Strategies*, Wiley, 1997.
+
+- Steidlmayer, Peter J., *141 West Jackson*, Steidlmayer Software, 1996.
+
+- —–Steidlmayer on Markets, A New Approach to Trading, Wiley, 1989.
+
+- Teweles, Richard J., Charles V. Harlow, Herbert L. Stone, *The Commodity Futures Game*, McGraw-Hill.
+
+- Wheelan, Alexander, *Study Helps in Point & Figure Technique*, Morgan Rogers & Roberts, 1954, reprinted in 1990 by Traders Press.
+
+- Wilder J. Welles, *New Concepts in Technical Trading Systems*, Greensboro, NC: Trend Research, 1978.
+
+- Wilkinson, Chris, *Technically Speaking: Tips and Strategies from 16 Top Analysts*, Traders Press, 1997.
+
+Leída de corrido, la lista dice de dónde viene el libro: Edwards y Magee con *Technical Analysis of Stock Trends*, Wilder con *New Concepts in Technical Trading Systems*, Arms con el índice TRIN, Steidlmayer con el mercado de subastas, y los manuales de punto y figura de Burke, Dorsey y Wheelan. Casi todos los nombres que aparecieron en los capítulos están ahí, y quien quiera seguir por su cuenta ya sabe por dónde empezar.
+
+---
+
 ## Los Originales
 
 Esta sección reúne, en el idioma del libro y por orden de aparición, los párrafos que arriba van en castellano. El número de cada uno lleva de vuelta a su lugar.
